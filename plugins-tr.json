@@ -558,16 +558,16 @@
     "name": "Atv"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BCSports_v49.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BCSports_v50.cs3",
     "status": 1,
-    "version": 49,
+    "version": 50,
     "name": "BCSports",
     "internalName": "BCSports",
     "authors": [
       "Dr.Octagon"
     ],
     "description": "BC Sports IPTV ve canlı maç yayınları.",
-    "fileSize": 170264,
+    "fileSize": 181012,
     "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
     "language": "tr",
     "tvTypes": [
@@ -659,10 +659,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-fab6bb34e04d608b0efa87a096450f88b4776e0730b8b89c69e7df0e57ce374d",
+    "fileHash": "sha256-826593cd0c786ae3af65e2734141764c5f943fef9079fde83bf946447615eda9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 236010,
+    "fileSize": 236022,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -672,7 +672,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "BigBullPremium",
     "description": "BigBullApp Premium — 4K, 1080p ve 720p orijinal dil ve otomatik Türkçe altyazılı film ve dizi arşivi",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3",
@@ -1534,10 +1534,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizican.png",
-    "fileHash": "sha256-d02d687a9ae98e975524cf9b2b09c86507605d6bf334670f6fadf13823fbfb15",
+    "fileHash": "sha256-8bc5f15cd7eee9cd1beba68b60c5490aca553419d9d0fad33baa69ece32a43ce",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 190816,
+    "fileSize": 199360,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1546,7 +1546,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 20,
+    "version": 21,
     "internalName": "DiziCaN",
     "description": "DiziCaN — Türkçe içerik",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCaN.cs3",
@@ -1759,10 +1759,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizilab.png",
-    "fileHash": "sha256-89626b88b0681aea92b87969fd59d2135703cf3c02e35c0a1e553bbea2eb5b7d",
+    "fileHash": "sha256-57ee20ece80677e9269cdd7d506938f38af3cdce9b6e4dd6b21ea15b9aa01d92",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 173820,
+    "fileSize": 179169,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1771,7 +1771,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 12,
+    "version": 13,
     "internalName": "Dizilab",
     "description": "Dizilab — Türkçe altyazılı/dublajlı yabancı diziler",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilab.cs3",
@@ -3345,10 +3345,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-febdbb150f37c990099753bbbba790764bb21c486174dd824b0373765592df8f",
+    "fileHash": "sha256-47bfdec6d69f0fe7c512baa30e3a47c20ad2f7d95daa3da3ab3b7a387aa0a27c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 254865,
+    "fileSize": 255273,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3358,7 +3358,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 19,
+    "version": 20,
     "internalName": "InatTV",
     "description": "İnatTV — imzalı API üzerinden film, dizi ve yayın platformu katalogları (host: )",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3",
@@ -4015,10 +4015,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/minidiziizle.png",
-    "fileHash": "sha256-73eb41c3359164fc51737631410b439c68f2abfd60f89effe8f17f5d2600ffbb",
+    "fileHash": "sha256-769add6c57c940fd4a9ad38c1da28d8559188368bf7d1ae3fbfefbad1e556783",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 178544,
+    "fileSize": 178557,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4028,7 +4028,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "MiniDiziIzle",
     "description": "MiniDiziIzle Türkçe altyazılı ve dublajlı dikey mini dizi arşivi",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MiniDiziIzle.cs3",
@@ -6431,10 +6431,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/weboo.png",
-    "fileHash": "sha256-f3dfb558630573d98d1e39187c7e238e2ed32cbc271b6fafd3bcd4966a4a77e2",
+    "fileHash": "sha256-8b83838194ff9fe414fcfeccb2a5b58941c60223898dd76a4734f95606f570ef",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 185254,
+    "fileSize": 187853,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6444,7 +6444,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "Weboo",
     "description": "Weboo — Türkçe içerik",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3",

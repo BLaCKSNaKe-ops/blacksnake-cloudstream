@@ -4364,7 +4364,7 @@
     "internalName": "BigBullPremium",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
@@ -4427,7 +4427,7 @@
     "internalName": "DiziCaN",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCaN.cs3",
-    "version": 20,
+    "version": 21,
     "cached": false
   },
   {
@@ -4532,7 +4532,7 @@
     "internalName": "Dizilab",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilab.cs3",
-    "version": 12,
+    "version": 13,
     "cached": false
   },
   {
@@ -4658,7 +4658,7 @@
     "internalName": "InatTV",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3",
-    "version": 19,
+    "version": 20,
     "cached": false
   },
   {
@@ -4693,7 +4693,7 @@
     "internalName": "MiniDiziIzle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MiniDiziIzle.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
@@ -4875,7 +4875,7 @@
     "internalName": "Weboo",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
@@ -5693,8 +5693,8 @@
   {
     "internalName": "BCSports",
     "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BCSports_v49.cs3",
-    "version": 49,
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BCSports_v50.cs3",
+    "version": 50,
     "cached": false
   },
   {
