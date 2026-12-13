@@ -1,0 +1,51 @@
+name: Build personal bulk-install APK
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - android-bulk/patch.py
+      - .github/workflows/build-bulk-apk.yml
+permissions:
+  contents: read
+concurrency:
+  group: bulk-apk
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: catalog
+      - uses: actions/checkout@v4
+        with:
+          repository: recloudstream/cloudstream
+          ref: c92e0cf02eda0429fbb4b2fcea4b528cb65aa9fb
+          path: upstream
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Enable bulk install in the pinned official source
+        run: python3 catalog/android-bulk/patch.py upstream
+      - name: Build personal test APK
+        working-directory: upstream
+        run: |
+          chmod +x gradlew
+          ./gradlew :app:assembleStableDebug --no-daemon --stacktrace
+      - name: Record source and changes
+        run: |
+          git -C upstream diff > bulk-changes.patch
+          echo 'Official source: recloudstream/cloudstream c92e0cf02eda0429fbb4b2fcea4b528cb65aa9fb (v4.9.1). Personal test build.' > BUILD-INFO.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CloudStream-Toplu-4.9.1
+          path: |
+            upstream/app/build/outputs/apk/stable/debug/*.apk
+            bulk-changes.patch
+            BUILD-INFO.txt
+          if-no-files-found: error
+          retention-days: 30
