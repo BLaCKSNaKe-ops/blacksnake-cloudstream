@@ -1,0 +1,8 @@
+{
+  "name": "BLaCKSNaKe Global",
+  "description": "Çok dilli CloudStream eklenti kataloğu",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/BLaCKSNaKe-ops/blacksnake-cloudstream/main/plugins.json"
+  ]
+}

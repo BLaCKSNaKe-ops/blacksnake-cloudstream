@@ -1,0 +1,8 @@
+{
+  "name": "BLaCKSNaKe Türkçe",
+  "description": "Türkçe dizi, film, anime, belgesel ve canlı yayın eklenti kataloğu",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/BLaCKSNaKe-ops/blacksnake-cloudstream/main/plugins-tr.json"
+  ]
+}
