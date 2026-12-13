@@ -2008,28 +2008,6 @@
     "fileHash": "sha256-dc18270bf9919e37a2cdd08d313c433a7f54382f4523c0f9a37e6e68756319ae"
   },
   {
-    "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Aia2tv 2.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "Asia2tv 2",
-    "internalName": "Aia2tv 2",
-    "authors": [
-      "Abodabodd"
-    ],
-    "description": "",
-    "fileSize": 25322,
-    "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "language": "ar",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "AsianDrama"
-    ],
-    "iconUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQEhyYSi351HRw/company-logo_200_200/company-logo_200_200/0/1630489719119?e=2147483647&v=beta&t=Br69OJ2AwT5vdJHgl-DTvliEqOmp6VQLYwUWcFqG4u4",
-    "apiVersion": 1,
-    "fileHash": "sha256-ad0a5830db004c19eaa71775c25eba00eeb743564121ff19d677017c8051c499"
-  },
-  {
     "fileHash": "sha256-112fdf87632ff91aaa370fdd17fee9a8a827c19699b6d4e6479c99b0d805ff4d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sagemoon1996/cloudstream-repo",
@@ -3516,48 +3494,6 @@
     "name": "ClownIPTVProvider"
   },
   {
-    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse/icon.png",
-    "fileHash": "sha256-7163e5cf6c0653b796af364045e86fcb075ec2d532dca502aeba1d9040aae7e6",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 95033,
-    "status": 1,
-    "language": "ta",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 117,
-    "internalName": "CNC Verse",
-    "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse.cs3",
-    "name": "CNC Verse"
-  },
-  {
-    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse%20Mobile/logo.jpeg",
-    "fileHash": "sha256-7a68bbe1c984cd73b2c52867a8dba5ca2d67f87861c399e8f67a7908c85cbad0",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 100194,
-    "status": 1,
-    "language": "ta",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 15,
-    "internalName": "CNC Verse Mobile",
-    "description": "NetMirror Mobile API",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse Mobile.cs3",
-    "name": "CNC Verse Mobile"
-  },
-  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=coani.net&sz=%size%",
     "fileHash": "sha256-fa18ffecdb0aafa081a29435124f3f9d1d125f11dffa20f9751ff452d5165980",
     "apiVersion": 1,
@@ -3662,6 +3598,22 @@
     "description": "Watch Live sports and TV channels",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CricifyProvider.cs3",
     "name": "CricifyProvider"
+  },
+  {
+    "iconUrl": "https://clouding.vn/wp-content/uploads/2022/10/cropped-Cloud-Services-192x192.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+    "fileSize": 42324,
+    "status": 1,
+    "authors": [
+      "anhdaden",
+      "RowdyRushya"
+    ],
+    "version": 9,
+    "internalName": "SyncProvider",
+    "description": "Đồng bộ cài đặt và lịch sử xem giữa các thiết bị",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/SyncProvider.cs3",
+    "name": "Cross-Device Sync"
   },
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CuevanaProvider.cs3",
@@ -5087,6 +5039,72 @@
     "name": "EasyPlayProvider"
   },
   {
+    "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
+    "status": 1,
+    "version": 22,
+    "name": "Eclipsia",
+    "internalName": "Eclipsia",
+    "authors": [
+      "Eclipsia"
+    ],
+    "description": "Curated collection of Providers",
+    "fileSize": 1137981,
+    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-50194cfdc3e161cdacfb15d3a5220863079cbca7e840b664377c4e9e9a0c78a3"
+  },
+  {
+    "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
+    "status": 1,
+    "version": 14,
+    "name": "EclipsiaAnime",
+    "internalName": "EclipsiaAnime",
+    "authors": [
+      "Eclipsia"
+    ],
+    "description": "AniList & Kitsu Catalog with Anime Providers",
+    "fileSize": 1062195,
+    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA",
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-c756730638e31fad68a5da30dc9ebb72029b1dd80fbe79f9b4214a494eaab3ae"
+  },
+  {
+    "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "EclipsiaBDIX",
+    "internalName": "EclipsiaBDIX",
+    "authors": [
+      "Eclipsia"
+    ],
+    "description": "Bangladesh Only",
+    "fileSize": 902135,
+    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia-bdix.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-962cc07dd2493a28086baa9577e6eb230d75dd93d261a5f5e1de3314e273edc0"
+  },
+  {
     "iconUrl": "https://egibest.org/wp-content/uploads/2026/02/egybest_logo2-2.png",
     "fileHash": "sha256-625a2f65afad54b1d1a97b701af2d1ddea759a4747a4825cbead1e881b4f3325",
     "apiVersion": 1,
@@ -6066,6 +6084,26 @@
     "fileHash": "sha256-27a71c86374571265f389c3dd27f332471ae04618fa55b58e92537bb8793ad4c"
   },
   {
+    "apiVersion": 1,
+    "authors": [
+      "aslafy-z"
+    ],
+    "description": "France 2, France 3, France 4, France 5 and franceinfo replays",
+    "fileHash": "sha256-6a3592c334daaaa9f0730d6d2c4ddc12b9ebe4333b225a19e613aa3ae96dc1d1",
+    "fileSize": 23873,
+    "internalName": "FranceTV",
+    "language": "fr",
+    "name": "FranceTV",
+    "repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "status": 3,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/FranceTV-v2026.10.22.47/FranceTV.cs3",
+    "version": 47
+  },
+  {
     "version": 12,
     "internalName": "FS27",
     "name": "FrenchStream",
@@ -6086,6 +6124,47 @@
     "iconUrl": "https://fs27.lol/apple-touch-icon.png",
     "fileHash": "sha256-a22f76b5ae61581be38fc27372d1e9aff84ee49572ef197e70533e85a557020d",
     "fileSize": 56934
+  },
+  {
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/FshareProvider.cs3",
+    "status": 1,
+    "version": 35,
+    "name": "FshareProvider",
+    "internalName": "FshareProvider",
+    "authors": [
+      "anhdaden"
+    ],
+    "description": "Download FullHD, 2K, 4K with Fshare Vip account",
+    "fileSize": 176879,
+    "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+    "tvTypes": [
+      "Anime",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://play-lh.googleusercontent.com/TOTj0uMWp7cXkjXDXkcTZnPigUmpLRRiH956lHRJxStlY7ucxmtwMs_Kr2wOWYm0fSY=w240-h480-rw",
+    "apiVersion": 1,
+    "fileHash": "sha256-2d30c914d5d105040890193a8c44f2e980b6a8ae184c76e493d507804af43f9f"
+  },
+  {
+    "iconUrl": "https://git.disroot.org/ayza/FStream/raw/branch/main/fstream.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://git.disroot.org/ayza/FStream/",
+    "fileSize": 108629,
+    "status": 1,
+    "language": "fr",
+    "authors": [
+      "disroot.org/ayza/FStream"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 16,
+    "internalName": "FStream",
+    "description": "Ajout de NetflixMirror 1080p (repo CSX extension codée par HORIS), Programmez des sources facilement avec la nouvelle implementation !",
+    "url": "https://git.disroot.org/ayza/FStream/raw/branch/main/FStream.cs3",
+    "name": "FStream"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilm.us&sz=%size%",
@@ -6126,25 +6205,6 @@
     "description": "FullHDFilmizlesene - Türkçe dublaj ve altyazılı Full HD film arşivi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FullHDFilmizlesene.cs3",
     "name": "FullHDFilmizlesene"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlede.net&sz=%size%",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nikyokki/nik-cloudstream",
-    "fileSize": 15452,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "nikyokki"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 5,
-    "internalName": "FullHDFilmİzlede",
-    "description": "En güncel ve popüler filmleri Full HD kalitesinde, Türkçe altyazılı veya Türkçe dublaj seçenekleriyle izleyebileceğiniz tek adres! Sinema tutkunları için en özel film deneyimini yaşamak için fullhdfilmizlede.net",
-    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/FullHDFilmİzlede.cs3",
-    "name": "FullHDFilmİzlede"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Replaymatch.cs3",
@@ -7221,6 +7281,24 @@
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/IPTV.png",
     "apiVersion": 1,
     "fileHash": "sha256-3993fed2d5e5d8d846693692a4aaf0b0711afd56ce00065adb0b9b598cdc541f"
+  },
+  {
+    "iconUrl": "https://www.shutterstock.com/image-vector/iptv-vector-line-icon-ip-260nw-1841427610.jpg",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+    "fileSize": 30703,
+    "status": 1,
+    "authors": [
+      "anhdaden"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 9,
+    "internalName": "IPTVProvider",
+    "description": "Cần nhập link IPTV để xem",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/IPTVProvider.cs3",
+    "name": "IPTVProvider"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
@@ -8337,24 +8415,24 @@
     "fileSize": 55422
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LiveTGTV + M3U PLAYER.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
     "status": 1,
-    "version": 8,
-    "name": "LiveTGTV + M3U PLAYER",
-    "internalName": "LiveTGTV + M3U PLAYER",
+    "version": 9,
+    "name": "LiveSports",
+    "internalName": "LiveSports",
     "authors": [
-      "KSHITIJ8473"
+      "Eclipsia"
     ],
-    "description": "Indian TV channels and custom m3u playlists player",
-    "fileSize": 63497,
-    "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "language": "hi",
+    "description": "Live Sports Events",
+    "fileSize": 2946433,
+    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+    "language": "en",
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
     "apiVersion": 1,
-    "fileHash": "sha256-dee53e1705a793c35b60244e09c2fb12b6543cdc44c8bb1d4aeaca12df58464f"
+    "fileHash": "sha256-11a1397f1a46258a7cde1799cb01e9e743e7ec04f5fddb38dde120e1bcff3fcd"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LIVETVProvider.cs3",
@@ -8479,6 +8557,25 @@
     "description": "Add your own m3u playlists",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/M3UPlaylistPlayerProvider.cs3",
     "name": "M3UPlaylistPlayerProvider"
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "aslafy-z"
+    ],
+    "description": "M6+, W9, 6ter and Gulli replays with Widevine playback",
+    "fileHash": "sha256-3a20c319bafb05ab3f3f216cdb5ad7f8c08209a7c66d3251972fc5a77a469d24",
+    "fileSize": 85453,
+    "internalName": "M6Plus",
+    "language": "fr",
+    "name": "M6Plus",
+    "repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "status": 3,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/M6Plus-v2026.11.05.85/M6Plus.cs3",
+    "version": 85
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/MalluMV.png",
@@ -8819,6 +8916,24 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=monoschinos.st&sz=%size%",
     "apiVersion": 1,
     "fileHash": "sha256-ea0037523c46a7f738e55495344eeaca1e4aa000b04b35f5409586e64f9085d3"
+  },
+  {
+    "iconUrl": "https://monplayer.org/images/favicon.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+    "fileSize": 55806,
+    "status": 1,
+    "authors": [
+      "anhdaden"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 9,
+    "internalName": "MonPlayerProvider",
+    "description": "Dùng được những link ghim trên nhóm tele",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/MonPlayerProvider.cs3",
+    "name": "MonPlayerProvider"
   },
   {
     "version": 10,
@@ -9553,25 +9668,25 @@
     "name": "NetflixMirror"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/NetMirror.png",
-    "fileHash": "sha256-f14381206a2fc5c0ebf79baf76c4ec4b2b8733123ded6fd71360146ac00ee365",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
-    "fileSize": 50104,
+    "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
     "status": 1,
-    "language": "en",
+    "version": 10,
+    "name": "NetMirror",
+    "internalName": "NetMirror",
     "authors": [
-      "Kotlinsyd"
+      "Eclipsia"
     ],
+    "description": "Netflix, Prime Video, Disney+ & more",
+    "fileSize": 790261,
+    "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
+    "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
-    "internalName": "NetMirror",
-    "description": "The NetMirror source only, powered by the PlavioHD addon.",
-    "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/NetMirror.cs3",
-    "name": "NetMirror"
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/soryn.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-78e2349874081d5b7da2621bfd046ed8de05b78c2f42f3d148d6cf7bc836263e"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/NetMovie.cs3",
@@ -9836,6 +9951,26 @@
     "iconUrl": "https://raw.githubusercontent.com/sealinwater/north/builds/icon.png",
     "apiVersion": 1,
     "fileHash": "sha256-593a58cdb51fe5a1eefa35b1ad4d3c27f398cf7fe348c5411f9c596cb72b5511"
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "aslafy-z"
+    ],
+    "description": "NOVO19 films, documentaries and replay series",
+    "fileHash": "sha256-d561d701cab0555ae397bb4f9449c357e9c6797f29703ad712d8b49dae0bea2e",
+    "fileSize": 23238,
+    "internalName": "Novo19",
+    "language": "fr",
+    "name": "Novo19",
+    "repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "status": 3,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/Novo19-v2026.10.22.50/Novo19.cs3",
+    "version": 50
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/nowtv.png",
@@ -11185,6 +11320,26 @@
     "fileHash": "sha256-6495ee963f04e5d8699ad51bfce88d5d3b5d6aa976730a172598d0b228469712"
   },
   {
+    "apiVersion": 1,
+    "authors": [
+      "aslafy-z"
+    ],
+    "description": "RMC+ documentaries, films and replay programmes",
+    "fileHash": "sha256-448b5c10a2bd2f2605faca820a1dc5e9626275a225be41c195408878c36d2913",
+    "fileSize": 64277,
+    "internalName": "RMCPlus",
+    "language": "fr",
+    "name": "RMCPlus",
+    "repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "status": 3,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/RMCPlus-v2026.11.05.85/RMCPlus.cs3",
+    "version": 85
+  },
+  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=roketdizi.co&sz=%size%",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nikyokki/nik-cloudstream",
@@ -12378,6 +12533,27 @@
     "fileHash": "sha256-8c7fb80ac9a8b7d150984ab6df13aab0f686ccf4b03a29ff4d11f85e3ab8c68d"
   },
   {
+    "iconUrl": "https://www.stremio.com/website/favicon.ico",
+    "apiVersion": 1,
+    "repositoryUrl": "https://codeberg.org/frezza147/test",
+    "fileSize": 109635,
+    "status": 1,
+    "authors": [
+      "anhdaden",
+      "hexated"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Anime",
+      "Movie"
+    ],
+    "version": 7,
+    "internalName": "StremioProvider",
+    "description": "Addon use Streamio",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/StremioProvider.cs3",
+    "name": "StremioProvider"
+  },
+  {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioX.cs3",
     "status": 1,
     "version": 33,
@@ -12560,6 +12736,26 @@
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF607wnarFL8Ob8KLPahUPJzcLjbtg1pEH0A&s",
     "apiVersion": 1,
     "fileHash": "sha256-8fac8b28666c1bdfd69338b78c7c9fe4c0759042b65cb9ba99103b3f4a1c20e8"
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "aslafy-z"
+    ],
+    "description": "T18 programmes and Dailymotion replays",
+    "fileHash": "sha256-61b46a457ea8f1cb6b6303c1c1ffaff77ccfb53d34b00376dd496baf18771eab",
+    "fileSize": 22791,
+    "internalName": "T18",
+    "language": "fr",
+    "name": "T18",
+    "repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "status": 3,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/T18-v2026.10.22.55/T18.cs3",
+    "version": 55
   },
   {
     "fileHash": "sha256-07e8c8ae8642dff6d3859fbc0db429746703f0a2279490c5dd9a6843e565fc0f",
@@ -12750,26 +12946,24 @@
     "name": "TamilUltraProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/The Movie Flix.cs3",
-    "status": 1,
-    "version": 30,
-    "name": "The Movie Flix",
-    "internalName": "The Movie Flix",
+    "apiVersion": 1,
     "authors": [
-      "Faisal"
+      "aslafy-z"
     ],
-    "description": "TheMoviesFlix provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
-    "fileSize": 60319,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
-    "language": "hi",
+    "description": "TF1+, TMC, TFX, TF1 Series Films and LCI replays with Widevine",
+    "fileHash": "sha256-b51da13b3e538a49bade6f03d6b31ec23da1860053f9fdae2b66d1581d0824fb",
+    "fileSize": 80351,
+    "internalName": "TF1Plus",
+    "language": "fr",
+    "name": "TF1Plus",
+    "repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "status": 3,
     "tvTypes": [
       "TvSeries",
-      "Movie",
-      "Anime"
+      "Movie"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/tmf.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-9e6309b8ecea6a56479b9f7f907c4d98f99f2acfce499c46a196bc6c96ace029"
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/TF1Plus-v2026.11.05.85/TF1Plus.cs3",
+    "version": 85
   },
   {
     "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/TheMoviesFlix.cs3",
@@ -13451,6 +13645,26 @@
     "name": "TV2"
   },
   {
+    "apiVersion": 1,
+    "authors": [
+      "aslafy-z"
+    ],
+    "description": "TV5MONDEplus films, series and documentaries",
+    "fileHash": "sha256-d7a9fc188bce0a6916191dd4e2128b24b25740169d90c94f059555ec21d6386e",
+    "fileSize": 23323,
+    "internalName": "TV5MONDEPlus",
+    "language": "fr",
+    "name": "TV5MONDEPlus",
+    "repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "status": 3,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/TV5MONDEPlus-v2026.10.22.49/TV5MONDEPlus.cs3",
+    "version": 49
+  },
+  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.tv8.com.tr&sz=%size%",
     "fileHash": "sha256-b4dec70bd5efd61480b76d2bbce6141bf7a780e735cd79a445d1e33f16df40a8",
     "apiVersion": 1,
@@ -14070,6 +14284,27 @@
     "fileHash": "sha256-6d1999d98cbaecbf90e91f9cfcea9c848650d6bd72b8ccd58bc00b339d88136b"
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=uncutmaza.cc&sz=%size%",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+    "fileSize": 313377,
+    "status": 1,
+    "authors": [
+      "anhdaden",
+      "hexated"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Anime",
+      "Movie"
+    ],
+    "version": 35,
+    "internalName": "ViStreamProvider",
+    "description": "Download FullHD, 2K, 4K from torrent and cloud driver",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/ViStreamProvider.cs3",
+    "name": "ViStreamProvider"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Viu.cs3",
     "status": 1,
     "version": 2,
@@ -14406,25 +14641,6 @@
     "name": "Welt"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=wfilmizle.my&sz=%size%",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nikyokki/nik-cloudstream",
-    "fileSize": 15649,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "nikyokki"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 7,
-    "internalName": "WFilmİzle",
-    "description": "Aile Filmleri izle, Yerli ve yabancı en yeni Aile filmlerini Full HD 1080p görüntü kalitesiyle Türkçe Dublaj ve Türkçe Altyazı seçenekleriyle izleyin.",
-    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/WFilmİzle.cs3",
-    "name": "WFilmİzle"
-  },
-  {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Witanime.cs3",
     "status": 1,
     "version": 4,
@@ -14633,6 +14849,24 @@
     "description": "XPrime.Tv",
     "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/XPrime.cs3",
     "name": "XPrime"
+  },
+  {
+    "iconUrl": "https://play-lh.googleusercontent.com/gMB8Eq9g9Uq6CXiOHcqatXpx-6HTexAzcQibTgpqAE756Fnt1Jyyp0j7S3UDKPztkA=w480-h960-rw",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
+    "fileSize": 28540,
+    "status": 1,
+    "authors": [
+      "anhdaden"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 1,
+    "internalName": "XtreamIPTVProvider",
+    "description": "Cần nhập link Xtream IPTV, tài khoản và mật khẩu để xem",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/XtreamIPTVProvider.cs3",
+    "name": "XtreamIPTVProvider"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=yabancidizi.news&sz=%size%",

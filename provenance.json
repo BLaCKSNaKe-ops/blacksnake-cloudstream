@@ -644,13 +644,6 @@
     "cached": false
   },
   {
-    "internalName": "FullHDFilmİzlede",
-    "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
-    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/FullHDFilmİzlede.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
     "internalName": "HDFilmSitesi",
     "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
     "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/HDFilmSitesi.cs3",
@@ -690,13 +683,6 @@
     "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
     "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/vavooSpor.cs3",
     "version": 2,
-    "cached": false
-  },
-  {
-    "internalName": "WFilmİzle",
-    "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
-    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/WFilmİzle.cs3",
-    "version": 7,
     "cached": false
   },
   {
@@ -935,6 +921,13 @@
     "source": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CS.json",
     "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/VegaMovies.cs3",
     "version": 82,
+    "cached": false
+  },
+  {
+    "internalName": "FStream",
+    "source": "https://git.disroot.org/ayza/FStream/raw/branch/main/repo.json",
+    "url": "https://git.disroot.org/ayza/FStream/raw/branch/main/FStream.cs3",
+    "version": 16,
     "cached": false
   },
   {
@@ -1624,20 +1617,6 @@
     "cached": false
   },
   {
-    "internalName": "CNC Verse",
-    "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse.cs3",
-    "version": 117,
-    "cached": false
-  },
-  {
-    "internalName": "CNC Verse Mobile",
-    "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse Mobile.cs3",
-    "version": 15,
-    "cached": false
-  },
-  {
     "internalName": "CricifyProvider",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CricifyProvider.cs3",
@@ -1964,13 +1943,6 @@
     "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Aflaam.cs3",
     "version": 2,
-    "cached": false
-  },
-  {
-    "internalName": "Aia2tv 2",
-    "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
-    "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Aia2tv 2.cs3",
-    "version": 5,
     "cached": false
   },
   {
@@ -2426,6 +2398,55 @@
     "source": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json",
     "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/Wrapped.cs3",
     "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "SyncProvider",
+    "source": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/SyncProvider.cs3",
+    "version": 9,
+    "cached": false
+  },
+  {
+    "internalName": "FshareProvider",
+    "source": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/FshareProvider.cs3",
+    "version": 35,
+    "cached": false
+  },
+  {
+    "internalName": "IPTVProvider",
+    "source": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/IPTVProvider.cs3",
+    "version": 9,
+    "cached": false
+  },
+  {
+    "internalName": "MonPlayerProvider",
+    "source": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/MonPlayerProvider.cs3",
+    "version": 9,
+    "cached": false
+  },
+  {
+    "internalName": "ViStreamProvider",
+    "source": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/ViStreamProvider.cs3",
+    "version": 35,
+    "cached": false
+  },
+  {
+    "internalName": "XtreamIPTVProvider",
+    "source": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/XtreamIPTVProvider.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "StremioProvider",
+    "source": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
+    "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/StremioProvider.cs3",
+    "version": 7,
     "cached": false
   },
   {
@@ -3458,13 +3479,6 @@
     "cached": false
   },
   {
-    "internalName": "LiveTGTV + M3U PLAYER",
-    "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LiveTGTV + M3U PLAYER.cs3",
-    "version": 8,
-    "cached": false
-  },
-  {
     "internalName": "LIVETVProvider",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LIVETVProvider.cs3",
@@ -4060,13 +4074,6 @@
     "cached": false
   },
   {
-    "internalName": "The Movie Flix",
-    "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/The Movie Flix.cs3",
-    "version": 30,
-    "cached": false
-  },
-  {
     "internalName": "ToonPlay",
     "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ToonPlay.cs3",
@@ -4092,6 +4099,90 @@
     "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz4k.cs3",
     "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "Eclipsia",
+    "source": "https://cs.eclipsia.dpdns.org/repo.json",
+    "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
+    "version": 22,
+    "cached": false
+  },
+  {
+    "internalName": "EclipsiaAnime",
+    "source": "https://cs.eclipsia.dpdns.org/repo.json",
+    "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
+    "version": 14,
+    "cached": false
+  },
+  {
+    "internalName": "EclipsiaBDIX",
+    "source": "https://cs.eclipsia.dpdns.org/repo.json",
+    "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
+    "version": 10,
+    "cached": false
+  },
+  {
+    "internalName": "LiveSports",
+    "source": "https://cs.eclipsia.dpdns.org/repo.json",
+    "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
+    "version": 9,
+    "cached": false
+  },
+  {
+    "internalName": "NetMirror",
+    "source": "https://cs.eclipsia.dpdns.org/repo.json",
+    "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
+    "version": 10,
+    "cached": false
+  },
+  {
+    "internalName": "FranceTV",
+    "source": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/FranceTV-v2026.10.22.47/FranceTV.cs3",
+    "version": 47,
+    "cached": false
+  },
+  {
+    "internalName": "M6Plus",
+    "source": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/M6Plus-v2026.11.05.85/M6Plus.cs3",
+    "version": 85,
+    "cached": false
+  },
+  {
+    "internalName": "Novo19",
+    "source": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/Novo19-v2026.10.22.50/Novo19.cs3",
+    "version": 50,
+    "cached": false
+  },
+  {
+    "internalName": "RMCPlus",
+    "source": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/RMCPlus-v2026.11.05.85/RMCPlus.cs3",
+    "version": 85,
+    "cached": false
+  },
+  {
+    "internalName": "T18",
+    "source": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/T18-v2026.10.22.55/T18.cs3",
+    "version": 55,
+    "cached": false
+  },
+  {
+    "internalName": "TF1Plus",
+    "source": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/TF1Plus-v2026.11.05.85/TF1Plus.cs3",
+    "version": 85,
+    "cached": false
+  },
+  {
+    "internalName": "TV5MONDEPlus",
+    "source": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/TV5MONDEPlus-v2026.10.22.49/TV5MONDEPlus.cs3",
+    "version": 49,
     "cached": false
   },
   {
@@ -4875,13 +4966,6 @@
     "internalName": "MoviesBazar",
     "source": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json",
     "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/MoviesBazar.cs3",
-    "version": 2,
-    "cached": false
-  },
-  {
-    "internalName": "NetMirror",
-    "source": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/NetMirror.cs3",
     "version": 2,
     "cached": false
   },
