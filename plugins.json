@@ -2008,6 +2008,28 @@
     "fileHash": "sha256-dc18270bf9919e37a2cdd08d313c433a7f54382f4523c0f9a37e6e68756319ae"
   },
   {
+    "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Aia2tv 2.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Asia2tv 2",
+    "internalName": "Aia2tv 2",
+    "authors": [
+      "Abodabodd"
+    ],
+    "description": "",
+    "fileSize": 25322,
+    "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQEhyYSi351HRw/company-logo_200_200/company-logo_200_200/0/1630489719119?e=2147483647&v=beta&t=Br69OJ2AwT5vdJHgl-DTvliEqOmp6VQLYwUWcFqG4u4",
+    "apiVersion": 1,
+    "fileHash": "sha256-ad0a5830db004c19eaa71775c25eba00eeb743564121ff19d677017c8051c499"
+  },
+  {
     "fileHash": "sha256-112fdf87632ff91aaa370fdd17fee9a8a827c19699b6d4e6479c99b0d805ff4d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sagemoon1996/cloudstream-repo",
@@ -3492,6 +3514,48 @@
     "description": "Clown IPTV - 28k+ live TV channels from around the world (HLS)",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/ClownIPTVProvider.cs3",
     "name": "ClownIPTVProvider"
+  },
+  {
+    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse/icon.png",
+    "fileHash": "sha256-7163e5cf6c0653b796af364045e86fcb075ec2d532dca502aeba1d9040aae7e6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 95033,
+    "status": 1,
+    "language": "ta",
+    "authors": [
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 117,
+    "internalName": "CNC Verse",
+    "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse.cs3",
+    "name": "CNC Verse"
+  },
+  {
+    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse%20Mobile/logo.jpeg",
+    "fileHash": "sha256-7a68bbe1c984cd73b2c52867a8dba5ca2d67f87861c399e8f67a7908c85cbad0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 100194,
+    "status": 1,
+    "language": "ta",
+    "authors": [
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 15,
+    "internalName": "CNC Verse Mobile",
+    "description": "NetMirror Mobile API",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse Mobile.cs3",
+    "name": "CNC Verse Mobile"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=coani.net&sz=%size%",
@@ -6207,6 +6271,25 @@
     "name": "FullHDFilmizlesene"
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlede.net&sz=%size%",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/nikyokki/nik-cloudstream",
+    "fileSize": 15452,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "nikyokki"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "FullHDFilmİzlede",
+    "description": "En güncel ve popüler filmleri Full HD kalitesinde, Türkçe altyazılı veya Türkçe dublaj seçenekleriyle izleyebileceğiniz tek adres! Sinema tutkunları için en özel film deneyimini yaşamak için fullhdfilmizlede.net",
+    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/FullHDFilmİzlede.cs3",
+    "name": "FullHDFilmİzlede"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Replaymatch.cs3",
     "status": 1,
     "version": 4,
@@ -8433,6 +8516,26 @@
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
     "apiVersion": 1,
     "fileHash": "sha256-11a1397f1a46258a7cde1799cb01e9e743e7ec04f5fddb38dde120e1bcff3fcd"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LiveTGTV + M3U PLAYER.cs3",
+    "status": 1,
+    "version": 8,
+    "name": "LiveTGTV + M3U PLAYER",
+    "internalName": "LiveTGTV + M3U PLAYER",
+    "authors": [
+      "KSHITIJ8473"
+    ],
+    "description": "Indian TV channels and custom m3u playlists player",
+    "fileSize": 63497,
+    "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+    "language": "hi",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-dee53e1705a793c35b60244e09c2fb12b6543cdc44c8bb1d4aeaca12df58464f"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LIVETVProvider.cs3",
@@ -12966,6 +13069,28 @@
     "version": 85
   },
   {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/The Movie Flix.cs3",
+    "status": 1,
+    "version": 30,
+    "name": "The Movie Flix",
+    "internalName": "The Movie Flix",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "TheMoviesFlix provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
+    "fileSize": 60319,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/tmf.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-9e6309b8ecea6a56479b9f7f907c4d98f99f2acfce499c46a196bc6c96ace029"
+  },
+  {
     "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/TheMoviesFlix.cs3",
     "status": 1,
     "version": 7,
@@ -14639,6 +14764,25 @@
     "description": "Videos von Welt (mit Vorsicht zu genießen: gehört zum Axel Springer Verlag)",
     "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/Welt.cs3",
     "name": "Welt"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=wfilmizle.my&sz=%size%",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/nikyokki/nik-cloudstream",
+    "fileSize": 15649,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "nikyokki"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 7,
+    "internalName": "WFilmİzle",
+    "description": "Aile Filmleri izle, Yerli ve yabancı en yeni Aile filmlerini Full HD 1080p görüntü kalitesiyle Türkçe Dublaj ve Türkçe Altyazı seçenekleriyle izleyin.",
+    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/WFilmİzle.cs3",
+    "name": "WFilmİzle"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Witanime.cs3",

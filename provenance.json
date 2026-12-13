@@ -644,6 +644,13 @@
     "cached": false
   },
   {
+    "internalName": "FullHDFilmİzlede",
+    "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/FullHDFilmİzlede.cs3",
+    "version": 5,
+    "cached": false
+  },
+  {
     "internalName": "HDFilmSitesi",
     "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
     "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/HDFilmSitesi.cs3",
@@ -683,6 +690,13 @@
     "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
     "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/vavooSpor.cs3",
     "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "WFilmİzle",
+    "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/WFilmİzle.cs3",
+    "version": 7,
     "cached": false
   },
   {
@@ -1617,6 +1631,20 @@
     "cached": false
   },
   {
+    "internalName": "CNC Verse",
+    "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse.cs3",
+    "version": 117,
+    "cached": false
+  },
+  {
+    "internalName": "CNC Verse Mobile",
+    "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse Mobile.cs3",
+    "version": 15,
+    "cached": false
+  },
+  {
     "internalName": "CricifyProvider",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CricifyProvider.cs3",
@@ -1943,6 +1971,13 @@
     "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Aflaam.cs3",
     "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "Aia2tv 2",
+    "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Aia2tv 2.cs3",
+    "version": 5,
     "cached": false
   },
   {
@@ -3479,6 +3514,13 @@
     "cached": false
   },
   {
+    "internalName": "LiveTGTV + M3U PLAYER",
+    "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LiveTGTV + M3U PLAYER.cs3",
+    "version": 8,
+    "cached": false
+  },
+  {
     "internalName": "LIVETVProvider",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LIVETVProvider.cs3",
@@ -4071,6 +4113,13 @@
     "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilToon.cs3",
     "version": 9,
+    "cached": false
+  },
+  {
+    "internalName": "The Movie Flix",
+    "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/The Movie Flix.cs3",
+    "version": 30,
     "cached": false
   },
   {
