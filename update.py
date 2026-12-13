@@ -121,6 +121,23 @@ def collect_source(source, fetch):
         row.update(status='unavailable', error=str(error)[:250])
     return row, plugins
 
+def directory_entries(data):
+    entries = data.get('repos') if isinstance(data, dict) else data
+    if not isinstance(entries, list):
+        raise ValueError('Invalid repository directory')
+    urls = []
+    for entry in entries:
+        if isinstance(entry, dict):
+            platform = str(entry.get('platform', entry.get('type', 'cloudstream'))).lower()
+            if platform != 'cloudstream':
+                continue
+            url = entry.get('url')
+        else:
+            url = entry
+        if valid_url(url):
+            urls.append(url)
+    return list(dict.fromkeys(urls))
+
 def merge(results, turkish_only=False):
     chosen, provenance, duplicates = {}, [], []
     # Versions from different projects cannot be compared. Source priority wins.
@@ -155,19 +172,17 @@ def main():
     else:
         fetch = fetch_json
         # Discover new repository URLs from the upstream directory every run.
-        try:
-            db = fetch(config['discoveryUrl'])
-            if not isinstance(db, list):
-                raise ValueError('Invalid directory')
-            known = {s['url'] for s in sources}
-            for entry in db:
-                url = entry.get('url') if isinstance(entry, dict) else entry
-                if valid_url(url) and url not in known:
-                    sources.append({'url': url, 'priority': len(sources), 'enabled': True, 'note': 'Discovered from upstream directory'})
-                    known.add(url)
-            write_json('sources.json', config)
-        except Exception as error:
-            print('Discovery unavailable; retaining configured sources:', str(error)[:200])
+        known = {s['url'] for s in sources}
+        directories = config.get('discoveryUrls', [config.get('discoveryUrl')])
+        for directory in directories:
+            try:
+                for url in directory_entries(fetch(directory)):
+                    if url not in known:
+                        sources.append({'url': url, 'priority': len(sources), 'enabled': True, 'note': 'Discovered from ' + directory})
+                        known.add(url)
+            except Exception as error:
+                print('Discovery unavailable; retaining configured sources:', directory, str(error)[:200])
+        write_json('sources.json', config)
     active = [s for s in sources if s.get('enabled', True)]
     with futures.ThreadPoolExecutor(max_workers=10) as pool:
         results = list(pool.map(lambda s: collect_source(s, fetch), active))

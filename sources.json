@@ -282,6 +282,131 @@
       "priority": 46,
       "enabled": true,
       "note": ""
+    },
+    {
+      "url": "https://repo.bigbullapp.com/repo.json",
+      "priority": 47,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+      "priority": 48,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json",
+      "priority": 49,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json",
+      "priority": 50,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/builds/repo.json",
+      "priority": 51,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/manitux-app/cs-plugins/refs/heads/main/repo.json",
+      "priority": 52,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+      "priority": 53,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/master/repo.json",
+      "priority": 54,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+      "priority": 55,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/refs/heads/master/repo.json",
+      "priority": 56,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+      "priority": 57,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json",
+      "priority": 58,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/builds/repo.json",
+      "priority": 59,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+      "priority": 60,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/refs/heads/main/repo.json",
+      "priority": 61,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
+      "priority": 62,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json",
+      "priority": 63,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/GD2021/CDEScript/refs/heads/main/repo.json",
+      "priority": 64,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
+      "priority": 65,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/repo.json",
+      "priority": 66,
+      "enabled": true,
+      "note": "User-provided CloudStreamRepoManager directory; filtered to CloudStream platform"
     }
+  ],
+  "discoveryUrls": [
+    "https://raw.githubusercontent.com/recloudstream/cs-repos/master/repos-db.json",
+    "https://raw.githubusercontent.com/liberta09/CloudStreamRepoManager/main/central_repos.json"
   ]
 }
+
