@@ -22,10 +22,17 @@ def valid_url(value):
     u = urllib.parse.urlsplit(value)
     return u.scheme == 'https' and bool(u.hostname) and not u.username and not u.password
 
+def request_url(value):
+    # urllib requires ASCII paths; upstream filenames can contain Turkish letters/spaces.
+    u = urllib.parse.urlsplit(value)
+    return urllib.parse.urlunsplit((u.scheme, u.netloc,
+        urllib.parse.quote(u.path, safe="/%:@!$&'()*+,;=-._~"),
+        urllib.parse.quote(u.query, safe="%=&+/:?@!$'()*,-._~"), ''))
+
 def fetch_json(url):
     if not valid_url(url):
         raise ValueError('HTTPS URL required')
-    request = urllib.request.Request(url, headers={'User-Agent': 'BlackSnake-CloudStream-Catalog/1.0'})
+    request = urllib.request.Request(request_url(url), headers={'User-Agent': 'BlackSnake-CloudStream-Catalog/1.0'})
     last = None
     for attempt in range(3):
         try:
@@ -59,7 +66,7 @@ def verify_package(p):
     """Download and inspect package bytes without loading any plugin code."""
     row = {'url': p['url'], 'internalName': p['internalName']}
     try:
-        req = urllib.request.Request(p['url'], headers={'User-Agent': 'BlackSnake-CloudStream-Catalog/1.0'})
+        req = urllib.request.Request(request_url(p['url']), headers={'User-Agent': 'BlackSnake-CloudStream-Catalog/1.0'})
         with urllib.request.urlopen(req, timeout=30) as response:
             if not valid_url(response.url):
                 raise ValueError('Unsafe redirect')
