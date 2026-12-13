@@ -1,0 +1,35 @@
+name: Update CloudStream catalogs
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - update.py
+      - sources.json
+      - .github/workflows/update.yml
+permissions:
+  contents: write
+concurrency:
+  group: catalog-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh upstream metadata
+        run: python update.py --verify-packages
+      - name: Commit catalog updates
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add repo.json repo-global.json repo-live.json plugins.json plugins-tr.json status.json provenance.json cache.json sources.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh CloudStream catalogs and source health'
+            git push
+          fi
