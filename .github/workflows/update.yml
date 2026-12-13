@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - update.py
+      - update_iptv.py
       - sources.json
       - .github/workflows/update.yml
 permissions:
@@ -31,5 +32,27 @@ jobs:
           git add repo.json repo-global.json repo-live.json plugins.json plugins-tr.json status.json provenance.json cache.json sources.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh CloudStream catalogs and source health'
+            git push
+          fi
+  iptv:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh live TV playlist and check HLS manifests
+        run: python update_iptv.py
+      - name: Commit M3U and health report
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add iptv-tr.m3u iptv-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh live TV M3U and manifest checks'
             git push
           fi
