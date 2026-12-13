@@ -5136,5 +5136,1167 @@
     "url": "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/AnimesFHD.cs3",
     "version": 2,
     "cached": false
+  },
+  {
+    "internalName": "NetShort",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/NetShort.cs3?v=19c979b74aaf",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "WioShort",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/WioShort.cs3?v=8d8342228837",
+    "version": 6,
+    "cached": false
+  },
+  {
+    "internalName": "TryDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/TryDrama.cs3?v=5b1bc8d36e1b",
+    "version": 20,
+    "cached": false
+  },
+  {
+    "internalName": "GreatDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/greatDRAMA.cs3?v=2d3b343011dc",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "DramaBox",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/DramaBox.cs3?v=3f215dab7dfa",
+    "version": 23,
+    "cached": false
+  },
+  {
+    "internalName": "DmaxDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/dmaxDRAMA.cs3?v=de539d603190",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "HiDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/hiDRAMA.cs3?v=dd7a806741bf",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "LoveDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/loveDRAMA.cs3?v=95f437e3f257",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "MinuteDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/MinuteDrama.cs3?v=dc92a8a9354a",
+    "version": 16,
+    "cached": false
+  },
+  {
+    "internalName": "FreeDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/freeDRAMA.cs3?v=5f3be1add82c",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "OiDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/oiDRAMA.cs3?v=3b72f04b0ba1",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "MicroDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/MicroDrama.cs3?v=344d173b9703",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "MuseDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/MuseDrama.cs3?v=e557c4e2567d",
+    "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "MyDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/MyDrama.cs3?v=8156294f1a79",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "ShotShort",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/ShotShort.cs3?v=92d5fdfde5df",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "ShortMax",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/ShortMax.cs3?v=9190e6921f7d",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "CizgiPortal",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiPortal.cs3?v=5cc9e719367b",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "CizgiFilmIzleInfo",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiFilmIzleInfo.cs3?v=920e4ba209a7",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "IzleOyna",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/IzleOyna.cs3?v=bcd8b61b979d",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "CizgiFilmTv",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiFilmTv.cs3?v=f79fbf793139",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "CizgiDiziNet",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiDiziNet.cs3?v=32f05da2f9e1",
+    "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "DiziPalGuncel",
+    "source": "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json",
+    "url": "https://raw.githubusercontent.com/neoser1984/neowatch/builds/DiziPalGuncel.cs3",
+    "version": 8,
+    "cached": false
+  },
+  {
+    "internalName": "DiziPalOrjinal",
+    "source": "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json",
+    "url": "https://raw.githubusercontent.com/neoser1984/neowatch/builds/DiziPalOrjinal.cs3",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "NeoTeshis",
+    "source": "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json",
+    "url": "https://raw.githubusercontent.com/neoser1984/neowatch/builds/NeoTeshis.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "WebDramaTurkey",
+    "source": "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json",
+    "url": "https://raw.githubusercontent.com/neoser1984/neowatch/builds/WebDramaTurkey.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "MegaWio",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioLand/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/MegaWio.cs3?v=a4030babdc5e",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "SetFilm",
+    "source": "https://raw.githubusercontent.com/manitux-app/cs-plugins/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/manitux-app/cs-plugins/main/builds/SetFilm.cs3",
+    "version": 6,
+    "cached": false
+  },
+  {
+    "internalName": "AileTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AileTV.cs3",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "AltiYuzAltmisAltiFilmIzle",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AltiYuzAltmisAltiFilmIzle.cs3",
+    "version": 8,
+    "cached": false
+  },
+  {
+    "internalName": "AnizmProvider",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/AnizmProvider.cs3",
+    "version": 25,
+    "cached": false
+  },
+  {
+    "internalName": "ArcanaDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ArcanaDrama.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "AsidbDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AsidbDrama.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "BingeBang",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/BingeBang.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "Catcast",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Catcast.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "CineCat",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CineCat.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "CineSimkl",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CineSimkl.cs3",
+    "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "ClipBox",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ClipBox.cs3",
+    "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "CNCVerseDisneyPlus",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CNCVerseDisneyPlus.cs3",
+    "version": 8,
+    "cached": false
+  },
+  {
+    "internalName": "CNCVerseNetflix",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CNCVerseNetflix.cs3",
+    "version": 8,
+    "cached": false
+  },
+  {
+    "internalName": "CNCVersePrimeVideo",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CNCVersePrimeVideo.cs3",
+    "version": 8,
+    "cached": false
+  },
+  {
+    "internalName": "DDiziAlternatif",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DDiziAlternatif.cs3",
+    "version": 8,
+    "cached": false
+  },
+  {
+    "internalName": "DiziPalHub",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziPalHub.cs3",
+    "version": 29,
+    "cached": false
+  },
+  {
+    "internalName": "DiziPalOriginal",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziPalOriginal.cs3",
+    "version": 10,
+    "cached": false
+  },
+  {
+    "internalName": "Donkey",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Donkey.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "DramaFlix",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DramaFlix.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "EloDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/EloDrama.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "FilmIzzle",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FilmIzzle.cs3",
+    "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "FlickReels",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FlickReels.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "FlixNetwork",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FlixNetwork.cs3",
+    "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "HDFilmIzleInk",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HDFilmIzleInk.cs3",
+    "version": 11,
+    "cached": false
+  },
+  {
+    "internalName": "HDFilmIzleVip",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HDFilmIzleVip.cs3",
+    "version": 11,
+    "cached": false
+  },
+  {
+    "internalName": "HintFilmIzle",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HintFilmIzle.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "Konflix",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Konflix.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "LiderFilmIzle",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/LiderFilmIzle.cs3",
+    "version": 10,
+    "cached": false
+  },
+  {
+    "internalName": "LightFlix",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/LightFlix.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "McDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/McDrama.cs3",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "MoreShort",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/MoreShort.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "MtDrama",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/MtDrama.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "NetTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/NetTV.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "NewTVLive",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/NewTVLive.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "SevenReels",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SevenReels.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "ShortsWave",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ShortsWave.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "SinemaGG",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SinemaGG.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "SinemaTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SinemaTV.cs3",
+    "version": 9,
+    "cached": false
+  },
+  {
+    "internalName": "SportsReplay",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SportsReplay.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "StardustTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/StardustTV.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "TrAnimeIzle",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/TrAnimeIzle.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "TRSesliKitap",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/TRSesliKitap.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "Velarium",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Velarium.cs3",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "VibeShort",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/VibeShort.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "Wfilmizle",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/Wfilmizle.cs3?v=8596708419a6",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "WioCinema",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/WioCinema.cs3",
+    "version": 13,
+    "cached": false
+  },
+  {
+    "internalName": "WioIPTVPanels",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/WioIPTVPanels.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "WioSpor",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/WioSpor.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "Youku",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Youku.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "EnglishW",
+    "source": "https://raw.githubusercontent.com/ctnkyaumt/cstest/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/builds/EnglishW.cs3",
+    "version": 22,
+    "cached": false
+  },
+  {
+    "internalName": "Filmmirasım",
+    "source": "https://raw.githubusercontent.com/ctnkyaumt/cstest/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/builds/Filmmirasım.cs3",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "TurkishW",
+    "source": "https://raw.githubusercontent.com/ctnkyaumt/cstest/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/builds/TurkishW.cs3",
+    "version": 94,
+    "cached": false
+  },
+  {
+    "internalName": "AlbaniaLive",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/AlbaniaLive_v2.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "BCSports",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BCSports_v49.cs3",
+    "version": 49,
+    "cached": false
+  },
+  {
+    "internalName": "BOAT",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v110.cs3",
+    "version": 110,
+    "cached": false
+  },
+  {
+    "internalName": "Dizi77",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/Dizi77_v2.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "DominoTV",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/DominoTV_v9.cs3",
+    "version": 9,
+    "cached": false
+  },
+  {
+    "internalName": "FrameXTV",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/FrameXTV_v3.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "HDFilmcehennemiLand",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/HDFilmcehennemiLand_v7.cs3",
+    "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "inatbox-bc",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/inatbox-bc_v29.cs3",
+    "version": 29,
+    "cached": false
+  },
+  {
+    "internalName": "LoveFilmizle",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/LoveFilmizle_v4.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "Puhu",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/Puhu_v4.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "rectv-bc",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/rectv-bc_v10.cs3",
+    "version": 10,
+    "cached": false
+  },
+  {
+    "internalName": "SeyirTURK",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/SeyirTURK_v7.cs3",
+    "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "UltraFilm",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/UltraFilm_v4.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "TurkMegaSaglayici",
+    "source": "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/refs/heads/master/repo.json",
+    "url": "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/builds/TurkMegaSaglayici.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "AniworldMC",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/AniworldMC.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "DDizi - Latte",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/DDizi - Latte.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "DiziFun - Latte",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/DiziFun - Latte.cs3",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "GoFilmIzle - Latte",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/GoFilmIzle - Latte.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "KICK Türkiye - Latte",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/KICK Türkiye - Latte.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "myway TV - Latte",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/myway TV - Latte.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "Müzik TV ve Radyo - Latte",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/Müzik TV ve Radyo - Latte.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "powerboard Dizi - Latte",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/powerboard Dizi - Latte.cs3",
+    "version": 6,
+    "cached": false
+  },
+  {
+    "internalName": "powerboard Sinema - Latte",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/powerboard Sinema - Latte.cs3",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "Tv Bahçesi - Latte",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/Tv Bahçesi - Latte.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "WebDramaTurkey - Latte",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/WebDramaTurkey - Latte.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "YouTube Özel - Latte",
+    "source": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/YouTube Özel - Latte.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "YerelDiziler",
+    "source": "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Sertel392/Makotogecici/main/YerelDiziler.cs3",
+    "version": 14,
+    "cached": false
+  },
+  {
+    "internalName": "TorrentFilm",
+    "source": "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Sertel392/Makotogecici/main/TorrentFilm.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "YerelProgramlar",
+    "source": "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Sertel392/Makotogecici/main/YerelProgramlar.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "AsyaFilmIzlesene",
+    "source": "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Sertel392/Makotogecici/main/AsyaFilmIzlesene.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "WioSinema",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioSinema/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/WioSinema.cs3?v=8557b300e304",
+    "version": 103,
+    "cached": false
+  },
+  {
+    "internalName": "TurkishCineStream",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioSinema/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/TurkishCineStream.cs3?v=8490832e53db",
+    "version": 26,
+    "cached": false
+  },
+  {
+    "internalName": "Deokwave",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioSinema/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Deokwave.cs3?v=6accd7841331",
+    "version": 14,
+    "cached": false
+  },
+  {
+    "internalName": "ArdaSpor",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/ArdaSpor.cs3?v=2944961cee66",
+    "version": 12,
+    "cached": false
+  },
+  {
+    "internalName": "AslanTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/AslanTV.cs3?v=c7ad4d0ca654",
+    "version": 13,
+    "cached": false
+  },
+  {
+    "internalName": "AtomSpor",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/AtomSpor.cs3?v=bd733112e552",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "BasketballVideo",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/BasketballVideo.cs3?v=1114aa4a1ffd",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "BetmatikTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/BetmatikTV.cs3?v=ff17447c948b",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "BeyazElma",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/BeyazElma.cs3?v=4948e352375d",
+    "version": 12,
+    "cached": false
+  },
+  {
+    "internalName": "BirdirbirIPTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/BirdirbirIPTV.cs3?v=a57408a2254d",
+    "version": 28,
+    "cached": false
+  },
+  {
+    "internalName": "CiftD2M",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/CiftD2M.cs3?v=b6896901f518",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "Crex",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/Crex.cs3?v=1d9ba5e74323",
+    "version": 9,
+    "cached": false
+  },
+  {
+    "internalName": "DaddyLive",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/DaddyLive.cs3?v=dcdfb3739406",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "DomatesTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/DomatesTV.cs3?v=a458f3331ff4",
+    "version": 6,
+    "cached": false
+  },
+  {
+    "internalName": "InterSporTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/InterSporTV.cs3?v=edb8f888196e",
+    "version": 10,
+    "cached": false
+  },
+  {
+    "internalName": "JestYayin",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/JestYayin.cs3?v=b42b08a9105f",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "KacakSpor",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KacakSpor.cs3?v=7932cf040989",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "KoalaTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KoalaTV.cs3?v=c813e1be8f76",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "KralSporHD",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KralSporHD.cs3?v=62c6cd0bd055",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "LeoTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/LeoTV.cs3?v=dbce2939ae71",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "MacKeyfi",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/MacKeyfi.cs3?v=be1fa09cd281",
+    "version": 10,
+    "cached": false
+  },
+  {
+    "internalName": "MahsunSports",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/MahsunSports.cs3?v=25e1f1d1f863",
+    "version": 9,
+    "cached": false
+  },
+  {
+    "internalName": "NebulaSports",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/NebulaSports.cs3?v=2fce527406e7",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "NetVGold",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/NetVGold.cs3?v=c9c5ba8d9cae",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "Ntvs",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/Ntvs.cs3?v=e102ed9fad9f",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "PapazSports",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/PapazSports.cs3?v=1c6e2b5b8aca",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "PatronHD",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/PatronHD.cs3?v=ee04166393f2",
+    "version": 17,
+    "cached": false
+  },
+  {
+    "internalName": "SelcukSports",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/SelcukSports.cs3?v=2c7813632c35",
+    "version": 12,
+    "cached": false
+  },
+  {
+    "internalName": "StbTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/StbTV.cs3?v=64e0adef2cc4",
+    "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "StreamEast",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/StreamEast.cs3?v=1580e234f1ab",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "Taraftarium24",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/Taraftarium24.cs3?v=e56f19bb0def",
+    "version": 14,
+    "cached": false
+  },
+  {
+    "internalName": "TimStreams",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/TimStreams.cs3?v=0512185930a0",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "TRGoals",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/TRGoals.cs3?v=b6fd54dc05d4",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "TurkSpor",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/TurkSpor.cs3?v=acfb5fc154cb",
+    "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "VegolTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/VegolTV.cs3?v=43f41ab9a882",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "VionTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/VionTV.cs3?v=0ecdb893ac01",
+    "version": 10,
+    "cached": false
+  },
+  {
+    "internalName": "VivoXSpor",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/VivoXSpor.cs3?v=f8dd765ea7df",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "Warflix",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/Warflix.cs3?v=953bc2a29668",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "WioMulti",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioMulti.cs3?v=6dd0bb027803",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "WioSync",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSync.cs3?v=05839cdc2a86",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "ZbahisTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/ZbahisTV.cs3?v=390973708658",
+    "version": 10,
+    "cached": false
+  },
+  {
+    "internalName": "TRLive",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/TRLive.cs3?v=cc2a0bdc3476",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "DiziYo",
+    "source": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/builds/DiziYo.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "FilmHane",
+    "source": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/builds/FilmHane.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "IzleAI",
+    "source": "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/IzleAI.cs3",
+    "version": 8,
+    "cached": false
+  },
+  {
+    "internalName": "SporTV",
+    "source": "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/SporTV.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "KoolTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KoolTV.cs3?v=bf354d6dcbf4",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "Filmİzlesene",
+    "source": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/Filmİzlesene.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "GolgeTV",
+    "source": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/GolgeTV.cs3",
+    "version": 6,
+    "cached": false
+  },
+  {
+    "internalName": "iptvSevenler",
+    "source": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/iptvSevenler.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "OxAx",
+    "source": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/OxAx.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "PornHub",
+    "source": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/PornHub.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "SpankBang",
+    "source": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/SpankBang.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "Tafdi",
+    "source": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/Tafdi.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "TurkSCanliTV",
+    "source": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/TurkSCanliTV.cs3",
+    "version": 6,
+    "cached": false
+  },
+  {
+    "internalName": "Twitch",
+    "source": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/Twitch.cs3",
+    "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "UncutMaza",
+    "source": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/UncutMaza.cs3",
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "TavsiyeFilmIzle",
+    "source": "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/TavsiyeFilmIzle.cs3?v=b64c710472ecba548b38390940eaf6e124252081941c9fa81253665dd90611f6",
+    "version": 3,
+    "cached": false
   }
 ]
