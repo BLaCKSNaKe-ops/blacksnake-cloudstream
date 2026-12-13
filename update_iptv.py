@@ -67,9 +67,7 @@ def playlist(rows):
  lines = ["#EXTM3U", "#PLAYLIST:BLaCKSNaKe Canlı TV"]
  for r in rows:
   lines += [f'#EXTINF:-1 tvg-id="{r["id"]}" group-title="{r["group"]}",{r["name"]}',r["url"]]
- return "
-".join(lines)+"
-"
+ return "\n".join(lines)+"\n"
 def main():
  parser=argparse.ArgumentParser()
  parser.add_argument("--input",type=Path,help="Captured playlist; no live checks")
@@ -87,8 +85,7 @@ def main():
   "mode":"captured_metadata" if args.input else "live_manifests",
   "accessibleManifests":sum(r.get("manifestAccessible") is True for r in checks),"playbackTested":False,
   "note":"Separate live-TV playlist; not a conversion of movie/series plugins. HTTP/HLS checks do not prove playback; region restrictions may affect checks.","checks":checks}
- for name,body in [("iptv-tr.m3u",playlist(rows)),("iptv-status.json",json.dumps(report,ensure_ascii=False,indent=2)+"
-")]:
+ for name,body in [("iptv-tr.m3u",playlist(rows)),("iptv-status.json",json.dumps(report,ensure_ascii=False,indent=2)+"\n")]:
   out=ROOT/name
   temp=out.with_suffix(out.suffix+".tmp")
   temp.write_text(body,encoding="utf-8")
