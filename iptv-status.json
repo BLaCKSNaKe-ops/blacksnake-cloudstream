@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-13T19:27:52.280909+00:00",
+  "checkedAt": "2026-12-14T01:57:36.547993+00:00",
   "source": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u",
   "channels": 51,
   "mode": "live_manifests",
-  "accessibleManifests": 39,
+  "accessibleManifests": 46,
   "playbackTested": false,
   "note": "Separate live-TV playlist; not a conversion of movie/series plugins. HTTP/HLS checks do not prove playback; region restrictions may affect checks.",
   "checks": [
@@ -20,8 +20,8 @@
       "name": "A Para (1080p)",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8",
       "group": "Ekonomi",
-      "manifestAccessible": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "BloombergHT.tr@SD",
@@ -68,16 +68,16 @@
       "name": "A2TV (1080p)",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8",
       "group": "Genel",
-      "manifestAccessible": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "ATV.tr@SD",
       "name": "ATV (1080p)",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
       "group": "Genel",
-      "manifestAccessible": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "BeyazTV.tr@SD",
@@ -124,8 +124,8 @@
       "name": "NOW (720p)",
       "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
       "group": "Genel",
-      "manifestAccessible": false,
-      "error": "The read operation timed out"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "ShowTV.tr@SD",
@@ -220,8 +220,8 @@
       "name": "A Haber (1080p)",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
       "group": "Haber",
-      "manifestAccessible": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "HalkTV.tr@SD",
@@ -372,8 +372,8 @@
       "name": "A Spor (1080p)",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
       "group": "Spor",
-      "manifestAccessible": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "TRTSporYildiz.tr@SD",
@@ -388,8 +388,8 @@
       "name": "Minika Cocuk (720p)",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
       "group": "Çocuk",
-      "manifestAccessible": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "MinikaGo.tr@SD",
