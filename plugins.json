@@ -173,10 +173,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkAfterDark.png",
-    "fileHash": "sha256-cae2f3a4c6cacc7546796e3f8dae55b1a7fb340abdeb382d71d34673422a6184",
+    "fileHash": "sha256-f5589b5d579fdd53b47eb945b3422ab794a8744a2abe02f5eb6d423d63e4b77e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-    "fileSize": 95657,
+    "fileSize": 95658,
     "status": 3,
     "language": "fr",
     "authors": [
@@ -186,7 +186,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 113,
+    "version": 115,
     "internalName": "AfterDark",
     "description": "AfterDark / GoStrm - catalogue et lecture natifs",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
@@ -1670,14 +1670,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "name": "AniPm",
     "internalName": "AniPm",
     "authors": [
       "Phisher98"
     ],
     "description": "AniPm - Watch Anime Online Free",
-    "fileSize": 255754,
+    "fileSize": 257278,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -1687,7 +1687,7 @@
     ],
     "iconUrl": "https://a.favicon.im/ani.pm?larger=true",
     "apiVersion": 1,
-    "fileHash": "sha256-bb3c354e12f5a4e93d193d8b0119593124756db0608c5df7ecd0b15264c23371"
+    "fileHash": "sha256-c868b13a24d98ff46c3f321f56f1feda8682192aac2ebd4dc145fe967da140cd"
   },
   {
     "iconUrl": "https://anirex.to/images/fav.png",
@@ -1825,6 +1825,26 @@
     "iconUrl": "https://anivortex.in/images/anivortex_logo_transparent.webp",
     "apiVersion": 1,
     "fileHash": "sha256-33367eb0691cd127232106e67b5eaba03e52d75bca7c5e7c6292f6e30678abba"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/AniWatchTR_v1.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "AniWatchTR",
+    "internalName": "AniWatchTR",
+    "authors": [
+      "Dr.Octagon"
+    ],
+    "description": "AniWatch TR'nin Türkçe altyazılı anime ve film kataloğu.",
+    "fileSize": 29591,
+    "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=aniwatchtr.com&sz=%size%",
+    "apiVersion": 1
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniWaves.cs3",
@@ -4563,11 +4583,11 @@
     "fileHash": "sha256-add4afab495d90552457e036778158838273b0bf28ee3b789392bc2653c62ae8"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizibox.png",
-    "fileHash": "sha256-36627ca0c832476ff9bea6a1f9eb89761abc8b7afebb7978f889782325144dd5",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-de10fb0542f7cb5eb8ad6081575dcb749eaab086ccb6cd836ac014d1b4476f3f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 190282,
+    "fileSize": 190281,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4577,7 +4597,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "DDiziBox",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
@@ -5498,11 +5518,11 @@
     "name": "Dizirella"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/diziroll.png",
-    "fileHash": "sha256-cf257d91678cead65e003464e8b365a3d706eb1f7f87987fdbb69a120ffe56df",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-fcde77f1d9fba72dc8c3936e9e7b12a099a8857a10b55f9c32bf35d73f4b7cb1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 198238,
+    "fileSize": 198260,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5511,7 +5531,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "DiziRoll",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3",
@@ -5539,11 +5559,11 @@
     "name": "DiziSol"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizist.png",
-    "fileHash": "sha256-aec870439f7d7c6902947f7a6c2354357084ac2242562c3c65ae18146d36d2ea",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-6b2f6859539dab17fdb830bb8f04e019edb32918b4f4eada865a624baa29f81b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 203575,
+    "fileSize": 203609,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5552,7 +5572,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 19,
+    "version": 20,
     "internalName": "Dizist",
     "description": "Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
@@ -10213,11 +10233,11 @@
     "name": "LibriVoxAudiobook"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/liderfilm.png",
-    "fileHash": "sha256-33b7b398a455566f4fb020184f14b1e9620025f5ddedd9d532def08171a27f00",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-6f28add5163dac2b690da2fcc268a6086932113ae43737f15e6e836cc73bad72",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 196836,
+    "fileSize": 197702,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -10227,7 +10247,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "LiderFilm",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LiderFilm.cs3",
@@ -15287,7 +15307,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 748,
+    "version": 750,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -15295,7 +15315,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2371271,
+    "fileSize": 2372817,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -15308,7 +15328,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-46556faa04c5cd37cc313caf13bb88d6a806af95e0ca60678b173e13018cc748"
+    "fileHash": "sha256-49031ad90b9ffe8dcf90a50b1d004541428f8012c6868bd50ff391dd656e9a77"
   },
   {
     "version": 11,

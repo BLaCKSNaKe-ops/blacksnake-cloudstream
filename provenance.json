@@ -1046,7 +1046,7 @@
     "internalName": "AniPm",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
-    "version": 3,
+    "version": 4,
     "cached": false
   },
   {
@@ -1445,7 +1445,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 748,
+    "version": 750,
     "cached": false
   },
   {
@@ -3671,7 +3671,7 @@
     "internalName": "AfterDark",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
-    "version": 113,
+    "version": 115,
     "cached": false
   },
   {
@@ -4392,7 +4392,7 @@
     "internalName": "DDiziBox",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
@@ -4455,7 +4455,7 @@
     "internalName": "DiziRoll",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
@@ -4546,7 +4546,7 @@
     "internalName": "Dizist",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
-    "version": 19,
+    "version": 20,
     "cached": false
   },
   {
@@ -4686,7 +4686,7 @@
     "internalName": "LiderFilm",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LiderFilm.cs3",
-    "version": 10,
+    "version": 11,
     "cached": false
   },
   {
@@ -5688,6 +5688,13 @@
     "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
     "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/AlbaniaLive_v2.cs3",
     "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "AniWatchTR",
+    "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/AniWatchTR_v1.cs3",
+    "version": 1,
     "cached": false
   },
   {
