@@ -3365,10 +3365,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-47bfdec6d69f0fe7c512baa30e3a47c20ad2f7d95daa3da3ab3b7a387aa0a27c",
+    "fileHash": "sha256-a3195309d4f55c5b8ad38b0aedf22e1371a12cbf60dda335640e5cdd46729222",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 255273,
+    "fileSize": 260968,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3378,7 +3378,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 20,
+    "version": 21,
     "internalName": "InatTV",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3",

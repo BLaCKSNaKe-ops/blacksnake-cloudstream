@@ -337,8 +337,8 @@
     "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v12.cs3",
     "description": "AllOtt - Netflix, Hotstar, Disney+ & Prime Video in ONE install (multi-audio playback)",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/allforu-logo.jpg",
-    "fileHash": "sha256-e8c96364ad809eaa96e66ce3fcc1439a3537ed6cb67f7d92057667f662606750",
-    "fileSize": 113561
+    "fileHash": "sha256-ff90e2c4aa4ffacbe234a5c6e64a4fafcb285469c094f334d289b3b0ba8433bb",
+    "fileSize": 113869
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Alooytv.cs3",
@@ -8663,10 +8663,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-47bfdec6d69f0fe7c512baa30e3a47c20ad2f7d95daa3da3ab3b7a387aa0a27c",
+    "fileHash": "sha256-a3195309d4f55c5b8ad38b0aedf22e1371a12cbf60dda335640e5cdd46729222",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 255273,
+    "fileSize": 260968,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -8676,7 +8676,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 20,
+    "version": 21,
     "internalName": "InatTV",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3",
