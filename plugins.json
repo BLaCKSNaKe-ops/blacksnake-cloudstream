@@ -173,10 +173,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkAfterDark.png",
-    "fileHash": "sha256-a02e87f2850a544500a6883d26a6a72804b40252a355ef0ad9e0e6af32d5af0e",
+    "fileHash": "sha256-dfcba4ccf3d74dc7dd2ae901948359a8d4c3d6f023b277ee87acc57722ebcf60",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-    "fileSize": 130696,
+    "fileSize": 212147,
     "status": 3,
     "language": "fr",
     "authors": [
@@ -186,7 +186,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 124,
+    "version": 127,
     "internalName": "AfterDark",
     "description": "AfterDark / GoStrm - catalogue et lecture natifs",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
@@ -341,7 +341,7 @@
     "fileSize": 113869
   },
   {
-    "version": 5,
+    "version": 7,
     "internalName": "AllTV4U",
     "name": "AllTV4U",
     "pluginClassName": "com.allforu.AllTv4uPlugin",
@@ -357,11 +357,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v5.cs3",
-    "description": "AllTV4U - Multi-server Live TV, Movies & Series (Xtream + portal) with country/language setup, flags, counts, likes & ratings, and separate Home rails",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v7.cs3",
+    "description": "AllTV4U - Multi-server Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/alltv4u.png",
-    "fileHash": "sha256-41b947dbaa97e653a6fd3a172c6e89b1542c6b7d322056636dde17eab95b1341",
-    "fileSize": 119340
+    "fileHash": "sha256-4420bf2e6e83fdac85f924e523c18c2baa5b2b278caa1b12083854fdda4f4e70",
+    "fileSize": 121170
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Alooytv.cs3",
@@ -5070,10 +5070,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-296488b63c565e5296b128244230c1cb19fcac147c022e1d4734e26f830d3ab4",
+    "fileHash": "sha256-3640edc5cede6c233700cf0f745a251cd9e87cd0da8cdbe515dc0319aca1ffc2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 201632,
+    "fileSize": 201623,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5084,7 +5084,7 @@
       "Movie",
       "Anime"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "DiziCehennemi",
     "description": "Türkçe film, dizi ve anime arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
@@ -6306,7 +6306,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1141607,
+    "fileSize": 1144389,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6315,7 +6315,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-70a68cc88b94d20bfa7141104f7c29e059e274975b7f49e35f793a9fbf6408d6"
+    "fileHash": "sha256-7d1cbc6581fe70d999c411907fe7109923ee7d79596cc77b41980ebb6659ea2a"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",

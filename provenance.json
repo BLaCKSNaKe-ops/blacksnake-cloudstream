@@ -3671,7 +3671,7 @@
     "internalName": "AfterDark",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
-    "version": 124,
+    "version": 127,
     "cached": false
   },
   {
@@ -3880,8 +3880,8 @@
   {
     "internalName": "AllTV4U",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v5.cs3",
-    "version": 5,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v7.cs3",
+    "version": 7,
     "cached": false
   },
   {
@@ -4448,7 +4448,7 @@
     "internalName": "DiziCehennemi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
-    "version": 10,
+    "version": 11,
     "cached": false
   },
   {

@@ -1576,10 +1576,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-296488b63c565e5296b128244230c1cb19fcac147c022e1d4734e26f830d3ab4",
+    "fileHash": "sha256-3640edc5cede6c233700cf0f745a251cd9e87cd0da8cdbe515dc0319aca1ffc2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 201632,
+    "fileSize": 201623,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1590,7 +1590,7 @@
       "Movie",
       "Anime"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "DiziCehennemi",
     "description": "Türkçe film, dizi ve anime arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
