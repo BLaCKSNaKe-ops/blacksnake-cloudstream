@@ -3671,7 +3671,14 @@
     "internalName": "AfterDark",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
-    "version": 115,
+    "version": 124,
+    "cached": false
+  },
+  {
+    "internalName": "AnimeSama",
+    "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AnimeSama.cs3",
+    "version": 9,
     "cached": false
   },
   {
@@ -3861,6 +3868,13 @@
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
     "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NextGenTV-v12.cs3",
     "version": 12,
+    "cached": false
+  },
+  {
+    "internalName": "Cinebetix",
+    "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v3.cs3",
+    "version": 3,
     "cached": false
   },
   {
@@ -5119,8 +5133,8 @@
   {
     "internalName": "North",
     "source": "https://raw.githubusercontent.com/sealinwater/north/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/sealinwater/north/builds/North.cs3?v=54",
-    "version": 54,
+    "url": "https://raw.githubusercontent.com/sealinwater/north/builds/North.cs3?v=55",
+    "version": 55,
     "cached": false
   },
   {
@@ -5903,8 +5917,8 @@
   {
     "internalName": "WioSinema",
     "source": "https://raw.githubusercontent.com/Wiojelt/WioSinema/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/WioSinema.cs3?v=8557b300e304",
-    "version": 103,
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/WioSinema.cs3?v=27ef4c08d95b",
+    "version": 104,
     "cached": false
   },
   {
@@ -6225,7 +6239,7 @@
   {
     "internalName": "KoolTV",
     "source": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KoolTV.cs3?v=bf354d6dcbf4",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KoolTV.cs3?v=bf354d6dcbf4_1797277939",
     "version": 1,
     "cached": false
   },
