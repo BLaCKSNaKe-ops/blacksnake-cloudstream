@@ -341,6 +341,29 @@
     "fileSize": 113869
   },
   {
+    "version": 2,
+    "internalName": "AllTV4U",
+    "name": "AllTV4U",
+    "pluginClassName": "com.allforu.AllTv4uPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "en",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v2.cs3",
+    "description": "AllTV4U - Premium Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails",
+    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/alltv4u.png",
+    "fileHash": "sha256-ad5a996b4486e326cc826703658a94bab76e1005d824e9a5610efeef022f200c",
+    "fileSize": 92586
+  },
+  {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Alooytv.cs3",
     "status": 1,
     "version": 3,
@@ -1265,10 +1288,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkAnimeSama.png",
-    "fileHash": "sha256-cf3e7d4075bfab9f2d995670fa35a4d2c6cce3e3a9f5b7c994cb2253a6423cf5",
+    "fileHash": "sha256-a4fc62a65811aab6a7a64e71eee49143d2a4f6758d8b0228875053574473e8db",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-    "fileSize": 74683,
+    "fileSize": 128778,
     "status": 3,
     "language": "fr",
     "authors": [
@@ -1278,9 +1301,9 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 9,
+    "version": 18,
     "internalName": "AnimeSama",
-    "description": "Anime-Sama · saisons, VO/VOSTFR, VF et lecteurs de secours",
+    "description": "Anime-Sama · séries, films, OAV et séries dérivées en VF et VOSTFR",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AnimeSama.cs3",
     "name": "AnimeSama"
   },
@@ -1691,14 +1714,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
     "status": 1,
-    "version": 4,
+    "version": 6,
     "name": "AniPm",
     "internalName": "AniPm",
     "authors": [
       "Phisher98"
     ],
     "description": "AniPm - Watch Anime Online Free",
-    "fileSize": 257278,
+    "fileSize": 255776,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -1708,7 +1731,7 @@
     ],
     "iconUrl": "https://a.favicon.im/ani.pm?larger=true",
     "apiVersion": 1,
-    "fileHash": "sha256-c868b13a24d98ff46c3f321f56f1feda8682192aac2ebd4dc145fe967da140cd"
+    "fileHash": "sha256-3c0d516267e7c52be14f3659f214c25d78fd99a0fe436c2a9dc1e4af64daa44b"
   },
   {
     "iconUrl": "https://anirex.to/images/fav.png",
@@ -2392,11 +2415,11 @@
     "name": "Asyadizileriizle"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/asyafanatikleri.png",
-    "fileHash": "sha256-a6efc1558750bb484a6b9091d32088cabe75c7d81676fe8babe494f89b7650d9",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-8ff3dffdf4d2db7b19a4b0290bc1b6ed0f7a57744742efb7a0b110e08442df4f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 201671,
+    "fileSize": 201650,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2405,7 +2428,7 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 16,
+    "version": 17,
     "internalName": "AsyaFanatikleri",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
@@ -4650,11 +4673,11 @@
     "name": "DDiziBox"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizimag.png",
-    "fileHash": "sha256-c2b83090e8c69e6cc57b883a1e0b93c8e61626853d9d62a4ccb32d8655411c5b",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-84ae9f3b6de771b4255d041617af026e28ba2d742d1880861a83d051eb33adc2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 189984,
+    "fileSize": 189989,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4663,7 +4686,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "DDizimag",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
@@ -15354,7 +15377,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 750,
+    "version": 752,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -15362,7 +15385,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2372817,
+    "fileSize": 2371359,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -15375,7 +15398,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-49031ad90b9ffe8dcf90a50b1d004541428f8012c6868bd50ff391dd656e9a77"
+    "fileHash": "sha256-2dfb74535d280b5ec43d84c16202cdb38c52f1ab8cc1e1cca2538077a1396ede"
   },
   {
     "version": 11,

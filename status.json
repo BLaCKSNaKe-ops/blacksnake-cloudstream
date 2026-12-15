@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T01:55:34.633945+00:00",
+  "checkedAt": "2026-12-15T08:11:32.232103+00:00",
   "mode": "live_metadata",
   "playbackTested": false,
   "binariesTested": true,
@@ -1513,8 +1513,8 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
       "internalName": "AniPm",
       "status": "package_ok",
-      "bytes": 257278,
-      "sha256": "c868b13a24d98ff46c3f321f56f1feda8682192aac2ebd4dc145fe967da140cd"
+      "bytes": 255776,
+      "sha256": "3c0d516267e7c52be14f3659f214c25d78fd99a0fe436c2a9dc1e4af64daa44b"
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniSnatch.cs3",
@@ -1926,8 +1926,8 @@
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
       "internalName": "StreamPlay",
       "status": "package_ok",
-      "bytes": 2372817,
-      "sha256": "49031ad90b9ffe8dcf90a50b1d004541428f8012c6868bd50ff391dd656e9a77"
+      "bytes": 2371359,
+      "sha256": "2dfb74535d280b5ec43d84c16202cdb38c52f1ab8cc1e1cca2538077a1396ede"
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
@@ -4453,8 +4453,8 @@
       "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AnimeSama.cs3",
       "internalName": "AnimeSama",
       "status": "package_ok",
-      "bytes": 74683,
-      "sha256": "cf3e7d4075bfab9f2d995670fa35a4d2c6cce3e3a9f5b7c994cb2253a6423cf5"
+      "bytes": 128778,
+      "sha256": "a4fc62a65811aab6a7a64e71eee49143d2a4f6758d8b0228875053574473e8db"
     },
     {
       "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Flemmix.cs3",
@@ -4728,6 +4728,13 @@
       "status": "package_ok",
       "bytes": 50922,
       "sha256": "3acaccedd74ac5df3740f14978a0c78c8d224ca60c655abdb1d8d807808a9719"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v2.cs3",
+      "internalName": "AllTV4U",
+      "status": "package_ok",
+      "bytes": 92586,
+      "sha256": "ad5a996b4486e326cc826703658a94bab76e1005d824e9a5610efeef022f200c"
     },
     {
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/BBLive-v1.cs3",
@@ -5293,8 +5300,8 @@
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
       "internalName": "AsyaFanatikleri",
       "status": "package_ok",
-      "bytes": 201671,
-      "sha256": "a6efc1558750bb484a6b9091d32088cabe75c7d81676fe8babe494f89b7650d9"
+      "bytes": 201650,
+      "sha256": "8ff3dffdf4d2db7b19a4b0290bc1b6ed0f7a57744742efb7a0b110e08442df4f"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFilmIzle.cs3",
@@ -5405,8 +5412,8 @@
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
       "internalName": "DDizimag",
       "status": "package_ok",
-      "bytes": 189984,
-      "sha256": "c2b83090e8c69e6cc57b883a1e0b93c8e61626853d9d62a4ccb32d8655411c5b"
+      "bytes": 189989,
+      "sha256": "84ae9f3b6de771b4255d041617af026e28ba2d742d1880861a83d051eb33adc2"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DMAX.cs3",
@@ -5608,8 +5615,8 @@
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilla.cs3",
       "internalName": "Dizilla",
       "status": "package_ok",
-      "bytes": 201054,
-      "sha256": "a815dbf9cf75d47e1ef2b694529f13396a67ce0d846416f6fcfd9b7287043944"
+      "bytes": 200999,
+      "sha256": "b72b8e925cc7a4aaefab0bf53939a762d8659821238c360b3037ffdf9df0faff"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizimanya.cs3",
@@ -8289,7 +8296,7 @@
       "internalName": "rectv-bc",
       "status": "package_ok",
       "bytes": 55243,
-      "sha256": "b8d1c44d629031607fae2a4bbb11c6b6d9bdc01ed332ed901fc9ff9a1bebc15c"
+      "sha256": "0e9014faeecc13e571c4648270d7b33dd6aa60be8dd64794ccaba22a2cf6ba6e"
     },
     {
       "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/SelcukFlix_v4.cs3",
@@ -10382,14 +10389,14 @@
   "checkedSources": 63,
   "healthySources": 60,
   "turkishPlugins": 329,
-  "globalPlugins": 903,
+  "globalPlugins": 904,
   "duplicatesRemoved": 728,
   "turkishDuplicatesRemoved": 595,
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
       "priority": 0,
-      "checkedAt": "2026-12-15T01:55:12.139832+00:00",
+      "checkedAt": "2026-12-15T08:11:09.274504+00:00",
       "name": "MRC - CloudStream Türkçe Eklenti Deposu",
       "status": "metadata_ok",
       "count": 62,
@@ -10400,7 +10407,7 @@
     {
       "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/main/repo.json",
       "priority": 1,
-      "checkedAt": "2026-12-15T01:55:12.140155+00:00",
+      "checkedAt": "2026-12-15T08:11:09.274871+00:00",
       "name": "Oygy8b5F Cloudstream Repo",
       "status": "metadata_ok",
       "count": 13,
@@ -10411,7 +10418,7 @@
     {
       "url": "https://raw.githubusercontent.com/maarrem/cs-Kekik/master/repo.json",
       "priority": 2,
-      "checkedAt": "2026-12-15T01:55:12.140433+00:00",
+      "checkedAt": "2026-12-15T08:11:09.275204+00:00",
       "name": "Turkish Providers Repository | @KekikAkademi",
       "status": "metadata_ok",
       "count": 42,
@@ -10422,7 +10429,7 @@
     {
       "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
       "priority": 3,
-      "checkedAt": "2026-12-15T01:55:12.140824+00:00",
+      "checkedAt": "2026-12-15T08:11:09.275604+00:00",
       "name": "Nikyokki",
       "status": "metadata_ok",
       "count": 50,
@@ -10433,7 +10440,7 @@
     {
       "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/master/repo.json",
       "priority": 4,
-      "checkedAt": "2026-12-15T01:55:12.141065+00:00",
+      "checkedAt": "2026-12-15T08:11:09.275986+00:00",
       "name": "Turkish Providers Repository | @feroxxcs",
       "listErrors": [
         {
@@ -10447,21 +10454,21 @@
     {
       "url": "https://raw.githubusercontent.com/sarapcanagii/Pitipitii/master/repo.json",
       "priority": 5,
-      "checkedAt": "2026-12-15T01:55:12.141478+00:00",
+      "checkedAt": "2026-12-15T08:11:09.276496+00:00",
       "status": "unavailable",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/master/repo.json",
       "priority": 6,
-      "checkedAt": "2026-12-15T01:55:12.141735+00:00",
+      "checkedAt": "2026-12-15T08:11:09.276893+00:00",
       "status": "unavailable",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json",
       "priority": 7,
-      "checkedAt": "2026-12-15T01:55:12.142010+00:00",
+      "checkedAt": "2026-12-15T08:11:09.277376+00:00",
       "name": "Cloudstream providers repository",
       "status": "metadata_ok",
       "count": 5,
@@ -10472,7 +10479,7 @@
     {
       "url": "https://raw.githubusercontent.com/Gian-Fr/ItalianProvider/builds/repo.json",
       "priority": 10,
-      "checkedAt": "2026-12-15T01:55:12.142256+00:00",
+      "checkedAt": "2026-12-15T08:11:09.277778+00:00",
       "name": "Italian providers repository",
       "status": "metadata_ok",
       "count": 2,
@@ -10483,7 +10490,7 @@
     {
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/master/repo.json",
       "priority": 11,
-      "checkedAt": "2026-12-15T01:55:12.142532+00:00",
+      "checkedAt": "2026-12-15T08:11:09.278249+00:00",
       "name": "CakesTwix Providers Repository Codeberg",
       "status": "metadata_ok",
       "count": 21,
@@ -10494,7 +10501,7 @@
     {
       "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CS.json",
       "priority": 13,
-      "checkedAt": "2026-12-15T01:55:12.330235+00:00",
+      "checkedAt": "2026-12-15T08:11:09.433670+00:00",
       "name": "Megix Repo(Hindi & English)",
       "status": "metadata_ok",
       "count": 5,
@@ -10505,7 +10512,7 @@
     {
       "url": "https://git.disroot.org/ayza/FStream/raw/branch/main/repo.json",
       "priority": 14,
-      "checkedAt": "2026-12-15T01:55:12.349610+00:00",
+      "checkedAt": "2026-12-15T08:11:09.443714+00:00",
       "name": "FStream",
       "status": "metadata_ok",
       "count": 1,
@@ -10516,7 +10523,7 @@
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
       "priority": 15,
-      "checkedAt": "2026-12-15T01:55:12.350360+00:00",
+      "checkedAt": "2026-12-15T08:11:09.462893+00:00",
       "name": "Phisher Repo",
       "status": "metadata_ok",
       "count": 94,
@@ -10527,7 +10534,7 @@
     {
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
       "priority": 16,
-      "checkedAt": "2026-12-15T01:55:12.386984+00:00",
+      "checkedAt": "2026-12-15T08:11:09.497935+00:00",
       "name": "CNC Repo(All Language)",
       "status": "metadata_ok",
       "count": 46,
@@ -10538,7 +10545,7 @@
     {
       "url": "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/master/repo.json",
       "priority": 17,
-      "checkedAt": "2026-12-15T01:55:12.389433+00:00",
+      "checkedAt": "2026-12-15T08:11:09.507505+00:00",
       "name": "Luna712's CloudStream extension repository",
       "status": "metadata_ok",
       "count": 1,
@@ -10549,7 +10556,7 @@
     {
       "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
       "priority": 18,
-      "checkedAt": "2026-12-15T01:55:12.404841+00:00",
+      "checkedAt": "2026-12-15T08:11:09.520088+00:00",
       "name": "Redowan's BDIX repository",
       "status": "metadata_ok",
       "count": 11,
@@ -10560,7 +10567,7 @@
     {
       "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
       "priority": 19,
-      "checkedAt": "2026-12-15T01:55:12.496193+00:00",
+      "checkedAt": "2026-12-15T08:11:09.542781+00:00",
       "name": "3rabi عربي",
       "status": "metadata_ok",
       "count": 43,
@@ -10571,7 +10578,7 @@
     {
       "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/refs/heads/builds/repo.json",
       "priority": 20,
-      "checkedAt": "2026-12-15T01:55:12.530232+00:00",
+      "checkedAt": "2026-12-15T08:11:09.635424+00:00",
       "name": "doGior's Had Enough",
       "status": "metadata_ok",
       "count": 13,
@@ -10582,7 +10589,7 @@
     {
       "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json",
       "priority": 21,
-      "checkedAt": "2026-12-15T01:55:12.550581+00:00",
+      "checkedAt": "2026-12-15T08:11:09.662491+00:00",
       "name": "DieGon Repository",
       "status": "metadata_ok",
       "count": 22,
@@ -10593,7 +10600,7 @@
     {
       "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
       "priority": 22,
-      "checkedAt": "2026-12-15T01:55:12.571692+00:00",
+      "checkedAt": "2026-12-15T08:11:09.666156+00:00",
       "name": "Vietnamese Extension",
       "status": "metadata_ok",
       "count": 7,
@@ -10604,7 +10611,7 @@
     {
       "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json",
       "priority": 23,
-      "checkedAt": "2026-12-15T01:55:12.576170+00:00",
+      "checkedAt": "2026-12-15T08:11:09.680430+00:00",
       "name": "German providers repository",
       "status": "metadata_ok",
       "count": 25,
@@ -10615,7 +10622,7 @@
     {
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/repo.json",
       "priority": 24,
-      "checkedAt": "2026-12-15T01:55:12.579402+00:00",
+      "checkedAt": "2026-12-15T08:11:09.710381+00:00",
       "name": "Indostream Repo",
       "status": "metadata_ok",
       "count": 27,
@@ -10626,7 +10633,7 @@
     {
       "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json",
       "priority": 25,
-      "checkedAt": "2026-12-15T01:55:12.721199+00:00",
+      "checkedAt": "2026-12-15T08:11:09.771230+00:00",
       "name": "saimuel repo",
       "status": "metadata_ok",
       "count": 10,
@@ -10637,7 +10644,7 @@
     {
       "url": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
       "priority": 26,
-      "checkedAt": "2026-12-15T01:55:12.729486+00:00",
+      "checkedAt": "2026-12-15T08:11:09.853751+00:00",
       "name": "cs-karma",
       "status": "metadata_ok",
       "count": 34,
@@ -10648,7 +10655,7 @@
     {
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
       "priority": 27,
-      "checkedAt": "2026-12-15T01:55:12.748044+00:00",
+      "checkedAt": "2026-12-15T08:11:09.896579+00:00",
       "name": "Storm-ext Fork by redblacker8",
       "status": "metadata_ok",
       "count": 36,
@@ -10659,7 +10666,7 @@
     {
       "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/builds/repo.json",
       "priority": 28,
-      "checkedAt": "2026-12-15T01:55:12.828967+00:00",
+      "checkedAt": "2026-12-15T08:11:09.916821+00:00",
       "name": "Cinephile",
       "status": "metadata_ok",
       "count": 5,
@@ -10670,7 +10677,7 @@
     {
       "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/repo.json",
       "priority": 29,
-      "checkedAt": "2026-12-15T01:55:12.897213+00:00",
+      "checkedAt": "2026-12-15T08:11:09.921588+00:00",
       "name": "Cartoony Repo",
       "status": "metadata_ok",
       "count": 12,
@@ -10681,7 +10688,7 @@
     {
       "url": "https://raw.githubusercontent.com/Reflex755/ReflexRepo/refs/heads/builds/repo.json",
       "priority": 30,
-      "checkedAt": "2026-12-15T01:55:12.908826+00:00",
+      "checkedAt": "2026-12-15T08:11:09.932559+00:00",
       "name": "Reflex Repo",
       "status": "metadata_ok",
       "count": 2,
@@ -10692,7 +10699,7 @@
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
       "priority": 31,
-      "checkedAt": "2026-12-15T01:55:12.927391+00:00",
+      "checkedAt": "2026-12-15T08:11:10.072041+00:00",
       "name": "raghav repo",
       "status": "metadata_ok",
       "count": 38,
@@ -10703,7 +10710,7 @@
     {
       "url": "https://raw.githubusercontent.com/mouradchaouche/cloudstream-frenchrepo/main/repo.json",
       "priority": 32,
-      "checkedAt": "2026-12-15T01:55:12.936635+00:00",
+      "checkedAt": "2026-12-15T08:11:10.078197+00:00",
       "name": "AMSC French",
       "status": "metadata_ok",
       "count": 7,
@@ -10714,7 +10721,7 @@
     {
       "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
       "priority": 33,
-      "checkedAt": "2026-12-15T01:55:12.970473+00:00",
+      "checkedAt": "2026-12-15T08:11:10.144423+00:00",
       "name": "French providers repository",
       "status": "metadata_ok",
       "count": 5,
@@ -10725,10 +10732,10 @@
     {
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
       "priority": 34,
-      "checkedAt": "2026-12-15T01:55:13.023957+00:00",
+      "checkedAt": "2026-12-15T08:11:10.145782+00:00",
       "name": "AllForU",
       "status": "metadata_ok",
-      "count": 49,
+      "count": 50,
       "pluginLists": [
         "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/plugins.json"
       ]
@@ -10736,7 +10743,7 @@
     {
       "url": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/repo.json",
       "priority": 36,
-      "checkedAt": "2026-12-15T01:55:13.095021+00:00",
+      "checkedAt": "2026-12-15T08:11:10.194896+00:00",
       "name": "FLUMMOX Repo",
       "status": "metadata_ok",
       "count": 2,
@@ -10747,7 +10754,7 @@
     {
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "priority": 37,
-      "checkedAt": "2026-12-15T01:55:13.105511+00:00",
+      "checkedAt": "2026-12-15T08:11:10.258659+00:00",
       "name": "Desi Extensions",
       "status": "metadata_ok",
       "count": 35,
@@ -10758,7 +10765,7 @@
     {
       "url": "https://cs.eclipsia.dpdns.org/repo.json",
       "priority": 38,
-      "checkedAt": "2026-12-15T01:55:13.122832+00:00",
+      "checkedAt": "2026-12-15T08:11:10.304704+00:00",
       "name": "Eclipsia",
       "status": "metadata_ok",
       "count": 5,
@@ -10769,7 +10776,7 @@
     {
       "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
       "priority": 39,
-      "checkedAt": "2026-12-15T01:55:13.146876+00:00",
+      "checkedAt": "2026-12-15T08:11:10.349838+00:00",
       "name": "aslafy-z CloudStream plugins - Stable",
       "status": "metadata_ok",
       "count": 8,
@@ -10780,7 +10787,7 @@
     {
       "url": "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/repo.json",
       "priority": 40,
-      "checkedAt": "2026-12-15T01:55:13.168860+00:00",
+      "checkedAt": "2026-12-15T08:11:10.353250+00:00",
       "name": "SM-ARB",
       "status": "metadata_ok",
       "count": 7,
@@ -10791,7 +10798,7 @@
     {
       "url": "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json",
       "priority": 41,
-      "checkedAt": "2026-12-15T01:55:13.210400+00:00",
+      "checkedAt": "2026-12-15T08:11:10.354317+00:00",
       "name": "Indflix",
       "status": "metadata_ok",
       "count": 2,
@@ -10802,7 +10809,7 @@
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
       "priority": 42,
-      "checkedAt": "2026-12-15T01:55:13.277246+00:00",
+      "checkedAt": "2026-12-15T08:11:10.392030+00:00",
       "name": "BigBullApp",
       "status": "metadata_ok",
       "count": 139,
@@ -10813,7 +10820,7 @@
     {
       "url": "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/master/repo.json",
       "priority": 43,
-      "checkedAt": "2026-12-15T01:55:13.305861+00:00",
+      "checkedAt": "2026-12-15T08:11:10.450759+00:00",
       "name": "🇧🇩 Mamun015 BDIX Repository",
       "status": "metadata_ok",
       "count": 6,
@@ -10824,7 +10831,7 @@
     {
       "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json",
       "priority": 44,
-      "checkedAt": "2026-12-15T01:55:13.329869+00:00",
+      "checkedAt": "2026-12-15T08:11:10.528928+00:00",
       "name": "PlavioHD",
       "status": "metadata_ok",
       "count": 46,
@@ -10835,7 +10842,7 @@
     {
       "url": "https://raw.githubusercontent.com/sealinwater/north/builds/repo.json",
       "priority": 45,
-      "checkedAt": "2026-12-15T01:55:13.428501+00:00",
+      "checkedAt": "2026-12-15T08:11:10.537008+00:00",
       "name": "North (Account API Key Required)",
       "status": "metadata_ok",
       "count": 1,
@@ -10846,7 +10853,7 @@
     {
       "url": "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/repo.json",
       "priority": 46,
-      "checkedAt": "2026-12-15T01:55:13.463243+00:00",
+      "checkedAt": "2026-12-15T08:11:10.538134+00:00",
       "name": "AnimesFHD",
       "status": "metadata_ok",
       "count": 1,
@@ -10857,7 +10864,7 @@
     {
       "url": "https://repo.bigbullapp.com/repo.json",
       "priority": 47,
-      "checkedAt": "2026-12-15T01:55:13.481655+00:00",
+      "checkedAt": "2026-12-15T08:11:10.639363+00:00",
       "name": "BigBullApp",
       "status": "metadata_ok",
       "count": 139,
@@ -10868,7 +10875,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
       "priority": 48,
-      "checkedAt": "2026-12-15T01:55:13.516472+00:00",
+      "checkedAt": "2026-12-15T08:11:10.671125+00:00",
       "name": "WioDrama",
       "status": "metadata_ok",
       "count": 20,
@@ -10879,7 +10886,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json",
       "priority": 49,
-      "checkedAt": "2026-12-15T01:55:13.530786+00:00",
+      "checkedAt": "2026-12-15T08:11:10.709701+00:00",
       "name": "WioKids",
       "status": "metadata_ok",
       "count": 11,
@@ -10890,7 +10897,7 @@
     {
       "url": "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json",
       "priority": 50,
-      "checkedAt": "2026-12-15T01:55:13.629964+00:00",
+      "checkedAt": "2026-12-15T08:11:10.728005+00:00",
       "name": "NeO | Türkçe Eklentiler",
       "status": "metadata_ok",
       "count": 37,
@@ -10901,7 +10908,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/builds/repo.json",
       "priority": 51,
-      "checkedAt": "2026-12-15T01:55:13.645471+00:00",
+      "checkedAt": "2026-12-15T08:11:10.782972+00:00",
       "name": "MegaWio",
       "status": "metadata_ok",
       "count": 1,
@@ -10912,7 +10919,7 @@
     {
       "url": "https://raw.githubusercontent.com/manitux-app/cs-plugins/refs/heads/main/repo.json",
       "priority": 52,
-      "checkedAt": "2026-12-15T01:55:13.649190+00:00",
+      "checkedAt": "2026-12-15T08:11:10.795803+00:00",
       "name": "Manitux Cloudstream Plugins",
       "status": "metadata_ok",
       "count": 9,
@@ -10923,7 +10930,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
       "priority": 53,
-      "checkedAt": "2026-12-15T01:55:13.688240+00:00",
+      "checkedAt": "2026-12-15T08:11:10.839586+00:00",
       "name": "TurkSinema",
       "status": "metadata_ok",
       "count": 118,
@@ -10934,7 +10941,7 @@
     {
       "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/master/repo.json",
       "priority": 54,
-      "checkedAt": "2026-12-15T01:55:13.761192+00:00",
+      "checkedAt": "2026-12-15T08:11:10.903141+00:00",
       "name": "cstest",
       "status": "metadata_ok",
       "count": 3,
@@ -10945,7 +10952,7 @@
     {
       "url": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
       "priority": 55,
-      "checkedAt": "2026-12-15T01:55:13.797377+00:00",
+      "checkedAt": "2026-12-15T08:11:10.922179+00:00",
       "name": "BronzeCloud",
       "status": "metadata_ok",
       "count": 57,
@@ -10956,7 +10963,7 @@
     {
       "url": "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/refs/heads/master/repo.json",
       "priority": 56,
-      "checkedAt": "2026-12-15T01:55:13.899593+00:00",
+      "checkedAt": "2026-12-15T08:11:10.967991+00:00",
       "name": "Türk Mega Repo",
       "status": "metadata_ok",
       "count": 1,
@@ -10967,7 +10974,7 @@
     {
       "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
       "priority": 57,
-      "checkedAt": "2026-12-15T01:55:13.921500+00:00",
+      "checkedAt": "2026-12-15T08:11:10.986856+00:00",
       "name": "Latte - Sinetech.TR",
       "status": "metadata_ok",
       "count": 12,
@@ -10978,7 +10985,7 @@
     {
       "url": "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json",
       "priority": 58,
-      "checkedAt": "2026-12-15T01:55:13.949914+00:00",
+      "checkedAt": "2026-12-15T08:11:11.051707+00:00",
       "name": "Makoto'nun Cloudstream Reposu",
       "status": "metadata_ok",
       "count": 18,
@@ -10989,7 +10996,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/builds/repo.json",
       "priority": 59,
-      "checkedAt": "2026-12-15T01:55:14.060842+00:00",
+      "checkedAt": "2026-12-15T08:11:11.086150+00:00",
       "name": "WioSinema",
       "status": "metadata_ok",
       "count": 43,
@@ -11000,7 +11007,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
       "priority": 60,
-      "checkedAt": "2026-12-15T01:55:14.109539+00:00",
+      "checkedAt": "2026-12-15T08:11:11.094324+00:00",
       "name": "TurkSpor",
       "status": "metadata_ok",
       "count": 45,
@@ -11011,7 +11018,7 @@
     {
       "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/refs/heads/main/repo.json",
       "priority": 61,
-      "checkedAt": "2026-12-15T01:55:14.112014+00:00",
+      "checkedAt": "2026-12-15T08:11:11.131215+00:00",
       "name": "blackhope01",
       "status": "metadata_ok",
       "count": 11,
@@ -11022,7 +11029,7 @@
     {
       "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
       "priority": 62,
-      "checkedAt": "2026-12-15T01:55:14.163183+00:00",
+      "checkedAt": "2026-12-15T08:11:11.174305+00:00",
       "name": "BTVault",
       "status": "metadata_ok",
       "count": 31,
@@ -11033,7 +11040,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json",
       "priority": 63,
-      "checkedAt": "2026-12-15T01:55:14.249728+00:00",
+      "checkedAt": "2026-12-15T08:11:11.188996+00:00",
       "name": "WioSpor",
       "status": "metadata_ok",
       "count": 29,
@@ -11044,7 +11051,7 @@
     {
       "url": "https://raw.githubusercontent.com/GD2021/CDEScript/refs/heads/main/repo.json",
       "priority": 64,
-      "checkedAt": "2026-12-15T01:55:14.267741+00:00",
+      "checkedAt": "2026-12-15T08:11:11.272421+00:00",
       "name": "CDEScript",
       "status": "metadata_ok",
       "count": 22,
@@ -11055,7 +11062,7 @@
     {
       "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
       "priority": 65,
-      "checkedAt": "2026-12-15T01:55:14.318867+00:00",
+      "checkedAt": "2026-12-15T08:11:11.282498+00:00",
       "name": "Turkish Providers Repository | @Ramsan",
       "status": "metadata_ok",
       "count": 65,
@@ -11066,7 +11073,7 @@
     {
       "url": "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/repo.json",
       "priority": 66,
-      "checkedAt": "2026-12-15T01:55:14.329871+00:00",
+      "checkedAt": "2026-12-15T08:11:11.317192+00:00",
       "name": "gsrepo",
       "status": "metadata_ok",
       "count": 28,

@@ -439,11 +439,11 @@
     "name": "Asyadizileriizle"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/asyafanatikleri.png",
-    "fileHash": "sha256-a6efc1558750bb484a6b9091d32088cabe75c7d81676fe8babe494f89b7650d9",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-8ff3dffdf4d2db7b19a4b0290bc1b6ed0f7a57744742efb7a0b110e08442df4f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 201671,
+    "fileSize": 201650,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -452,7 +452,7 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 16,
+    "version": 17,
     "internalName": "AsyaFanatikleri",
     "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
@@ -1305,11 +1305,11 @@
     "name": "DDiziBox"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizimag.png",
-    "fileHash": "sha256-c2b83090e8c69e6cc57b883a1e0b93c8e61626853d9d62a4ccb32d8655411c5b",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-84ae9f3b6de771b4255d041617af026e28ba2d742d1880861a83d051eb33adc2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 189984,
+    "fileSize": 189989,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1318,7 +1318,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "DDizimag",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",

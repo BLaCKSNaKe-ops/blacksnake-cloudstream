@@ -1046,7 +1046,7 @@
     "internalName": "AniPm",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
-    "version": 4,
+    "version": 6,
     "cached": false
   },
   {
@@ -1445,7 +1445,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 750,
+    "version": 752,
     "cached": false
   },
   {
@@ -3678,7 +3678,7 @@
     "internalName": "AnimeSama",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AnimeSama.cs3",
-    "version": 9,
+    "version": 18,
     "cached": false
   },
   {
@@ -3875,6 +3875,13 @@
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
     "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v3.cs3",
     "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "AllTV4U",
+    "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v2.cs3",
+    "version": 2,
     "cached": false
   },
   {
@@ -4336,7 +4343,7 @@
     "internalName": "AsyaFanatikleri",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
-    "version": 16,
+    "version": 17,
     "cached": false
   },
   {
@@ -4413,7 +4420,7 @@
     "internalName": "DDizimag",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
-    "version": 11,
+    "version": 12,
     "cached": false
   },
   {
