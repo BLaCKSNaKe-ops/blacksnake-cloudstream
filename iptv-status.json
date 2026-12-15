@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T13:56:17.553233+00:00",
+  "checkedAt": "2026-12-15T19:40:50.312728+00:00",
   "source": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u",
   "channels": 51,
   "mode": "live_manifests",
@@ -76,8 +76,8 @@
       "name": "ATV (1080p)",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
       "group": "Genel",
-      "manifestAccessible": false,
-      "error": "The read operation timed out"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "BeyazTV.tr@SD",
@@ -284,8 +284,8 @@
       "name": "TRT 2 (1440p) [Geo-blocked]",
       "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
       "group": "Kültür",
-      "manifestAccessible": true,
-      "httpStatus": 200
+      "manifestAccessible": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "DreamTurk.tr@SD",
