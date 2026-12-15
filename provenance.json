@@ -3873,15 +3873,15 @@
   {
     "internalName": "Cinebetix",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v3.cs3",
-    "version": 3,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v4.cs3",
+    "version": 4,
     "cached": false
   },
   {
     "internalName": "AllTV4U",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v2.cs3",
-    "version": 2,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v5.cs3",
+    "version": 5,
     "cached": false
   },
   {
@@ -4448,7 +4448,7 @@
     "internalName": "DiziCehennemi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
@@ -5728,8 +5728,8 @@
   {
     "internalName": "BOAT",
     "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v111.cs3",
-    "version": 111,
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v112.cs3",
+    "version": 112,
     "cached": false
   },
   {
@@ -6246,7 +6246,7 @@
   {
     "internalName": "KoolTV",
     "source": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KoolTV.cs3?v=bf354d6dcbf4_1797277939",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KoolTV.cs3?v=bf354d6dcbf4",
     "version": 1,
     "cached": false
   },
