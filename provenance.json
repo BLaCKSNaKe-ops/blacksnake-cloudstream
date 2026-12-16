@@ -77,6 +77,13 @@
     "cached": false
   },
   {
+    "internalName": "CizgiDizi",
+    "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiDizi.cs3",
+    "version": 5,
+    "cached": false
+  },
+  {
     "internalName": "CizgiMax",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiMax.cs3",
@@ -144,6 +151,13 @@
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Dizilla.cs3",
     "version": 12,
+    "cached": false
+  },
+  {
+    "internalName": "DiziMag",
+    "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMag.cs3",
+    "version": 4,
     "cached": false
   },
   {
@@ -641,13 +655,6 @@
     "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
     "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/4KFilmIzlesene.cs3",
     "version": 6,
-    "cached": false
-  },
-  {
-    "internalName": "DiziMag",
-    "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
-    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/DiziMag.cs3",
-    "version": 17,
     "cached": false
   },
   {
@@ -3692,7 +3699,7 @@
     "internalName": "AfterDark",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
-    "version": 157,
+    "version": 163,
     "cached": false
   },
   {
@@ -4056,7 +4063,7 @@
     "internalName": "FloxAnimeIndia",
     "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FloxAnimeIndia.cs3",
-    "version": 2,
+    "version": 3,
     "cached": false
   },
   {

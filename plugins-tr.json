@@ -936,6 +936,28 @@
     "apiVersion": 1
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=%size%",
+    "fileHash": "sha256-5e3cc8d4d2b383dffc8574ac9dccfcb337a56f68580abb5ccc6844177f2b36d6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 75919,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Cartoon",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "CizgiDizi",
+    "description": "ÇizgiDizi - Çizgi filmler, animeler ve diziler için reklamsız izleme platformu.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiDizi.cs3",
+    "name": "CizgiDizi"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiDiziNet.cs3?v=32f05da2f9e1",
     "status": 3,
     "version": 7,
@@ -1847,21 +1869,22 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizimag.net&sz=%size%",
+    "fileHash": "sha256-b5ab494f34515ca182521d4b6215e542661734e2dfaa5e9df0bdff56f24b542c",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nikyokki/nik-cloudstream",
-    "fileSize": 26515,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 31889,
     "status": 1,
     "language": "tr",
     "authors": [
-      "nikyokki"
+      "MRC"
     ],
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 17,
+    "version": 4,
     "internalName": "DiziMag",
-    "description": "En son çıkan yabancı dizi ve filmleri DiziMag farkıyla full hd 1080p kalitede izle. Dizimag Geniş ve güncel arşiviyle dizi ve filmlerin tadını çıkartın.",
-    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/DiziMag.cs3",
+    "description": "DiziMag - En yeni yabancı dizi ve filmleri 1080p Full HD izleyin.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMag.cs3",
     "name": "DiziMag"
   },
   {

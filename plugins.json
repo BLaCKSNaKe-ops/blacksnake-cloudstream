@@ -173,10 +173,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkAfterDark.png",
-    "fileHash": "sha256-c192a7ff82418dd33ab06d21a80b0ad2b4ec206d3d4186840f968c6a78a2edf3",
+    "fileHash": "sha256-b61cb4621460400b1234457da1555da3e98dd31b1eff6c77a1fe5b7027cd90de",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-    "fileSize": 140886,
+    "fileSize": 172415,
     "status": 3,
     "language": "fr",
     "authors": [
@@ -186,7 +186,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 157,
+    "version": 163,
     "internalName": "AfterDark",
     "description": "AfterDark / GoStrm - catalogue et lecture natifs",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
@@ -4037,6 +4037,28 @@
     "name": "Cinezo"
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=%size%",
+    "fileHash": "sha256-5e3cc8d4d2b383dffc8574ac9dccfcb337a56f68580abb5ccc6844177f2b36d6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 75919,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "Cartoon",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "CizgiDizi",
+    "description": "ÇizgiDizi - Çizgi filmler, animeler ve diziler için reklamsız izleme platformu.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiDizi.cs3",
+    "name": "CizgiDizi"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiDiziNet.cs3?v=32f05da2f9e1",
     "status": 3,
     "version": 7,
@@ -5341,21 +5363,22 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizimag.net&sz=%size%",
+    "fileHash": "sha256-b5ab494f34515ca182521d4b6215e542661734e2dfaa5e9df0bdff56f24b542c",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nikyokki/nik-cloudstream",
-    "fileSize": 26515,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 31889,
     "status": 1,
     "language": "tr",
     "authors": [
-      "nikyokki"
+      "MRC"
     ],
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 17,
+    "version": 4,
     "internalName": "DiziMag",
-    "description": "En son çıkan yabancı dizi ve filmleri DiziMag farkıyla full hd 1080p kalitede izle. Dizimag Geniş ve güncel arşiviyle dizi ve filmlerin tadını çıkartın.",
-    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/DiziMag.cs3",
+    "description": "DiziMag - En yeni yabancı dizi ve filmleri 1080p Full HD izleyin.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMag.cs3",
     "name": "DiziMag"
   },
   {
@@ -7428,14 +7451,14 @@
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FloxAnimeIndia.cs3",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "FloxAnimeIndia",
     "internalName": "FloxAnimeIndia",
     "authors": [
       "Faisal"
     ],
     "description": "FloxAnimeIndia-Watch Anime in Hindi, English & Japanese",
-    "fileSize": 24291,
+    "fileSize": 26450,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -7446,7 +7469,7 @@
     ],
     "iconUrl": "https://floxanimeindia.in.net/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3edbb8d4baf55ff03563900886da48f143f12de390eeffba9eeacb64ee7cf567"
+    "fileHash": "sha256-cd221948952a1ab4648cc4043b3487068e44b07e2225f6411dfaebc8c86574b9"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Footballia.cs3",
