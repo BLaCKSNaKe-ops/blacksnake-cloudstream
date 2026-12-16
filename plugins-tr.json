@@ -1005,21 +1005,24 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=%size%",
+    "fileHash": "sha256-a2e94d93612000caa0b0bff332bbe276abc27da6979b1fb36c037c99e509ff3f",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/maarrem/cs-Kekik",
-    "fileSize": 18364,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 88373,
     "status": 1,
     "language": "tr",
     "authors": [
-      "keyiflerolsun"
+      "MRC"
     ],
     "tvTypes": [
-      "Cartoon"
+      "Cartoon",
+      "Anime",
+      "Movie"
     ],
-    "version": 8,
+    "version": 11,
     "internalName": "CizgiMax",
-    "description": "ÇizgiMax ile Çizgi Film izlemek artık daha kolay, donmadan full hd ve reklamsız bir sitedir, içerisinde 700 den fazla çizgi film olan, Bu site bu işi profesyonelce yapıyor.",
-    "url": "https://raw.githubusercontent.com/maarrem/cs-Kekik/builds/CizgiMax.cs3",
+    "description": "ÇizgiMax - Full HD ve reklamsız çizgi film arşivi (media/byse + iframe kaynakları).",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiMax.cs3",
     "name": "CizgiMax"
   },
   {
@@ -1066,24 +1069,26 @@
     "name": "CizgiSite"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/cizgivedizi.png",
-    "fileHash": "sha256-fc9a17e27582a27baba2d612737845ed5cb8c79581857b9f6ab99600b3f15ecf",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgivedizi.net&sz=%size%",
+    "fileHash": "sha256-6959952777a2b5203b94355936215af7e828f667362b692937719e58a45e8088",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 210659,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 34717,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "MRC"
     ],
     "tvTypes": [
       "Cartoon",
+      "TvSeries",
+      "Movie",
       "Anime"
     ],
-    "version": 11,
+    "version": 5,
     "internalName": "CizgiVeDizi",
-    "description": "Türkçe çizgi dizi, anime ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiVeDizi.cs3",
+    "description": "Çizgi ve Dizi - Çizgi filmler, diziler ve animeler için kesintisiz izleme.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiVeDizi.cs3",
     "name": "CizgiVeDizi"
   },
   {
@@ -1800,24 +1805,24 @@
     "name": "Dizilab"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-9dcb099f6f9d4742688b32df4c55cf3eafb67204f35832c443d7cd17b29862c0",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizi73.life&sz=%size%",
+    "fileHash": "sha256-785db4c81185fd7857970205ee7bccac1cfb5e0062927c0484c1c165861f8a5c",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 197273,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 17419,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "MRC"
     ],
     "tvTypes": [
-      "TvSeries",
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
-    "version": 26,
+    "version": 7,
     "internalName": "DiziLife",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3",
+    "description": "DiziLife - Türkçe dizi ve film izleme platformu.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziLife.cs3",
     "name": "DiziLife"
   },
   {
@@ -2530,23 +2535,24 @@
     "name": "FilmDozu"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/filmekseni.png",
-    "fileHash": "sha256-3b8d56231977e10a6e9574a695736c7b62b15a5493bc5ea11304d6d44e883faa",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.filmekseni.vip&sz=%size%",
+    "fileHash": "sha256-7b77f7461a894e368fc95e04c3f9f9688678b11f447faaac96f77f0f84891fae",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 198454,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 44073,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "MRC"
     ],
     "tvTypes": [
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
-    "version": 13,
+    "version": 7,
     "internalName": "FilmEkseni",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmEkseni.cs3",
+    "description": "Film Ekseni - Türkçe dublaj ve altyazılı film/dizi arşivi (filmekseni.pro).",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmEkseni.cs3",
     "name": "FilmEkseni"
   },
   {
@@ -2857,25 +2863,24 @@
     "fileHash": "sha256-45482b68a9eb43b52fed18f102c68269c3ce478117300da71ea9c6977da3e03f"
   },
   {
-    "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/builds/FilmModu.cs3",
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=filmmodu.one",
+    "fileHash": "sha256-5543ec9621a45c277463acfd0b808d7d9a2b686a5e50ff02e468982ec3851d7b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 26928,
     "status": 1,
-    "version": 16,
-    "name": "FilmModu",
-    "internalName": "FilmModu",
-    "authors": [
-      "keyiflerolsun",
-      "nikyokki"
-    ],
-    "description": "Film modun geldiyse yüksek kalitede en yeni filmleri izle, 1080p izleyebileceğiniz reklamsiz film sitesi.",
-    "fileSize": 22465,
-    "repositoryUrl": "https://github.com/Ripplay/cloudstream-repo",
     "language": "tr",
+    "authors": [
+      "MRC"
+    ],
     "tvTypes": [
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.cc&sz=%size%",
-    "apiVersion": 1,
-    "fileHash": "sha256-c24e60519ca1f53e886de32ff75c4500a14917a6f76cd1dd10d450795c7bb347"
+    "version": 8,
+    "internalName": "FilmModu",
+    "description": "FilmModu - 1080p Full HD film izleme keyfi.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmModu.cs3",
+    "name": "FilmModu"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FlixNetwork.cs3",
@@ -6450,27 +6455,6 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebFilmizle.cs3",
     "name": "WebFilmizle"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/weboo.png",
-    "fileHash": "sha256-ef3da247138612916818e7db8d7e6a25e62bef051b68363f3f1c976711fa18f3",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 197616,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 10,
-    "internalName": "Weboo",
-    "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3",
-    "name": "Weboo"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle2.com&sz=%size%",

@@ -77,6 +77,20 @@
     "cached": false
   },
   {
+    "internalName": "CizgiMax",
+    "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiMax.cs3",
+    "version": 11,
+    "cached": false
+  },
+  {
+    "internalName": "CizgiVeDizi",
+    "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiVeDizi.cs3",
+    "version": 5,
+    "cached": false
+  },
+  {
     "internalName": "DDizi",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DDizi.cs3",
@@ -116,6 +130,13 @@
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziKorea.cs3",
     "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "DiziLife",
+    "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziLife.cs3",
+    "version": 7,
     "cached": false
   },
   {
@@ -189,6 +210,13 @@
     "cached": false
   },
   {
+    "internalName": "FilmEkseni",
+    "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmEkseni.cs3",
+    "version": 7,
+    "cached": false
+  },
+  {
     "internalName": "FilmIzyon",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmIzyon.cs3",
@@ -200,6 +228,13 @@
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmMakinesi.cs3",
     "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "FilmModu",
+    "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmModu.cs3",
+    "version": 8,
     "cached": false
   },
   {
@@ -434,13 +469,6 @@
     "cached": false
   },
   {
-    "internalName": "FilmModu",
-    "source": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/main/repo.json",
-    "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/builds/FilmModu.cs3",
-    "version": 16,
-    "cached": false
-  },
-  {
     "internalName": "HDFilmIzle",
     "source": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/main/repo.json",
     "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/builds/HDFilmIzle.cs3",
@@ -466,13 +494,6 @@
     "source": "https://raw.githubusercontent.com/maarrem/cs-Kekik/master/repo.json",
     "url": "https://raw.githubusercontent.com/maarrem/cs-Kekik/builds/CanliTV.cs3",
     "version": 10,
-    "cached": false
-  },
-  {
-    "internalName": "CizgiMax",
-    "source": "https://raw.githubusercontent.com/maarrem/cs-Kekik/master/repo.json",
-    "url": "https://raw.githubusercontent.com/maarrem/cs-Kekik/builds/CizgiMax.cs3",
-    "version": 8,
     "cached": false
   },
   {
@@ -3671,7 +3692,7 @@
     "internalName": "AfterDark",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
-    "version": 146,
+    "version": 157,
     "cached": false
   },
   {
@@ -4403,13 +4424,6 @@
     "cached": false
   },
   {
-    "internalName": "CizgiVeDizi",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiVeDizi.cs3",
-    "version": 11,
-    "cached": false
-  },
-  {
     "internalName": "DDiziBox",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
@@ -4463,13 +4477,6 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmIzle.cs3",
     "version": 13,
-    "cached": false
-  },
-  {
-    "internalName": "DiziLife",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3",
-    "version": 26,
     "cached": false
   },
   {
@@ -4596,13 +4603,6 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3",
     "version": 10,
-    "cached": false
-  },
-  {
-    "internalName": "FilmEkseni",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmEkseni.cs3",
-    "version": 13,
     "cached": false
   },
   {
@@ -4883,13 +4883,6 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebFilmizle.cs3",
     "version": 8,
-    "cached": false
-  },
-  {
-    "internalName": "Weboo",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3",
-    "version": 10,
     "cached": false
   },
   {
