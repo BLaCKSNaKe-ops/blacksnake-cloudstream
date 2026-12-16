@@ -173,10 +173,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkAfterDark.png",
-    "fileHash": "sha256-dfcba4ccf3d74dc7dd2ae901948359a8d4c3d6f023b277ee87acc57722ebcf60",
+    "fileHash": "sha256-13c89c31fe12192edb3c2514ccca0da2de8a6a2a029642b75898d4548ee49ac2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-    "fileSize": 212147,
+    "fileSize": 221991,
     "status": 3,
     "language": "fr",
     "authors": [
@@ -186,7 +186,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 127,
+    "version": 146,
     "internalName": "AfterDark",
     "description": "AfterDark / GoStrm - catalogue et lecture natifs",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
@@ -341,7 +341,7 @@
     "fileSize": 113869
   },
   {
-    "version": 7,
+    "version": 9,
     "internalName": "AllTV4U",
     "name": "AllTV4U",
     "pluginClassName": "com.allforu.AllTv4uPlugin",
@@ -357,23 +357,23 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v7.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v9.cs3",
     "description": "AllTV4U - Multi-server Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails",
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/alltv4u.png",
-    "fileHash": "sha256-4420bf2e6e83fdac85f924e523c18c2baa5b2b278caa1b12083854fdda4f4e70",
-    "fileSize": 121170
+    "fileHash": "sha256-98a20e751c211f6bef427fb4ece5640a0488117ab5d82395b6d877baa197fe1c",
+    "fileSize": 122740
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Alooytv.cs3",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "name": "Alooytv",
     "internalName": "Alooytv",
     "authors": [
       "Abodabodd"
     ],
     "description": "",
-    "fileSize": 14883,
+    "fileSize": 17951,
     "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
     "language": "ar",
     "tvTypes": [
@@ -382,7 +382,7 @@
     ],
     "iconUrl": "https://fitnur.com/uploads/avatars/c5ae8dadf88bcea9549657ec451a1563.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-9b39d99a0ac442bab6b43ebd9e53d8267a73781466352199b06620848dd5ac0b"
+    "fileHash": "sha256-25391a3382ff5c9e3b19612795ee15d825991b027ff175e3b45362409e4d8497"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=altadefinizione.vodka&sz=%size%",
@@ -1959,10 +1959,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=anizium.co",
-    "fileHash": "sha256-5cf024d195eb5b675de1460f979ab41db38b1e906a112c8ad59d53daf0005828",
+    "fileHash": "sha256-520e3a53ec22734382660c5c9eb3361955014ff144b23f632e6b573c4b7c8135",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 17600,
+    "fileSize": 45943,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1972,9 +1972,9 @@
       "Anime",
       "Movie"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "Anizium",
-    "description": "Anizium - Türkçe altyazılı ve dublajlı anime ile anime film arşivi.",
+    "description": "Anizium - Türkçe altyazılı ve dublajlı anime arşivi. Kendi anizium.co hesabınla giriş yapılır veya ayarlardan MRC sunucu modu kullanılabilir.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Anizium.cs3",
     "name": "Anizium"
   },
@@ -5294,11 +5294,11 @@
     "name": "Dizilab"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizilife.png",
-    "fileHash": "sha256-9cf5b2b5660d732a8269e2ca7809123dc2f6757f367bcdab10e409a91756f104",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-9dcb099f6f9d4742688b32df4c55cf3eafb67204f35832c443d7cd17b29862c0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 197275,
+    "fileSize": 197273,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5308,7 +5308,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 25,
+    "version": 26,
     "internalName": "DiziLife",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3",
@@ -5438,10 +5438,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal1595.com&sz=%size%",
-    "fileHash": "sha256-46059bf14021ec2c260ce4b6c9e51224c9cee3730ae7c442ca177e81619e00fa",
+    "fileHash": "sha256-4d5a5e61364b0673de4bb957185ab664e056f9a9d4e78c82afbcc1f94b996b85",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/neoser1984/neowatch",
-    "fileSize": 49767,
+    "fileSize": 49722,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5452,7 +5452,7 @@
       "Movie",
       "Anime"
     ],
-    "version": 8,
+    "version": 9,
     "internalName": "DiziPalGuncel",
     "description": "Dizipal Orijinal / Güncel — yabancı dizi ve film izle",
     "url": "https://raw.githubusercontent.com/neoser1984/neowatch/builds/DiziPalGuncel.cs3",
@@ -6146,11 +6146,11 @@
     "fileHash": "sha256-ad41adafa66ef018bcf5c09c7e54f3823f30551e05eb780fc545cd739aa9ebf5"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dramavakti.png",
-    "fileHash": "sha256-f500d7c6a2c02fc08e19184309165748bf7ac33df2266a5f4e546bd8b98b2ac4",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-33e3219104c3395348e5fc435d6564bcd777163cae18134bd59b4ad727230a7b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 186068,
+    "fileSize": 186983,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6160,7 +6160,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "DramaVakti",
     "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaVakti.cs3",
@@ -9798,14 +9798,14 @@
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/KmMovies.cs3",
     "status": 1,
-    "version": 5,
+    "version": 6,
     "name": "KmMovies",
     "internalName": "KmMovies",
     "authors": [
       "Faisal"
     ],
     "description": "KMMovies: Download & Stream Free Latest Hindi, English & Dubbed Movies in 480p, 720p, 1080p & 4K – Formerly Khatrimaza.",
-    "fileSize": 68701,
+    "fileSize": 69979,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -9815,7 +9815,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/kmmovies.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9fe01cae105399d9652722ca89bba47a28277c4a1b69f34ca41d5533cee73432"
+    "fileHash": "sha256-aed4c441cf76a181566b76dbb2fb583639bcfc65c3f524d1db897bf4afa63d24"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KoalaTV.cs3?v=c813e1be8f76",
@@ -15308,14 +15308,14 @@
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
     "status": 1,
-    "version": 100,
+    "version": 102,
     "name": "StreamHubOne",
     "internalName": "StreamHubOne",
     "authors": [
       "Faisal"
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-    "fileSize": 1702383,
+    "fileSize": 1722711,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -15327,7 +15327,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-5bb3889871e23146dd805419063c921bb9540f2127f581104a327e52f4e0b711"
+    "fileHash": "sha256-9ea65493d4d3febaf824856f638949fd73019af89361de571e7fe4ac4b1ce890"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/streamimdb.png",

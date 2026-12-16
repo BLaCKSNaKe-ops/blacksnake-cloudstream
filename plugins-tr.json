@@ -233,10 +233,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=anizium.co",
-    "fileHash": "sha256-5cf024d195eb5b675de1460f979ab41db38b1e906a112c8ad59d53daf0005828",
+    "fileHash": "sha256-520e3a53ec22734382660c5c9eb3361955014ff144b23f632e6b573c4b7c8135",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 17600,
+    "fileSize": 45943,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -246,9 +246,9 @@
       "Anime",
       "Movie"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "Anizium",
-    "description": "Anizium - Türkçe altyazılı ve dublajlı anime ile anime film arşivi.",
+    "description": "Anizium - Türkçe altyazılı ve dublajlı anime arşivi. Kendi anizium.co hesabınla giriş yapılır veya ayarlardan MRC sunucu modu kullanılabilir.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Anizium.cs3",
     "name": "Anizium"
   },
@@ -1800,11 +1800,11 @@
     "name": "Dizilab"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizilife.png",
-    "fileHash": "sha256-9cf5b2b5660d732a8269e2ca7809123dc2f6757f367bcdab10e409a91756f104",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-9dcb099f6f9d4742688b32df4c55cf3eafb67204f35832c443d7cd17b29862c0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 197275,
+    "fileSize": 197273,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1814,7 +1814,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 25,
+    "version": 26,
     "internalName": "DiziLife",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3",
@@ -1944,10 +1944,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal1595.com&sz=%size%",
-    "fileHash": "sha256-46059bf14021ec2c260ce4b6c9e51224c9cee3730ae7c442ca177e81619e00fa",
+    "fileHash": "sha256-4d5a5e61364b0673de4bb957185ab664e056f9a9d4e78c82afbcc1f94b996b85",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/neoser1984/neowatch",
-    "fileSize": 49767,
+    "fileSize": 49722,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1958,7 +1958,7 @@
       "Movie",
       "Anime"
     ],
-    "version": 8,
+    "version": 9,
     "internalName": "DiziPalGuncel",
     "description": "Dizipal Orijinal / Güncel — yabancı dizi ve film izle",
     "url": "https://raw.githubusercontent.com/neoser1984/neowatch/builds/DiziPalGuncel.cs3",
@@ -2407,11 +2407,11 @@
     "fileHash": "sha256-66f356a24928b5acbe9cafe19c0f19604a00b1de692a0a92d75b8e3c1aae969a"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dramavakti.png",
-    "fileHash": "sha256-f500d7c6a2c02fc08e19184309165748bf7ac33df2266a5f4e546bd8b98b2ac4",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-33e3219104c3395348e5fc435d6564bcd777163cae18134bd59b4ad727230a7b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 186068,
+    "fileSize": 186983,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2421,7 +2421,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "DramaVakti",
     "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaVakti.cs3",

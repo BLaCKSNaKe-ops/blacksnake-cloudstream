@@ -31,7 +31,7 @@
     "internalName": "Anizium",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Anizium.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
@@ -1991,7 +1991,7 @@
     "internalName": "Alooytv",
     "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Alooytv.cs3",
-    "version": 3,
+    "version": 4,
     "cached": false
   },
   {
@@ -3671,7 +3671,7 @@
     "internalName": "AfterDark",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
-    "version": 127,
+    "version": 146,
     "cached": false
   },
   {
@@ -3880,8 +3880,8 @@
   {
     "internalName": "AllTV4U",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v7.cs3",
-    "version": 7,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v9.cs3",
+    "version": 9,
     "cached": false
   },
   {
@@ -4070,7 +4070,7 @@
     "internalName": "KmMovies",
     "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/KmMovies.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
@@ -4119,7 +4119,7 @@
     "internalName": "StreamHubOne",
     "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
-    "version": 100,
+    "version": 102,
     "cached": false
   },
   {
@@ -4469,7 +4469,7 @@
     "internalName": "DiziLife",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3",
-    "version": 25,
+    "version": 26,
     "cached": false
   },
   {
@@ -4581,7 +4581,7 @@
     "internalName": "DramaVakti",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaVakti.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
@@ -5302,7 +5302,7 @@
     "internalName": "DiziPalGuncel",
     "source": "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json",
     "url": "https://raw.githubusercontent.com/neoser1984/neowatch/builds/DiziPalGuncel.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
