@@ -173,10 +173,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkAfterDark.png",
-    "fileHash": "sha256-3e064c75f820bb27718b4dbb500734d8ed1d5bd8466e59c17593b65e6c4c650a",
+    "fileHash": "sha256-c72189ec383591cf0b293c6d01364a6ee633a85c510b9d407c9d7e2087b9c29a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-    "fileSize": 260256,
+    "fileSize": 3409,
     "status": 3,
     "language": "fr",
     "authors": [
@@ -186,9 +186,9 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 171,
+    "version": 173,
     "internalName": "AfterDark",
-    "description": "AfterDark / GoStrm - validation et lecture en WebView, catalogue TMDB",
+    "description": "AfterDark temporairement indisponible. Android TV : https://gostrm.mom/application",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
     "name": "AfterDark"
   },
@@ -12933,6 +12933,30 @@
     "fileHash": "sha256-b4ba05a8b0f47cdd21d8c0a7bfe92cea02f53b3d4f7bf41d427fcfe96af03a75"
   },
   {
+    "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/OscarTv.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "OscarTv",
+    "internalName": "OscarTv",
+    "authors": [
+      "mo7AmMeD64"
+    ],
+    "description": "أفلام ومسلسلات وأنمي وقنوات مباشرة — Oscar TV — سيرفرات مباشرة 360p-1080p",
+    "fileSize": 115445,
+    "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "TvChannel",
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/OscarTv/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-96d38a8600841574b27ea9d2330a43db3ecc64f54b28743a7346d2892c264d93"
+  },
+  {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Otakudesu.cs3",
     "status": 1,
     "version": 21,
@@ -13699,6 +13723,27 @@
     "description": "Yerli dizi, orijinal yapım ve film arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/PuhuTV.cs3",
     "name": "PuhuTV"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkPurstream.png",
+    "fileHash": "sha256-279ec4d12468098034654046e6e9c102981bcfa8c6333c133e5652aff5b658fb",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yorik100/Cloudstream",
+    "fileSize": 34839,
+    "status": 3,
+    "language": "fr",
+    "authors": [
+      "yorik100"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 33,
+    "internalName": "Purstream",
+    "description": "Purstream · films et séries en français, recherche et lecture natives",
+    "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Purstream.cs3",
+    "name": "Purstream"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=a.qfilm.tv&sz=%size%",
@@ -15449,7 +15494,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 752,
+    "version": 754,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -15457,7 +15502,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2371359,
+    "fileSize": 2372605,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -15470,7 +15515,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-2dfb74535d280b5ec43d84c16202cdb38c52f1ab8cc1e1cca2538077a1396ede"
+    "fileHash": "sha256-e1750877284430c0eaa085a24a249d8c5413fd785b26e77c007d2b903a53da90"
   },
   {
     "version": 11,
@@ -18415,27 +18460,6 @@
     "iconUrl": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/master/Wrapped/Wrapped_icon.png",
     "apiVersion": 1,
     "fileHash": "sha256-86f592522b0871a70880044651f3d42f8c5a7e02d0b02c4b6b658f000987ad06"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkXalaflix.png",
-    "fileHash": "sha256-4b34eb6022634bb5c9edb2641cbf33857a689cb8dbb6dd8cdb6872f15fb797b2",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-    "fileSize": 91029,
-    "status": 3,
-    "language": "fr",
-    "authors": [
-      "yorik100"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 32,
-    "internalName": "Xalaflix",
-    "description": "Xalaflix - lecteur natif",
-    "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Xalaflix.cs3",
-    "name": "Xalaflix"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Xanime.cs3",

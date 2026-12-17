@@ -1473,7 +1473,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 752,
+    "version": 754,
     "cached": false
   },
   {
@@ -2173,6 +2173,13 @@
     "internalName": "MyCimaProvider",
     "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/MyCimaProvider.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "OscarTv",
+    "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/OscarTv.cs3",
     "version": 3,
     "cached": false
   },
@@ -3699,7 +3706,7 @@
     "internalName": "AfterDark",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AfterDark.cs3",
-    "version": 171,
+    "version": 173,
     "cached": false
   },
   {
@@ -3717,10 +3724,10 @@
     "cached": false
   },
   {
-    "internalName": "Xalaflix",
+    "internalName": "Purstream",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Xalaflix.cs3",
-    "version": 32,
+    "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Purstream.cs3",
+    "version": 33,
     "cached": false
   },
   {
