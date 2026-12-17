@@ -3908,8 +3908,8 @@
   {
     "internalName": "Cinebetix",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v4.cs3",
-    "version": 4,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v9.cs3",
+    "version": 9,
     "cached": false
   },
   {
@@ -4389,13 +4389,6 @@
     "cached": false
   },
   {
-    "internalName": "Animexe",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animexe.cs3",
-    "version": 4,
-    "cached": false
-  },
-  {
     "internalName": "AsyaDizi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaDizi.cs3",
@@ -4588,7 +4581,7 @@
     "internalName": "Dizilab",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilab.cs3",
-    "version": 13,
+    "version": 14,
     "cached": false
   },
   {
@@ -4609,7 +4602,7 @@
     "internalName": "Dizist",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
-    "version": 20,
+    "version": 22,
     "cached": false
   },
   {
@@ -4637,7 +4630,7 @@
     "internalName": "FilmDozu",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3",
-    "version": 10,
+    "version": 11,
     "cached": false
   },
   {
@@ -4693,7 +4686,7 @@
     "internalName": "Filmmirasim",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmmirasim.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
@@ -4735,7 +4728,7 @@
     "internalName": "KralFilmizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KralFilmizle.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
