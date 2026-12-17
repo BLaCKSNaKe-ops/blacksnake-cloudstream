@@ -1179,7 +1179,7 @@
     "internalName": "Fibwatch",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fibwatch.cs3",
-    "version": 19,
+    "version": 20,
     "cached": false
   },
   {
@@ -1473,7 +1473,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 754,
+    "version": 761,
     "cached": false
   },
   {
@@ -3024,13 +3024,6 @@
     "cached": false
   },
   {
-    "internalName": "Movix",
-    "source": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
-    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Movix.cs3",
-    "version": 34,
-    "cached": false
-  },
-  {
     "internalName": "Nekokun",
     "source": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Nekokun.cs3",
@@ -3069,7 +3062,7 @@
     "internalName": "WatchWrestling",
     "source": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/WatchWrestling.cs3",
-    "version": 20,
+    "version": 21,
     "cached": false
   },
   {
@@ -3083,7 +3076,7 @@
     "internalName": "Yablom",
     "source": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Yablom.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
@@ -3908,8 +3901,8 @@
   {
     "internalName": "Cinebetix",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v9.cs3",
-    "version": 9,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v12.cs3",
+    "version": 12,
     "cached": false
   },
   {
@@ -4105,7 +4098,7 @@
     "internalName": "HDPlay4u",
     "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/HDPlay4u.cs3",
-    "version": 1,
+    "version": 2,
     "cached": false
   },
   {
@@ -4371,7 +4364,7 @@
     "internalName": "IndStream",
     "source": "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json",
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
-    "version": 148,
+    "version": 149,
     "cached": false
   },
   {
@@ -4392,14 +4385,14 @@
     "internalName": "AsyaDizi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaDizi.cs3",
-    "version": 16,
+    "version": 17,
     "cached": false
   },
   {
     "internalName": "AsyaFilmIzle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFilmIzle.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
@@ -4413,14 +4406,14 @@
     "internalName": "Asyadizileriizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Asyadizileriizle.cs3",
-    "version": 19,
+    "version": 20,
     "cached": false
   },
   {
     "internalName": "BiCaps",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BiCaps.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
@@ -4434,14 +4427,14 @@
     "internalName": "BuzFilmizle3",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BuzFilmizle3.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
     "internalName": "CanliDizi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliDizi.cs3",
-    "version": 12,
+    "version": 13,
     "cached": false
   },
   {
@@ -4455,49 +4448,49 @@
     "internalName": "DDiziBox",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
     "internalName": "DDizimag",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
-    "version": 12,
+    "version": 13,
     "cached": false
   },
   {
     "internalName": "DiziAbi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziAbi.cs3",
-    "version": 14,
+    "version": 15,
     "cached": false
   },
   {
     "internalName": "DiziBak",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBak.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
     "internalName": "DiziCaN",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCaN.cs3",
-    "version": 24,
+    "version": 25,
     "cached": false
   },
   {
     "internalName": "DiziCehennemi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
-    "version": 12,
+    "version": 13,
     "cached": false
   },
   {
     "internalName": "DiziDad",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziDad.cs3",
-    "version": 12,
+    "version": 13,
     "cached": false
   },
   {
@@ -4511,21 +4504,21 @@
     "internalName": "DiziRoll",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3",
-    "version": 11,
+    "version": 12,
     "cached": false
   },
   {
     "internalName": "DiziSol",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziSol.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
     "internalName": "DiziWatch",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziWatch.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
@@ -4539,7 +4532,7 @@
     "internalName": "Dizibaba",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibaba.cs3",
-    "version": 14,
+    "version": 15,
     "cached": false
   },
   {
@@ -4553,14 +4546,14 @@
     "internalName": "Dizifon",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizifon.cs3",
-    "version": 20,
+    "version": 21,
     "cached": false
   },
   {
     "internalName": "Dizigecesi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigecesi.cs3",
-    "version": 23,
+    "version": 24,
     "cached": false
   },
   {
@@ -4574,14 +4567,14 @@
     "internalName": "Dizikorea3",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizikorea3.cs3",
-    "version": 21,
+    "version": 22,
     "cached": false
   },
   {
     "internalName": "Dizilab",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilab.cs3",
-    "version": 14,
+    "version": 15,
     "cached": false
   },
   {
@@ -4595,105 +4588,105 @@
     "internalName": "Dizirella",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizirella.cs3",
-    "version": 14,
+    "version": 15,
     "cached": false
   },
   {
     "internalName": "Dizist",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
-    "version": 22,
+    "version": 23,
     "cached": false
   },
   {
     "internalName": "DramaDunyam",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDunyam.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
     "internalName": "DramaVakti",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaVakti.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
     "internalName": "FilmBurada",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmBurada.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
     "internalName": "FilmDozu",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3",
-    "version": 11,
+    "version": 12,
     "cached": false
   },
   {
     "internalName": "FilmMakinesi2",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi2.cs3",
-    "version": 12,
+    "version": 13,
     "cached": false
   },
   {
     "internalName": "FilmciBaba",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
     "internalName": "Filmgecesi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmgecesi.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
     "internalName": "FilmiFullizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmiFullizle.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
     "internalName": "Filmizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizle.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
     "internalName": "FilmizleCH",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleCH.cs3",
-    "version": 2,
+    "version": 3,
     "cached": false
   },
   {
     "internalName": "FilmizleHell",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleHell.cs3",
-    "version": 10,
+    "version": 11,
     "cached": false
   },
   {
     "internalName": "Filmmirasim",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmmirasim.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
     "internalName": "HDFilmDiziIzle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDiziIzle.cs3",
-    "version": 21,
+    "version": 22,
     "cached": false
   },
   {
@@ -4707,7 +4700,7 @@
     "internalName": "InatTV",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3",
-    "version": 25,
+    "version": 26,
     "cached": false
   },
   {
@@ -4728,14 +4721,14 @@
     "internalName": "KralFilmizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KralFilmizle.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
     "internalName": "MiniDiziIzle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MiniDiziIzle.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
@@ -4756,14 +4749,14 @@
     "internalName": "NetFilmizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NetFilmizle.cs3",
-    "version": 14,
+    "version": 15,
     "cached": false
   },
   {
     "internalName": "NowTV",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NowTV.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
@@ -4777,49 +4770,49 @@
     "internalName": "OnlineDizi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineDizi.cs3",
-    "version": 16,
+    "version": 17,
     "cached": false
   },
   {
     "internalName": "OnlineFilmizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineFilmizle.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
     "internalName": "PuhuTV",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/PuhuTV.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
     "internalName": "SeiCode",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SeiCode.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
     "internalName": "Shortizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Shortizle.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
     "internalName": "SinemaIzle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaIzle.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
     "internalName": "Sinemakolik",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemakolik.cs3",
-    "version": 10,
+    "version": 11,
     "cached": false
   },
   {
@@ -4847,7 +4840,7 @@
     "internalName": "TRT1",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TRT1.cs3",
-    "version": 7,
+    "version": 9,
     "cached": false
   },
   {
@@ -4875,42 +4868,42 @@
     "internalName": "TurkAnimeTV",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkAnimeTV.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
     "internalName": "TurkceCizgiFilmArsivi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceCizgiFilmArsivi.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
     "internalName": "TurkceDizi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceDizi.cs3",
-    "version": 19,
+    "version": 20,
     "cached": false
   },
   {
     "internalName": "VenusFilmizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/VenusFilmizle.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
     "internalName": "WebFilmizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebFilmizle.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
     "internalName": "Weboo",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3",
-    "version": 12,
+    "version": 13,
     "cached": false
   },
   {
@@ -4931,7 +4924,7 @@
     "internalName": "ZipFilmizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ZipFilmizle.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
@@ -5161,8 +5154,8 @@
   {
     "internalName": "North",
     "source": "https://raw.githubusercontent.com/sealinwater/north/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/sealinwater/north/builds/North.cs3?v=55",
-    "version": 55,
+    "url": "https://raw.githubusercontent.com/sealinwater/north/builds/North.cs3?v=56",
+    "version": 56,
     "cached": false
   },
   {
