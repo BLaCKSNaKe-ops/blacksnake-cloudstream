@@ -2640,6 +2640,28 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-bdb2d52fa1c9ca9d6a18b4520d741361757796674b404a85ee0b29203c0f73dc",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 227698,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "FilmizleCH",
+    "description": "Türkçe film, dizi ve anime arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleCH.cs3",
+    "name": "FilmizleCH"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "fileHash": "sha256-b0747c3cb59291ab1e4d2d0d921d0cd4cee3c635b19a01e2df60a9763aa2f2fc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",

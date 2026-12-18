@@ -153,14 +153,14 @@
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/9xFlix.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "9xFlix",
     "internalName": "9xFlix",
     "authors": [
       "Faisal"
     ],
     "description": "9xflix Hindi Movies & Web Series",
-    "fileSize": 41797,
+    "fileSize": 54715,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -169,7 +169,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/9xflix.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b048bfa130e08f20ac763d9dc52845babf2371a6b81d9b6b63d964ad70a95197"
+    "fileHash": "sha256-3bf5f43e42e7968e6eb43b6612e077388d7e0a20134921f767a78979040ce774"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Aflaam.cs3",
@@ -7131,6 +7131,28 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "fileHash": "sha256-bdb2d52fa1c9ca9d6a18b4520d741361757796674b404a85ee0b29203c0f73dc",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 227698,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "FilmizleCH",
+    "description": "Türkçe film, dizi ve anime arşivi.",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleCH.cs3",
+    "name": "FilmizleCH"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "fileHash": "sha256-b0747c3cb59291ab1e4d2d0d921d0cd4cee3c635b19a01e2df60a9763aa2f2fc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -7438,10 +7460,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkFlemmix.png",
-    "fileHash": "sha256-e994ad154c414d5b11f9ddb1baea7731a8d75ae7af110ffc0045e076db0cf646",
+    "fileHash": "sha256-0e16c5a10c3b0c608ada92a5b8d81abd8a18735ee163094277cc791306c9631c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-    "fileSize": 96001,
+    "fileSize": 126192,
     "status": 3,
     "language": "fr",
     "authors": [
@@ -7451,9 +7473,9 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 39,
+    "version": 47,
     "internalName": "Flemmix",
-    "description": "Flemmix/Wiflix · session de recherche réutilisée sur les fiches et diagnostic de lecture",
+    "description": "Flemmix/Wiflix · résolution native signée fx1_, extracteurs natifs Vidara/MixDrop/LuLuTV/VMoly et lecture Vidara JSON tolérante et empreinte HTML des autres lecteurs (sans WebView de lecture)",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Flemmix.cs3",
     "name": "Flemmix/Wiflix"
   },
@@ -8912,14 +8934,14 @@
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
     "status": 1,
-    "version": 149,
+    "version": 150,
     "name": "IndStream",
     "internalName": "IndStream",
     "authors": [
       "Indflix"
     ],
     "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-    "fileSize": 552941,
+    "fileSize": 557240,
     "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
@@ -8929,7 +8951,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c42602d68b21cc1e5eda53a31df95ec46eded6a9d05fd6c2691c4b0d153bdbc3"
+    "fileHash": "sha256-91904499678572395f6506ae2bda419ba174b1ef6b24e8cde431bb0dd9fa4da8"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
@@ -10439,27 +10461,6 @@
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/lightflix.png",
     "apiVersion": 1,
     "fileHash": "sha256-7b5c9337953abf5f2e78263734e34361ebb6bbb988337c650c0a7a2849a4e9ab"
-  },
-  {
-    "version": 7,
-    "internalName": "Live4U",
-    "name": "Live4U",
-    "pluginClassName": "com.allforu.Live4UPlugin",
-    "status": 1,
-    "apiVersion": 1,
-    "language": "en",
-    "authors": [
-      "AllForU"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Live4U-v7.cs3",
-    "description": "Live4U - 1,200+ Indian live TV channels: News, Entertainment, Movies, Sports, Kids, Music & more. All sections, landscape posters, infinite scroll, ClearKey DASH + HLS",
-    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/live4u.png",
-    "fileHash": "sha256-134d1567d591ea649fbd0de5d36a769e50978f485ac8dd2d84b3e39cbde2c548",
-    "fileSize": 55422
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
@@ -12611,31 +12612,6 @@
     "iconUrl": "https://www.obejrzyj.to/favicon/icon-512x512.png",
     "apiVersion": 1,
     "fileHash": "sha256-c62d2a7a8784c7ae17f06ecaac6b68ea556c74a12e489544f951ce3d9b841380"
-  },
-  {
-    "version": 9,
-    "internalName": "OFC",
-    "name": "OFC Movies",
-    "pluginClassName": "com.allforu.OfcPlugin",
-    "status": 1,
-    "apiVersion": 1,
-    "language": "en",
-    "authors": [
-      "AllForU"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie",
-      "Live"
-    ],
-    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/OFC-v9.cs3",
-    "description": "OFC Movies - Movies, web series, anime & Bollywood, plus an optional separate OFC Live source (1,200+ channels) with multi-audio and subtitles",
-    "iconUrl": "https://ofcmovies.com/apple-touch-icon.png",
-    "fileHash": "sha256-47db1634c45c69421d045d029a660fd55ad6cfd19401d9fc1cfdbdeb7784fa76",
-    "fileSize": 82071
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OHLI24.cs3",
@@ -15313,28 +15289,6 @@
     "hash": "64e0adef2cc49216088b7f9df6002528f1af14bb75fe2c6a5a8054076bbd63ca"
   },
   {
-    "version": 10,
-    "internalName": "Stream4Liv",
-    "name": "Stream4Liv",
-    "pluginClassName": "com.allforu.Stream4LivPlugin",
-    "status": 1,
-    "apiVersion": 1,
-    "language": "en",
-    "authors": [
-      "AllForU"
-    ],
-    "tvTypes": [
-      "Live",
-      "Movie"
-    ],
-    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Stream4Liv-v10.cs3",
-    "description": "Stream4Liv - Live TV + OTT with landscape cards, portrait OTT Movies, full category picker, Jio STB default, clearkey DASH/HLS",
-    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/stream4liv.png",
-    "fileHash": "sha256-0f966c9a7071ee81daf997777e11305c4956ea44d14b418e5c4e874d7dd549f5",
-    "fileSize": 96223
-  },
-  {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3",
     "status": 1,
     "version": 3,
@@ -15513,7 +15467,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 762,
+    "version": 764,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -15521,7 +15475,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2445531,
+    "fileSize": 2455833,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -15534,7 +15488,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-7f08110414ad65c4ed33a937b1e64e5ad39876167e3a309d84f5c52b58687edc"
+    "fileHash": "sha256-5585debe996d612cd2679e1f5de0824dab192d625d5342c659cb6333eaed0ed5"
   },
   {
     "version": 11,
@@ -15646,14 +15600,14 @@
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SubDubAnime.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "SubDubAnime",
     "internalName": "SubDubAnime",
     "authors": [
-      "YourName"
+      "Faisal"
     ],
     "description": "SubDubAnime - Hindi Sub & Dub Anime, Movies, Series and Dramas",
-    "fileSize": 23327,
+    "fileSize": 24637,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -15664,7 +15618,7 @@
     ],
     "iconUrl": "https://www.subdubanime.site/favicon.ico?m=1",
     "apiVersion": 1,
-    "fileHash": "sha256-f5f47e3ab83a32f7a8200cb2a0cac2f46a1aabf6b6385fc5850b1a7e025a5495"
+    "fileHash": "sha256-39c1431bf3ff1225a247c859411551491c379ed65ee58680ed8b30a094c3db76"
   },
   {
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse/icon.png",
