@@ -2414,10 +2414,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-d5da62dd6d0ac54684bced8a86e77afbde404de0c008d5b9bb4e8638d1cdaeeb",
+    "fileHash": "sha256-4b1388530dd1c23c7269b02c4b47bc3cbfbae43efeb0b55c69aad6b4655dc509",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 194861,
+    "fileSize": 195302,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2427,7 +2427,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "DramaVakti",
     "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaVakti.cs3",
@@ -5833,10 +5833,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-34a7fe6c630ff49dd926601dd678906885da0a6869c89d7ccba01cfce9dcfd91",
+    "fileHash": "sha256-a50fda7d1e2c7de29f159c68041f885e15fbeb534867cc7bbab34a29f48e61be",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 202629,
+    "fileSize": 204424,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5845,7 +5845,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "TRT1",
     "description": "TRT 1 dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TRT1.cs3",
