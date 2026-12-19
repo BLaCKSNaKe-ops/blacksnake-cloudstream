@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-19T07:00:33.283472+00:00",
+  "checkedAt": "2026-12-19T12:58:04.470906+00:00",
   "source": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u",
   "channels": 47,
   "mode": "live_manifests",
-  "accessibleManifests": 43,
+  "accessibleManifests": 45,
   "playbackTested": false,
   "note": "Separate live-TV playlist; not a conversion of movie/series plugins. HTTP/HLS checks do not prove playback; region restrictions may affect checks.",
   "checks": [
@@ -148,8 +148,8 @@
       "name": "TRT Genc (1440p) [Geo-blocked]",
       "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
       "group": "Genel",
-      "manifestAccessible": false,
-      "error": "HTTP Error 403: Forbidden"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "TRTKurdi.tr@SD",
@@ -372,8 +372,8 @@
       "name": "TRT Cocuk (1440p)",
       "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
       "group": "Çocuk",
-      "manifestAccessible": false,
-      "error": "HTTP Error 403: Forbidden"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "TRTDiyanetCocuk.tr@SD",
