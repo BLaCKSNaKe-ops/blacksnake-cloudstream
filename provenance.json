@@ -787,7 +787,7 @@
     "internalName": "AnimeONProvider",
     "source": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/master/repo.json",
     "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnimeONProvider.cs3",
-    "version": 49,
+    "version": 50,
     "cached": false
   },
   {
@@ -3559,7 +3559,7 @@
     "internalName": "Kdesa",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
-    "version": 12,
+    "version": 15,
     "cached": false
   },
   {
@@ -3734,7 +3734,7 @@
     "internalName": "Flemmix",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Flemmix.cs3",
-    "version": 47,
+    "version": 51,
     "cached": false
   },
   {
@@ -4176,13 +4176,6 @@
     "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SDmovies.cs3",
     "version": 4,
-    "cached": false
-  },
-  {
-    "internalName": "StreamHubOne",
-    "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
-    "version": 102,
     "cached": false
   },
   {
@@ -4665,7 +4658,7 @@
     "internalName": "FilmciBaba",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
-    "version": 10,
+    "version": 11,
     "cached": false
   },
   {

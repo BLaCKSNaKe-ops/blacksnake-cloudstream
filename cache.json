@@ -1,6 +1,6 @@
 {
   "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=animeav1.com",
@@ -1452,7 +1452,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/builds/DDizi.cs3",
@@ -1737,7 +1737,7 @@
     ]
   },
   "https://raw.githubusercontent.com/maarrem/cs-Kekik/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://anm.cx/favicon.ico",
@@ -2568,7 +2568,7 @@
     ]
   },
   "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.4kfilmizlesene.org&sz=%size%",
@@ -3576,7 +3576,7 @@
     ]
   },
   "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.dailymotion.com&sz=%size%",
@@ -3696,7 +3696,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Gian-Fr/ItalianProvider/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=altadefinizione.vodka&sz=%size%",
@@ -3742,14 +3742,14 @@
     ]
   },
   "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://animeon.club/assets/images/short-logo.png",
-        "fileHash": "sha256-c96c014f101f4361cb792f4adbc74a5095ebd39fdb0e04983acf09d2a99f1b2f",
+        "fileHash": "sha256-fa46689cc0988a0d3e591171a4dea79737fba68858bcdcc477f0fe12936ee780",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
-        "fileSize": 143500,
+        "fileSize": 144897,
         "status": 1,
         "language": "uk",
         "authors": [
@@ -3761,7 +3761,7 @@
           "AnimeMovie",
           "OVA"
         ],
-        "version": 49,
+        "version": 50,
         "internalName": "AnimeONProvider",
         "description": "AnimeON - Дивитися аніме україньскою",
         "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnimeONProvider.cs3",
@@ -4214,7 +4214,7 @@
     ]
   },
   "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CS.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/Bollyflix.cs3",
@@ -4337,7 +4337,7 @@
     ]
   },
   "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
@@ -6411,7 +6411,7 @@
     ]
   },
   "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
@@ -7377,7 +7377,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/builds/InternetArchiveProvider.cs3",
@@ -7404,7 +7404,7 @@
     ]
   },
   "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/9kMovies.cs3",
@@ -7667,7 +7667,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/3isk.cs3",
@@ -8624,7 +8624,7 @@
     ]
   },
   "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/refs/heads/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/AnimeUnity.cs3",
@@ -8916,7 +8916,7 @@
     ]
   },
   "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/AnimeUnion.cs3",
@@ -9382,7 +9382,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://ardmediathek.de&sz=%size%",
@@ -9912,7 +9912,7 @@
     ]
   },
   "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Anichin.cs3",
@@ -10505,7 +10505,7 @@
     ]
   },
   "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://cdn.bcdn.zip/wp-content/uploads/2017/04/nc-header-responsive.png",
@@ -10729,7 +10729,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/AnimeAV.cs3",
@@ -11438,7 +11438,7 @@
     ]
   },
   "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AllCalidadProvider.cs3",
@@ -12181,7 +12181,7 @@
     ]
   },
   "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/master/BingedReview/icon.png",
@@ -12289,7 +12289,7 @@
     ]
   },
   "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://www.arabic-toons.com/images/logo.png",
@@ -12562,7 +12562,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Reflex755/ReflexRepo/refs/heads/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=divicast.study&sz=64",
@@ -12616,7 +12616,7 @@
     ]
   },
   "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniChan.cs3",
@@ -13011,14 +13011,14 @@
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
         "status": 1,
-        "version": 12,
+        "version": 15,
         "name": "Kdesa",
         "internalName": "Kdesa",
         "authors": [
           "KSHITIJ8473"
         ],
         "description": "KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc",
-        "fileSize": 81702,
+        "fileSize": 82527,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13028,7 +13028,7 @@
         ],
         "iconUrl": "https://kdesa.stream/android-chrome-192x192.png?v=6",
         "apiVersion": 1,
-        "fileHash": "sha256-cf0ecc9df56dc8aed74b5d168016c4b25f68691f6417a52b1f55423828d901b3"
+        "fileHash": "sha256-f6390e16e3666b1ada77cad6419a2df69bc8ba6e69d37554d32308cb9baa2e22"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LiveTGTV + M3U PLAYER.cs3",
@@ -13457,7 +13457,7 @@
     ]
   },
   "https://raw.githubusercontent.com/mouradchaouche/cloudstream-frenchrepo/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/mouradchaouche/cloudstream-frenchrepo/main/Build/img/wficon.png",
@@ -13603,7 +13603,7 @@
     ]
   },
   "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkAfterDark.png",
@@ -13649,10 +13649,10 @@
       },
       {
         "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkFlemmix.png",
-        "fileHash": "sha256-0e16c5a10c3b0c608ada92a5b8d81abd8a18735ee163094277cc791306c9631c",
+        "fileHash": "sha256-0e2324ca9fdfabda24224c4114481937a6fb54fffb1b65b5d7f44afbcd4e8edf",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-        "fileSize": 126192,
+        "fileSize": 139649,
         "status": 3,
         "language": "fr",
         "authors": [
@@ -13662,9 +13662,9 @@
           "Movie",
           "TvSeries"
         ],
-        "version": 47,
+        "version": 51,
         "internalName": "Flemmix",
-        "description": "Flemmix/Wiflix · résolution native signée fx1_, extracteurs natifs Vidara/MixDrop/LuLuTV/VMoly et lecture Vidara JSON tolérante et empreinte HTML des autres lecteurs (sans WebView de lecture)",
+        "description": "Flemmix/Wiflix · lecteurs natifs, sources multiples et diagnostic de lecture sans WebView",
         "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Flemmix.cs3",
         "name": "Flemmix/Wiflix"
       },
@@ -13716,7 +13716,7 @@
     ]
   },
   "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "version": 16,
@@ -14771,7 +14771,7 @@
     ]
   },
   "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/main/BingeCloud/icon.png",
@@ -14820,7 +14820,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/4khdHub.cs3",
@@ -15523,14 +15523,14 @@
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
         "status": 1,
-        "version": 102,
+        "version": 104,
         "name": "StreamHubOne",
         "internalName": "StreamHubOne",
         "authors": [
           "Faisal"
         ],
         "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-        "fileSize": 1733129,
+        "fileSize": 1747594,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -15542,7 +15542,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-22e09b687f5d8b586bf88a4dcb110b85b2910d696c19059084997cb713db2516"
+        "fileHash": "sha256-7b8b2c51279a77d0188299a0fc59a594a8712961364d43c11d27999e688ab686"
       },
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SubDubAnime.cs3",
@@ -15747,7 +15747,7 @@
     ]
   },
   "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "fileHash": "sha256-3c689f93a05d2a345c7a8a8fa745fe2d39f5a9733a84625f7a976aa934462474",
@@ -15897,7 +15897,7 @@
     ]
   },
   "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
@@ -15948,7 +15948,7 @@
     ]
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -17230,10 +17230,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-f66e48ae1e13a77c7e35ded8a3c1520a2916b1f4cff2a61010f52ece41a669c6",
+        "fileHash": "sha256-42d8f9ca7fb3bace641c9ee1aa92bc500bf86d4b1baa7ee8751acaa3860a23fc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 240223,
+        "fileSize": 243166,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -17243,7 +17243,7 @@
           "Movie",
           "TvSeries"
         ],
-        "version": 18,
+        "version": 19,
         "internalName": "FilmMakinesi",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi.cs3",
@@ -17291,10 +17291,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-c818325c7b24b06b202cb01a6fdb8113d9f22f7903b4aa5f2b3636cd6e32c477",
+        "fileHash": "sha256-a7fc8148e4057755e6d079a60005dc560e5c98f7ce7b447b1be74cf5f6dce178",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 200417,
+        "fileSize": 200410,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -17304,7 +17304,7 @@
           "Movie",
           "TvSeries"
         ],
-        "version": 10,
+        "version": 11,
         "internalName": "FilmciBaba",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
@@ -17497,10 +17497,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-1687dcb0d38e35d1446f9d1b03a1f77e963546b333386a3da200b6f954f23c4f",
+        "fileHash": "sha256-67c2b6f1cbc1c429fab4dbf92890f7f1c557a93e215482b79a0f1635537ded74",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 261585,
+        "fileSize": 263026,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -17510,7 +17510,7 @@
           "Movie",
           "TvSeries"
         ],
-        "version": 35,
+        "version": 36,
         "internalName": "HDFilmCehennemi",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi.cs3",
@@ -18731,7 +18731,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://anirex.to/images/fav.png",
@@ -18894,7 +18894,7 @@
     ]
   },
   "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/4KHDHub.png",
@@ -19868,7 +19868,7 @@
     ]
   },
   "https://raw.githubusercontent.com/sealinwater/north/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/sealinwater/north/builds/North.cs3?v=56",
@@ -19899,7 +19899,7 @@
     ]
   },
   "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://animesfhd.net/stremio/logo.png",
@@ -19928,7 +19928,7 @@
     ]
   },
   "https://git.disroot.org/ayza/FStream/raw/branch/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://git.disroot.org/ayza/FStream/raw/branch/main/fstream.png",
@@ -19956,7 +19956,7 @@
     ]
   },
   "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://clouding.vn/wp-content/uploads/2022/10/cropped-Cloud-Services-192x192.png",
@@ -20097,7 +20097,7 @@
     ]
   },
   "https://cs.eclipsia.dpdns.org/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
@@ -20212,7 +20212,7 @@
     ]
   },
   "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "apiVersion": 1,
@@ -20379,7 +20379,7 @@
     ]
   },
   "https://repo.bigbullapp.com/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -20398,7 +20398,7 @@
         "version": 10,
         "internalName": "ATV",
         "description": "Güncel ve klasik ATV dizileri.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ATV.cs3",
+        "url": "https://repo.bigbullapp.com/dl/ATV.cs3",
         "name": "ATV"
       },
       {
@@ -20418,7 +20418,7 @@
         "version": 13,
         "internalName": "AniArsiv",
         "description": "Türkçe altyazılı anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniArsiv.cs3",
+        "url": "https://repo.bigbullapp.com/dl/AniArsiv.cs3",
         "name": "AniArsiv"
       },
       {
@@ -20438,7 +20438,7 @@
         "version": 15,
         "internalName": "AnimeTR",
         "description": "Türkçe altyazılı anime ve donghua arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeTR.cs3",
+        "url": "https://repo.bigbullapp.com/dl/AnimeTR.cs3",
         "name": "AnimeTR"
       },
       {
@@ -20458,7 +20458,7 @@
         "version": 14,
         "internalName": "AnimeciX",
         "description": "Türkçe altyazılı anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeciX.cs3",
+        "url": "https://repo.bigbullapp.com/dl/AnimeciX.cs3",
         "name": "AnimeciX"
       },
       {
@@ -20478,7 +20478,7 @@
         "version": 17,
         "internalName": "Animeler",
         "description": "Türkçe altyazılı anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animeler.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Animeler.cs3",
         "name": "Animeler"
       },
       {
@@ -20498,7 +20498,7 @@
         "version": 6,
         "internalName": "Animexe",
         "description": "Türkçe altyazılı ve dublajlı anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animexe.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Animexe.cs3",
         "name": "Animexe"
       },
       {
@@ -20518,7 +20518,7 @@
         "version": 18,
         "internalName": "Anizm",
         "description": "Türkçe altyazılı anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anizm.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Anizm.cs3",
         "name": "Anizm"
       },
       {
@@ -20538,7 +20538,7 @@
         "version": 24,
         "internalName": "AsyaAnimeleri",
         "description": "Türkçe altyazılı anime ve donghua arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaAnimeleri.cs3",
+        "url": "https://repo.bigbullapp.com/dl/AsyaAnimeleri.cs3",
         "name": "AsyaAnimeleri"
       },
       {
@@ -20558,7 +20558,7 @@
         "version": 17,
         "internalName": "AsyaDizi",
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaDizi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/AsyaDizi.cs3",
         "name": "AsyaDizi"
       },
       {
@@ -20579,7 +20579,7 @@
         "version": 10,
         "internalName": "AsyaFilmIzle",
         "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFilmIzle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/AsyaFilmIzle.cs3",
         "name": "AsyaFilmIzle"
       },
       {
@@ -20599,7 +20599,7 @@
         "version": 10,
         "internalName": "AsyaMax",
         "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaMax.cs3",
+        "url": "https://repo.bigbullapp.com/dl/AsyaMax.cs3",
         "name": "AsyaMax"
       },
       {
@@ -20619,7 +20619,7 @@
         "version": 24,
         "internalName": "AsyaWatch",
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaWatch.cs3",
+        "url": "https://repo.bigbullapp.com/dl/AsyaWatch.cs3",
         "name": "AsyaWatch"
       },
       {
@@ -20639,7 +20639,7 @@
         "version": 20,
         "internalName": "Asyadizileriizle",
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Asyadizileriizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Asyadizileriizle.cs3",
         "name": "Asyadizileriizle"
       },
       {
@@ -20659,7 +20659,7 @@
         "version": 19,
         "internalName": "BelgeselX",
         "description": "Türkçe belgesel arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BelgeselX.cs3",
+        "url": "https://repo.bigbullapp.com/dl/BelgeselX.cs3",
         "name": "BelgeselX"
       },
       {
@@ -20679,7 +20679,7 @@
         "version": 8,
         "internalName": "BiCaps",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BiCaps.cs3",
+        "url": "https://repo.bigbullapp.com/dl/BiCaps.cs3",
         "name": "BiCaps"
       },
       {
@@ -20700,7 +20700,7 @@
         "version": 6,
         "internalName": "BigBullPremium",
         "description": "4K, 1080p ve 720p orijinal dil ve Türkçe altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3",
+        "url": "https://repo.bigbullapp.com/dl/BigBullPremium.cs3",
         "name": "BigBullPremium"
       },
       {
@@ -20720,7 +20720,7 @@
         "version": 19,
         "internalName": "BirAsyaDizi",
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BirAsyaDizi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/BirAsyaDizi.cs3",
         "name": "BirAsyaDizi"
       },
       {
@@ -20740,7 +20740,7 @@
         "version": 10,
         "internalName": "BuzFilmizle3",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BuzFilmizle3.cs3",
+        "url": "https://repo.bigbullapp.com/dl/BuzFilmizle3.cs3",
         "name": "BuzFilmizle3"
       },
       {
@@ -20760,7 +20760,7 @@
         "version": 13,
         "internalName": "CanliDizi",
         "description": "Türkçe altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliDizi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/CanliDizi.cs3",
         "name": "CanliDizi"
       },
       {
@@ -20780,7 +20780,7 @@
         "version": 37,
         "internalName": "CanliTV",
         "description": "Türkiye canlı TV kanalları.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
+        "url": "https://repo.bigbullapp.com/dl/CanliTV.cs3",
         "name": "CanliTV"
       },
       {
@@ -20800,7 +20800,7 @@
         "version": 18,
         "internalName": "CizgiSite",
         "description": "Türkçe çizgi film ve çizgi dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiSite.cs3",
+        "url": "https://repo.bigbullapp.com/dl/CizgiSite.cs3",
         "name": "CizgiSite"
       },
       {
@@ -20821,7 +20821,7 @@
         "version": 12,
         "internalName": "CizgiVeDizi",
         "description": "Türkçe çizgi dizi, anime ve film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiVeDizi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/CizgiVeDizi.cs3",
         "name": "CizgiVeDizi"
       },
       {
@@ -20842,7 +20842,7 @@
         "version": 8,
         "internalName": "DDiziBox",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DDiziBox.cs3",
         "name": "DDiziBox"
       },
       {
@@ -20862,7 +20862,7 @@
         "version": 13,
         "internalName": "DDizimag",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DDizimag.cs3",
         "name": "DDizimag"
       },
       {
@@ -20883,7 +20883,7 @@
         "version": 16,
         "internalName": "DMAX",
         "description": "DMAX belgesel ve program arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DMAX.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DMAX.cs3",
         "name": "DMAX"
       },
       {
@@ -20903,7 +20903,7 @@
         "version": 16,
         "internalName": "Ddizi",
         "description": "Yerli dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Ddizi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Ddizi.cs3",
         "name": "Ddizi"
       },
       {
@@ -20923,7 +20923,7 @@
         "version": 15,
         "internalName": "DiziAbi",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziAbi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziAbi.cs3",
         "name": "DiziAbi"
       },
       {
@@ -20943,7 +20943,7 @@
         "version": 6,
         "internalName": "DiziBak",
         "description": "Türkçe altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBak.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziBak.cs3",
         "name": "DiziBak"
       },
       {
@@ -20964,7 +20964,7 @@
         "version": 14,
         "internalName": "DiziBal",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBal.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziBal.cs3",
         "name": "DiziBal"
       },
       {
@@ -20985,7 +20985,7 @@
         "version": 9,
         "internalName": "DiziBol",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBol.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziBol.cs3",
         "name": "DiziBol"
       },
       {
@@ -21005,7 +21005,7 @@
         "version": 25,
         "internalName": "DiziCaN",
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCaN.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziCaN.cs3",
         "name": "DiziCaN"
       },
       {
@@ -21027,7 +21027,7 @@
         "version": 13,
         "internalName": "DiziCehennemi",
         "description": "Türkçe film, dizi ve anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziCehennemi.cs3",
         "name": "DiziCehennemi"
       },
       {
@@ -21047,7 +21047,7 @@
         "version": 13,
         "internalName": "DiziDad",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziDad.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziDad.cs3",
         "name": "DiziDad"
       },
       {
@@ -21068,7 +21068,7 @@
         "version": 16,
         "internalName": "DiziFilmIzle",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmIzle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziFilmIzle.cs3",
         "name": "DiziFilmIzle"
       },
       {
@@ -21089,7 +21089,7 @@
         "version": 27,
         "internalName": "DiziLife",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziLife.cs3",
         "name": "DiziLife"
       },
       {
@@ -21109,7 +21109,7 @@
         "version": 19,
         "internalName": "DiziMom",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziMom.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziMom.cs3",
         "name": "DiziMom"
       },
       {
@@ -21130,7 +21130,7 @@
         "version": 37,
         "internalName": "DiziPal",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPal.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziPal.cs3",
         "name": "DiziPal"
       },
       {
@@ -21151,7 +21151,7 @@
         "version": 18,
         "internalName": "DiziPod",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPod.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziPod.cs3",
         "name": "DiziPod"
       },
       {
@@ -21171,7 +21171,7 @@
         "version": 13,
         "internalName": "DiziRoll",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziRoll.cs3",
         "name": "DiziRoll"
       },
       {
@@ -21192,7 +21192,7 @@
         "version": 7,
         "internalName": "DiziSol",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziSol.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziSol.cs3",
         "name": "DiziSol"
       },
       {
@@ -21212,7 +21212,7 @@
         "version": 9,
         "internalName": "DiziWatch",
         "description": "Türkçe altyazılı anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziWatch.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziWatch.cs3",
         "name": "DiziWatch"
       },
       {
@@ -21232,7 +21232,7 @@
         "version": 18,
         "internalName": "DiziYou",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziYou.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziYou.cs3",
         "name": "DiziYou"
       },
       {
@@ -21252,7 +21252,7 @@
         "version": 19,
         "internalName": "Diziasia",
         "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Diziasia.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Diziasia.cs3",
         "name": "Diziasia"
       },
       {
@@ -21272,7 +21272,7 @@
         "version": 15,
         "internalName": "Dizibaba",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibaba.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Dizibaba.cs3",
         "name": "Dizibaba"
       },
       {
@@ -21292,7 +21292,7 @@
         "version": 24,
         "internalName": "Dizibox",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibox.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Dizibox.cs3",
         "name": "Dizibox"
       },
       {
@@ -21312,7 +21312,7 @@
         "version": 20,
         "internalName": "DiziboxIzle",
         "description": "Türkçe altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziboxIzle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DiziboxIzle.cs3",
         "name": "DiziboxIzle"
       },
       {
@@ -21332,7 +21332,7 @@
         "version": 21,
         "internalName": "Dizifon",
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizifon.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Dizifon.cs3",
         "name": "Dizifon"
       },
       {
@@ -21352,7 +21352,7 @@
         "version": 24,
         "internalName": "Dizigecesi",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigecesi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Dizigecesi.cs3",
         "name": "Dizigecesi"
       },
       {
@@ -21373,7 +21373,7 @@
         "version": 15,
         "internalName": "Dizigom",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigom.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Dizigom.cs3",
         "name": "Dizigom"
       },
       {
@@ -21393,7 +21393,7 @@
         "version": 13,
         "internalName": "Diziizle",
         "description": "Türkçe altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Diziizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Diziizle.cs3",
         "name": "Diziizle"
       },
       {
@@ -21413,7 +21413,7 @@
         "version": 22,
         "internalName": "Dizikorea3",
         "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizikorea3.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Dizikorea3.cs3",
         "name": "Dizikorea3"
       },
       {
@@ -21433,7 +21433,7 @@
         "version": 15,
         "internalName": "Dizilab",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilab.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Dizilab.cs3",
         "name": "Dizilab"
       },
       {
@@ -21453,7 +21453,7 @@
         "version": 27,
         "internalName": "Dizilla",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilla.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Dizilla.cs3",
         "name": "Dizilla"
       },
       {
@@ -21473,7 +21473,7 @@
         "version": 11,
         "internalName": "Dizimanya",
         "description": "Türkçe altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizimanya.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Dizimanya.cs3",
         "name": "Dizimanya"
       },
       {
@@ -21493,7 +21493,7 @@
         "version": 15,
         "internalName": "Dizirella",
         "description": "Türkçe altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizirella.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Dizirella.cs3",
         "name": "Dizirella"
       },
       {
@@ -21513,7 +21513,7 @@
         "version": 24,
         "internalName": "Dizist",
         "description": "Türkçe altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Dizist.cs3",
         "name": "Dizist"
       },
       {
@@ -21533,7 +21533,7 @@
         "version": 20,
         "internalName": "DramaDizilerim",
         "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDizilerim.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DramaDizilerim.cs3",
         "name": "DramaDizilerim"
       },
       {
@@ -21554,7 +21554,7 @@
         "version": 7,
         "internalName": "DramaDunyam",
         "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDunyam.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DramaDunyam.cs3",
         "name": "DramaDunyam"
       },
       {
@@ -21575,7 +21575,7 @@
         "version": 9,
         "internalName": "DramaVakti",
         "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaVakti.cs3",
+        "url": "https://repo.bigbullapp.com/dl/DramaVakti.cs3",
         "name": "DramaVakti"
       },
       {
@@ -21596,7 +21596,7 @@
         "version": 8,
         "internalName": "FilmBurada",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmBurada.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FilmBurada.cs3",
         "name": "FilmBurada"
       },
       {
@@ -21616,7 +21616,7 @@
         "version": 12,
         "internalName": "FilmDozu",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FilmDozu.cs3",
         "name": "FilmDozu"
       },
       {
@@ -21636,7 +21636,7 @@
         "version": 13,
         "internalName": "FilmEkseni",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmEkseni.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FilmEkseni.cs3",
         "name": "FilmEkseni"
       },
       {
@@ -21656,15 +21656,15 @@
         "version": 18,
         "internalName": "FilmKovasi",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmKovasi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FilmKovasi.cs3",
         "name": "FilmKovasi"
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-f66e48ae1e13a77c7e35ded8a3c1520a2916b1f4cff2a61010f52ece41a669c6",
+        "fileHash": "sha256-42d8f9ca7fb3bace641c9ee1aa92bc500bf86d4b1baa7ee8751acaa3860a23fc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 240223,
+        "fileSize": 243166,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -21674,10 +21674,10 @@
           "Movie",
           "TvSeries"
         ],
-        "version": 18,
+        "version": 19,
         "internalName": "FilmMakinesi",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FilmMakinesi.cs3",
         "name": "FilmMakinesi"
       },
       {
@@ -21697,7 +21697,7 @@
         "version": 13,
         "internalName": "FilmMakinesi2",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi2.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FilmMakinesi2.cs3",
         "name": "FilmMakinesi2"
       },
       {
@@ -21717,15 +21717,15 @@
         "version": 15,
         "internalName": "FilmModu",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmModu.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FilmModu.cs3",
         "name": "FilmModu"
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-c818325c7b24b06b202cb01a6fdb8113d9f22f7903b4aa5f2b3636cd6e32c477",
+        "fileHash": "sha256-a7fc8148e4057755e6d079a60005dc560e5c98f7ce7b447b1be74cf5f6dce178",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 200417,
+        "fileSize": 200410,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -21735,10 +21735,10 @@
           "Movie",
           "TvSeries"
         ],
-        "version": 10,
+        "version": 11,
         "internalName": "FilmciBaba",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FilmciBaba.cs3",
         "name": "FilmciBaba"
       },
       {
@@ -21759,7 +21759,7 @@
         "version": 10,
         "internalName": "Filmgecesi",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmgecesi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Filmgecesi.cs3",
         "name": "Filmgecesi"
       },
       {
@@ -21779,7 +21779,7 @@
         "version": 9,
         "internalName": "FilmiFullizle",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmiFullizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FilmiFullizle.cs3",
         "name": "FilmiFullizle"
       },
       {
@@ -21799,7 +21799,7 @@
         "version": 9,
         "internalName": "Filmizle",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Filmizle.cs3",
         "name": "Filmizle"
       },
       {
@@ -21821,7 +21821,7 @@
         "version": 5,
         "internalName": "FilmizleCH",
         "description": "Türkçe film, dizi ve anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleCH.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FilmizleCH.cs3",
         "name": "FilmizleCH"
       },
       {
@@ -21841,7 +21841,7 @@
         "version": 11,
         "internalName": "FilmizleHell",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleHell.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FilmizleHell.cs3",
         "name": "FilmizleHell"
       },
       {
@@ -21862,7 +21862,7 @@
         "version": 11,
         "internalName": "Filmizyon",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizyon.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Filmizyon.cs3",
         "name": "Filmizyon"
       },
       {
@@ -21883,7 +21883,7 @@
         "version": 8,
         "internalName": "Filmmirasim",
         "description": "Tarihî Türk filmleri ve belgesel arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmmirasim.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Filmmirasim.cs3",
         "name": "Filmmirasim"
       },
       {
@@ -21903,7 +21903,7 @@
         "version": 18,
         "internalName": "FullHDFilm",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilm.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FullHDFilm.cs3",
         "name": "FullHDFilm"
       },
       {
@@ -21923,15 +21923,15 @@
         "version": 16,
         "internalName": "FullHDFilmizlesene",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilmizlesene.cs3",
+        "url": "https://repo.bigbullapp.com/dl/FullHDFilmizlesene.cs3",
         "name": "FullHDFilmizlesene"
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-1687dcb0d38e35d1446f9d1b03a1f77e963546b333386a3da200b6f954f23c4f",
+        "fileHash": "sha256-67c2b6f1cbc1c429fab4dbf92890f7f1c557a93e215482b79a0f1635537ded74",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 261585,
+        "fileSize": 263026,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -21941,10 +21941,10 @@
           "Movie",
           "TvSeries"
         ],
-        "version": 35,
+        "version": 36,
         "internalName": "HDFilmCehennemi",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/HDFilmCehennemi.cs3",
         "name": "HDFilmCehennemi"
       },
       {
@@ -21965,7 +21965,7 @@
         "version": 13,
         "internalName": "HDFilmCehennemi2",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi2.cs3",
+        "url": "https://repo.bigbullapp.com/dl/HDFilmCehennemi2.cs3",
         "name": "HDFilmCehennemi2"
       },
       {
@@ -21986,7 +21986,7 @@
         "version": 16,
         "internalName": "HDFilmDelisi",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDelisi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/HDFilmDelisi.cs3",
         "name": "HDFilmDelisi"
       },
       {
@@ -22007,7 +22007,7 @@
         "version": 13,
         "internalName": "HDFilmizleBest",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizleBest.cs3",
+        "url": "https://repo.bigbullapp.com/dl/HDFilmizleBest.cs3",
         "name": "HDFilmizleBest"
       },
       {
@@ -22028,7 +22028,7 @@
         "version": 26,
         "internalName": "InatTV",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3",
+        "url": "https://repo.bigbullapp.com/dl/InatTV.cs3",
         "name": "InatTV"
       },
       {
@@ -22049,7 +22049,7 @@
         "version": 8,
         "internalName": "Izle7",
         "description": "Kanal 7 dizi ve TV filmi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Izle7.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Izle7.cs3",
         "name": "Izle7"
       },
       {
@@ -22069,7 +22069,7 @@
         "version": 12,
         "internalName": "IzleFilm",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/IzleFilm.cs3",
+        "url": "https://repo.bigbullapp.com/dl/IzleFilm.cs3",
         "name": "IzleFilm"
       },
       {
@@ -22089,7 +22089,7 @@
         "version": 19,
         "internalName": "JetFilmizle",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/JetFilmizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/JetFilmizle.cs3",
         "name": "JetFilmizle"
       },
       {
@@ -22109,7 +22109,7 @@
         "version": 14,
         "internalName": "KanalD",
         "description": "Kanal D dizi ve program arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KanalD.cs3",
+        "url": "https://repo.bigbullapp.com/dl/KanalD.cs3",
         "name": "KanalD"
       },
       {
@@ -22129,7 +22129,7 @@
         "version": 17,
         "internalName": "KoreanTurk",
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KoreanTurk.cs3",
+        "url": "https://repo.bigbullapp.com/dl/KoreanTurk.cs3",
         "name": "KoreanTurk"
       },
       {
@@ -22150,7 +22150,7 @@
         "version": 10,
         "internalName": "KralFilmizle",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KralFilmizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/KralFilmizle.cs3",
         "name": "KralFilmizle"
       },
       {
@@ -22170,7 +22170,7 @@
         "version": 13,
         "internalName": "Kultfilmler",
         "description": "Türkçe dublaj ve altyazılı kült film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kultfilmler.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Kultfilmler.cs3",
         "name": "Kultfilmler"
       },
       {
@@ -22190,7 +22190,7 @@
         "version": 14,
         "internalName": "LoveFilm",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LoveFilm.cs3",
+        "url": "https://repo.bigbullapp.com/dl/LoveFilm.cs3",
         "name": "LoveFilm"
       },
       {
@@ -22211,7 +22211,7 @@
         "version": 8,
         "internalName": "MiniDiziIzle",
         "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MiniDiziIzle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/MiniDiziIzle.cs3",
         "name": "MiniDiziIzle"
       },
       {
@@ -22231,7 +22231,7 @@
         "version": 15,
         "internalName": "MinikaCocuk",
         "description": "Türkçe çocuk çizgi filmleri.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MinikaCocuk.cs3",
+        "url": "https://repo.bigbullapp.com/dl/MinikaCocuk.cs3",
         "name": "MinikaCocuk"
       },
       {
@@ -22251,7 +22251,7 @@
         "version": 14,
         "internalName": "MinikaGO",
         "description": "Türkçe çocuk dizileri ve çizgi filmleri.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MinikaGO.cs3",
+        "url": "https://repo.bigbullapp.com/dl/MinikaGO.cs3",
         "name": "MinikaGO"
       },
       {
@@ -22271,7 +22271,7 @@
         "version": 15,
         "internalName": "NetFilmizle",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NetFilmizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/NetFilmizle.cs3",
         "name": "NetFilmizle"
       },
       {
@@ -22292,7 +22292,7 @@
         "version": 7,
         "internalName": "NowTV",
         "description": "NOW dizi, program ve film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NowTV.cs3",
+        "url": "https://repo.bigbullapp.com/dl/NowTV.cs3",
         "name": "NowTV"
       },
       {
@@ -22312,7 +22312,7 @@
         "version": 13,
         "internalName": "Onepacetr",
         "description": "Türkçe altyazılı One Piece arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Onepacetr.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Onepacetr.cs3",
         "name": "Onepacetr"
       },
       {
@@ -22332,7 +22332,7 @@
         "version": 17,
         "internalName": "OnlineDizi",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineDizi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/OnlineDizi.cs3",
         "name": "OnlineDizi"
       },
       {
@@ -22352,7 +22352,7 @@
         "version": 8,
         "internalName": "OnlineFilmizle",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineFilmizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/OnlineFilmizle.cs3",
         "name": "OnlineFilmizle"
       },
       {
@@ -22372,7 +22372,7 @@
         "version": 2,
         "internalName": "OpenAnime",
         "description": "4K dahil Türkçe altyazılı anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OpenAnime.cs3",
+        "url": "https://repo.bigbullapp.com/dl/OpenAnime.cs3",
         "name": "OpenAnime"
       },
       {
@@ -22393,7 +22393,7 @@
         "version": 10,
         "internalName": "PuhuTV",
         "description": "Yerli dizi, orijinal yapım ve film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/PuhuTV.cs3",
+        "url": "https://repo.bigbullapp.com/dl/PuhuTV.cs3",
         "name": "PuhuTV"
       },
       {
@@ -22414,7 +22414,7 @@
         "version": 11,
         "internalName": "Rectv",
         "description": "Türkçe film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Rectv.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Rectv.cs3",
         "name": "Rectv"
       },
       {
@@ -22435,7 +22435,7 @@
         "version": 12,
         "internalName": "RoketDizi",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketDizi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/RoketDizi.cs3",
         "name": "RoketDizi"
       },
       {
@@ -22455,7 +22455,7 @@
         "version": 10,
         "internalName": "SeiCode",
         "description": "Türkçe altyazılı anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SeiCode.cs3",
+        "url": "https://repo.bigbullapp.com/dl/SeiCode.cs3",
         "name": "SeiCode"
       },
       {
@@ -22476,7 +22476,7 @@
         "version": 21,
         "internalName": "SelcukFlix",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SelcukFlix.cs3",
+        "url": "https://repo.bigbullapp.com/dl/SelcukFlix.cs3",
         "name": "SelcukFlix"
       },
       {
@@ -22497,7 +22497,7 @@
         "version": 17,
         "internalName": "SetFilmIzle",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SetFilmIzle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/SetFilmIzle.cs3",
         "name": "SetFilmIzle"
       },
       {
@@ -22517,7 +22517,7 @@
         "version": 20,
         "internalName": "Sezonlukdizi",
         "description": "Türkçe altyazılı yabancı dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sezonlukdizi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Sezonlukdizi.cs3",
         "name": "Sezonlukdizi"
       },
       {
@@ -22538,7 +22538,7 @@
         "version": 6,
         "internalName": "Shortizle",
         "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Shortizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Shortizle.cs3",
         "name": "Shortizle"
       },
       {
@@ -22558,7 +22558,7 @@
         "version": 11,
         "internalName": "ShowTV",
         "description": "Show TV dizi ve program arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ShowTV.cs3",
+        "url": "https://repo.bigbullapp.com/dl/ShowTV.cs3",
         "name": "ShowTV"
       },
       {
@@ -22578,7 +22578,7 @@
         "version": 12,
         "internalName": "SinemaCX",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaCX.cs3",
+        "url": "https://repo.bigbullapp.com/dl/SinemaCX.cs3",
         "name": "SinemaCX"
       },
       {
@@ -22599,7 +22599,7 @@
         "version": 9,
         "internalName": "SinemaIzle",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaIzle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/SinemaIzle.cs3",
         "name": "SinemaIzle"
       },
       {
@@ -22619,7 +22619,7 @@
         "version": 12,
         "internalName": "Sinemakolik",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemakolik.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Sinemakolik.cs3",
         "name": "Sinemakolik"
       },
       {
@@ -22640,7 +22640,7 @@
         "version": 14,
         "internalName": "Sinemetrik",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemetrik.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Sinemetrik.cs3",
         "name": "Sinemetrik"
       },
       {
@@ -22660,7 +22660,7 @@
         "version": 16,
         "internalName": "Sinezy",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinezy.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Sinezy.cs3",
         "name": "Sinezy"
       },
       {
@@ -22681,7 +22681,7 @@
         "version": 12,
         "internalName": "SonAnime",
         "description": "Türkçe altyazılı anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SonAnime.cs3",
+        "url": "https://repo.bigbullapp.com/dl/SonAnime.cs3",
         "name": "SonAnime"
       },
       {
@@ -22701,7 +22701,7 @@
         "version": 15,
         "internalName": "StarTV",
         "description": "Star TV dizi ve program arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StarTV.cs3",
+        "url": "https://repo.bigbullapp.com/dl/StarTV.cs3",
         "name": "StarTV"
       },
       {
@@ -22722,7 +22722,7 @@
         "version": 10,
         "internalName": "StreamImdb",
         "description": "Yabancı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StreamImdb.cs3",
+        "url": "https://repo.bigbullapp.com/dl/StreamImdb.cs3",
         "name": "StreamImdb"
       },
       {
@@ -22744,7 +22744,7 @@
         "version": 18,
         "internalName": "TLCtr",
         "description": "TLC belgesel ve program arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TLCtr.cs3",
+        "url": "https://repo.bigbullapp.com/dl/TLCtr.cs3",
         "name": "TLCtr"
       },
       {
@@ -22764,7 +22764,7 @@
         "version": 11,
         "internalName": "TRT1",
         "description": "TRT 1 dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TRT1.cs3",
+        "url": "https://repo.bigbullapp.com/dl/TRT1.cs3",
         "name": "TRT1"
       },
       {
@@ -22785,7 +22785,7 @@
         "version": 8,
         "internalName": "TV2",
         "description": "TV2 dizi ve film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV2.cs3",
+        "url": "https://repo.bigbullapp.com/dl/TV2.cs3",
         "name": "TV2"
       },
       {
@@ -22805,7 +22805,7 @@
         "version": 16,
         "internalName": "TV8",
         "description": "TV8 program ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV8.cs3",
+        "url": "https://repo.bigbullapp.com/dl/TV8.cs3",
         "name": "TV8"
       },
       {
@@ -22825,7 +22825,7 @@
         "version": 8,
         "internalName": "Toruko",
         "description": "Türkçe altyazılı anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Toruko.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Toruko.cs3",
         "name": "Toruko"
       },
       {
@@ -22845,7 +22845,7 @@
         "version": 13,
         "internalName": "TrDiziIzle",
         "description": "Yerli dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TrDiziIzle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/TrDiziIzle.cs3",
         "name": "TrDiziIzle"
       },
       {
@@ -22866,7 +22866,7 @@
         "version": 7,
         "internalName": "TurkAnimeTV",
         "description": "Türkçe altyazılı anime arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkAnimeTV.cs3",
+        "url": "https://repo.bigbullapp.com/dl/TurkAnimeTV.cs3",
         "name": "TurkAnimeTV"
       },
       {
@@ -22887,7 +22887,7 @@
         "version": 9,
         "internalName": "TurkceCizgiFilmArsivi",
         "description": "Türkçe dublajlı çizgi film ve çizgi dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceCizgiFilmArsivi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/TurkceCizgiFilmArsivi.cs3",
         "name": "TurkceCizgiFilmArsivi"
       },
       {
@@ -22908,7 +22908,7 @@
         "version": 20,
         "internalName": "TurkceDizi",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceDizi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/TurkceDizi.cs3",
         "name": "TurkceDizi"
       },
       {
@@ -22928,7 +22928,7 @@
         "version": 8,
         "internalName": "TvDiziler",
         "description": "Yerli dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TvDiziler.cs3",
+        "url": "https://repo.bigbullapp.com/dl/TvDiziler.cs3",
         "name": "TvDiziler"
       },
       {
@@ -22948,7 +22948,7 @@
         "version": 19,
         "internalName": "UltraFilmizle",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/UltraFilmizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/UltraFilmizle.cs3",
         "name": "UltraFilmizle"
       },
       {
@@ -22968,7 +22968,7 @@
         "version": 9,
         "internalName": "VenusFilmizle",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/VenusFilmizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/VenusFilmizle.cs3",
         "name": "VenusFilmizle"
       },
       {
@@ -22988,7 +22988,7 @@
         "version": 9,
         "internalName": "WebFilmizle",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebFilmizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/WebFilmizle.cs3",
         "name": "WebFilmizle"
       },
       {
@@ -23009,7 +23009,7 @@
         "version": 19,
         "internalName": "WebdramaTurkey2",
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebdramaTurkey2.cs3",
+        "url": "https://repo.bigbullapp.com/dl/WebdramaTurkey2.cs3",
         "name": "WebdramaTurkey2"
       },
       {
@@ -23030,7 +23030,7 @@
         "version": 13,
         "internalName": "Weboo",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Weboo.cs3",
         "name": "Weboo"
       },
       {
@@ -23050,7 +23050,7 @@
         "version": 15,
         "internalName": "WebteIzle",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebteIzle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/WebteIzle.cs3",
         "name": "WebteIzle"
       },
       {
@@ -23071,7 +23071,7 @@
         "version": 25,
         "internalName": "Yabancidizi",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Yabancidizi.cs3",
+        "url": "https://repo.bigbullapp.com/dl/Yabancidizi.cs3",
         "name": "Yabancidizi"
       },
       {
@@ -23091,7 +23091,7 @@
         "version": 12,
         "internalName": "YerliDiziler",
         "description": "Yerli dizi arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YerliDiziler.cs3",
+        "url": "https://repo.bigbullapp.com/dl/YerliDiziler.cs3",
         "name": "YerliDiziler"
       },
       {
@@ -23112,7 +23112,7 @@
         "version": 11,
         "internalName": "YesilCamTv",
         "description": "Klasik Yeşilçam filmleri arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YesilCamTv.cs3",
+        "url": "https://repo.bigbullapp.com/dl/YesilCamTv.cs3",
         "name": "YesilCamTv"
       },
       {
@@ -23133,7 +23133,7 @@
         "version": 7,
         "internalName": "YouTubeDiziFilm",
         "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",
+        "url": "https://repo.bigbullapp.com/dl/YouTubeDiziFilm.cs3",
         "name": "YouTubeDiziFilm"
       },
       {
@@ -23153,16 +23153,16 @@
         "version": 10,
         "internalName": "ZipFilmizle",
         "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ZipFilmizle.cs3",
+        "url": "https://repo.bigbullapp.com/dl/ZipFilmizle.cs3",
         "name": "ZipFilmizle"
       }
     ],
     "pluginLists": [
-      "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/plugins.json"
+      "https://repo.bigbullapp.com/plugins.json"
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "name": "DramaDizilerim",
@@ -23630,7 +23630,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiMax.cs3?v=6fd839ff30f7",
@@ -23891,7 +23891,7 @@
     ]
   },
   "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=animecix.net&sz=%size%",
@@ -24683,7 +24683,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioLand/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "name": "MegaWio",
@@ -24713,7 +24713,7 @@
     ]
   },
   "https://raw.githubusercontent.com/manitux-app/cs-plugins/refs/heads/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.diziyou.one&sz=%size%",
@@ -24907,7 +24907,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AileTV.cs3",
@@ -27477,7 +27477,7 @@
     ]
   },
   "https://raw.githubusercontent.com/ctnkyaumt/cstest/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/builds/EnglishW.cs3",
@@ -27553,7 +27553,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/AlbaniaLive_v2.cs3",
@@ -28764,7 +28764,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/refs/heads/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/builds/TurkMegaSaglayici.cs3",
@@ -28786,7 +28786,7 @@
     ]
   },
   "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/aniworld.png",
@@ -29045,7 +29045,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png",
@@ -29396,7 +29396,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioSinema/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "name": "0 WioSinema",
@@ -30401,7 +30401,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/ArdaSpor.cs3?v=2944961cee66",
@@ -31353,7 +31353,7 @@
     ]
   },
   "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/refs/heads/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/builds/DiziBal.cs3",
@@ -31591,7 +31591,7 @@
     ]
   },
   "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/AnimeciX.cs3",
@@ -32238,7 +32238,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "name": "0 WioSpor",
@@ -32840,7 +32840,7 @@
     ]
   },
   "https://raw.githubusercontent.com/GD2021/CDEScript/refs/heads/main/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
@@ -33330,7 +33330,7 @@
     ]
   },
   "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.4kfilmizlesene.org&sz=%size%",
@@ -34617,7 +34617,7 @@
     ]
   },
   "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/repo.json": {
-    "at": 1797620340.1607282,
+    "at": 1797642595.1385024,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/AnimeciX.cs3?v=63a0b89a612fb5820898dcf02e73d8b8d9b558f5f0d8ccd7ab15fce2217cd89f",

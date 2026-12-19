@@ -1153,10 +1153,10 @@
   },
   {
     "iconUrl": "https://animeon.club/assets/images/short-logo.png",
-    "fileHash": "sha256-c96c014f101f4361cb792f4adbc74a5095ebd39fdb0e04983acf09d2a99f1b2f",
+    "fileHash": "sha256-fa46689cc0988a0d3e591171a4dea79737fba68858bcdcc477f0fe12936ee780",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
-    "fileSize": 143500,
+    "fileSize": 144897,
     "status": 1,
     "language": "uk",
     "authors": [
@@ -1168,7 +1168,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 49,
+    "version": 50,
     "internalName": "AnimeONProvider",
     "description": "AnimeON - Дивитися аніме україньскою",
     "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnimeONProvider.cs3",
@@ -6945,10 +6945,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-c818325c7b24b06b202cb01a6fdb8113d9f22f7903b4aa5f2b3636cd6e32c477",
+    "fileHash": "sha256-a7fc8148e4057755e6d079a60005dc560e5c98f7ce7b447b1be74cf5f6dce178",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 200417,
+    "fileSize": 200410,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6958,7 +6958,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "FilmciBaba",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
@@ -7460,10 +7460,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkFlemmix.png",
-    "fileHash": "sha256-0e16c5a10c3b0c608ada92a5b8d81abd8a18735ee163094277cc791306c9631c",
+    "fileHash": "sha256-0e2324ca9fdfabda24224c4114481937a6fb54fffb1b65b5d7f44afbcd4e8edf",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-    "fileSize": 126192,
+    "fileSize": 139649,
     "status": 3,
     "language": "fr",
     "authors": [
@@ -7473,9 +7473,9 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 47,
+    "version": 51,
     "internalName": "Flemmix",
-    "description": "Flemmix/Wiflix · résolution native signée fx1_, extracteurs natifs Vidara/MixDrop/LuLuTV/VMoly et lecture Vidara JSON tolérante et empreinte HTML des autres lecteurs (sans WebView de lecture)",
+    "description": "Flemmix/Wiflix · lecteurs natifs, sources multiples et diagnostic de lecture sans WebView",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Flemmix.cs3",
     "name": "Flemmix/Wiflix"
   },
@@ -9586,14 +9586,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
     "status": 1,
-    "version": 12,
+    "version": 15,
     "name": "Kdesa",
     "internalName": "Kdesa",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc",
-    "fileSize": 81702,
+    "fileSize": 82527,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -9603,7 +9603,7 @@
     ],
     "iconUrl": "https://kdesa.stream/android-chrome-192x192.png?v=6",
     "apiVersion": 1,
-    "fileHash": "sha256-cf0ecc9df56dc8aed74b5d168016c4b25f68691f6417a52b1f55423828d901b3"
+    "fileHash": "sha256-f6390e16e3666b1ada77cad6419a2df69bc8ba6e69d37554d32308cb9baa2e22"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.kellerkino.com&sz=%size%",
@@ -15395,30 +15395,6 @@
     "description": "StreamFlix Multi Language Movies and Series Provider",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/StreamFlixProvider.cs3",
     "name": "StreamFlixProvider"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
-    "status": 1,
-    "version": 102,
-    "name": "StreamHubOne",
-    "internalName": "StreamHubOne",
-    "authors": [
-      "Faisal"
-    ],
-    "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-    "fileSize": 1733129,
-    "repositoryUrl": "https://github.com/Faisal0786/Desi",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie",
-      "AsianDrama"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
-    "apiVersion": 1,
-    "fileHash": "sha256-22e09b687f5d8b586bf88a4dcb110b85b2910d696c19059084997cb713db2516"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
