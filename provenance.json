@@ -1018,14 +1018,14 @@
     "internalName": "AnimeDekhoProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
-    "version": 77,
+    "version": 78,
     "cached": false
   },
   {
     "internalName": "Animedubhindi",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
-    "version": 12,
+    "version": 13,
     "cached": false
   },
   {
@@ -1151,7 +1151,7 @@
     "internalName": "DudeFilms",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
-    "version": 20,
+    "version": 21,
     "cached": false
   },
   {
@@ -1179,7 +1179,7 @@
     "internalName": "FourKHDHub",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
-    "version": 49,
+    "version": 50,
     "cached": false
   },
   {
@@ -1200,14 +1200,14 @@
     "internalName": "HDhub4u",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
-    "version": 64,
+    "version": 65,
     "cached": false
   },
   {
     "internalName": "Hdmovie2",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hdmovie2.cs3",
-    "version": 12,
+    "version": 13,
     "cached": false
   },
   {
@@ -1319,7 +1319,7 @@
     "internalName": "Movies4u",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Movies4u.cs3",
-    "version": 26,
+    "version": 27,
     "cached": false
   },
   {
@@ -1431,7 +1431,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 765,
+    "version": 766,
     "cached": false
   },
   {
@@ -1508,7 +1508,7 @@
     "internalName": "UHDmoviesProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
-    "version": 53,
+    "version": 54,
     "cached": false
   },
   {
@@ -1536,7 +1536,7 @@
     "internalName": "XDMovies",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
-    "version": 40,
+    "version": 41,
     "cached": false
   },
   {
@@ -1564,7 +1564,7 @@
     "internalName": "Zinkmovies",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Zinkmovies.cs3",
-    "version": 25,
+    "version": 26,
     "cached": false
   },
   {
@@ -3356,7 +3356,7 @@
     "internalName": "FaselHDX",
     "source": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/repo.json",
     "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/FaselHDX.cs3",
-    "version": 23,
+    "version": 38,
     "cached": false
   },
   {
@@ -3384,7 +3384,7 @@
     "internalName": "Topcima",
     "source": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/repo.json",
     "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/Topcima.cs3",
-    "version": 2,
+    "version": 3,
     "cached": false
   },
   {
@@ -3712,8 +3712,8 @@
   {
     "internalName": "MovieBox",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MovieBox-v96.cs3",
-    "version": 96,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MovieBox-v97.cs3",
+    "version": 97,
     "cached": false
   },
   {
@@ -3824,8 +3824,22 @@
   {
     "internalName": "KissAsian",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsian-v10.cs3",
-    "version": 10,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsian-v11.cs3",
+    "version": 11,
+    "cached": false
+  },
+  {
+    "internalName": "KissAsianTV",
+    "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/KissAsianTV-v2.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "OneWaves",
+    "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/OneWaves-v3.cs3",
+    "version": 3,
     "cached": false
   },
   {
@@ -4329,7 +4343,7 @@
     "internalName": "IndStream",
     "source": "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json",
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
-    "version": 150,
+    "version": 151,
     "cached": false
   },
   {
