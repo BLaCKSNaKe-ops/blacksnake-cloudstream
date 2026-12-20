@@ -1329,10 +1329,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkAnimeSama.png",
-    "fileHash": "sha256-a4fc62a65811aab6a7a64e71eee49143d2a4f6758d8b0228875053574473e8db",
+    "fileHash": "sha256-7fce343bd8ca86a7352dea24420dad1d0dd65740bb6b642dd167ee21b1a451f4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-    "fileSize": 128778,
+    "fileSize": 154762,
     "status": 3,
     "language": "fr",
     "authors": [
@@ -1342,7 +1342,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 18,
+    "version": 26,
     "internalName": "AnimeSama",
     "description": "Anime-Sama · séries, films, OAV et séries dérivées en VF et VOSTFR",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AnimeSama.cs3",
@@ -7483,10 +7483,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkFlemmix.png",
-    "fileHash": "sha256-e6c30eec57e4d039d0b064aba7f6022f0820a77cb4e864813eb54ffa17a168d4",
+    "fileHash": "sha256-64df167145affea30f6082c9af297051c5d5432c6cb60c950e57396a8291b1c2",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-    "fileSize": 223712,
+    "fileSize": 205371,
     "status": 3,
     "language": "fr",
     "authors": [
@@ -7496,9 +7496,9 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 64,
+    "version": 67,
     "internalName": "Flemmix",
-    "description": "Flemmix/Wiflix · WebView : appui Android neutre avant dézoom automatique, repli par scroll, masquée/non interactive au choix, épisodes VF/VOSTFR, sources VF et VOSTFR séparées, priorité VF, extraction native HTTP en parallèle des WebView, lecture native",
+    "description": "Flemmix/Wiflix · WebView : appui Android neutre avant dézoom automatique, repli par scroll, masquée/non interactive au choix, épisodes VF/VOSTFR, sources VF et VOSTFR séparées, priorité VF, WebView fiche uniquement pour découvrir les adresses, extraction HTTP native parallèle et unique, aucune source WebView, lecture native",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Flemmix.cs3",
     "name": "Flemmix/Wiflix"
   },
@@ -8525,7 +8525,7 @@
     "name": "HDMovie4"
   },
   {
-    "version": 8,
+    "version": 9,
     "internalName": "HDMozi",
     "name": "HDMozi",
     "pluginClassName": "com.allforu.HDMoziPlugin",
@@ -8540,11 +8540,11 @@
       "TvSeries"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v8.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v9.cs3",
     "description": "HDMozi - Magyar filmek és sorozatok online (Hungarian, HD)",
     "iconUrl": "https://images.weserv.nl/?url=ssl:hdmozi.hu/wp-content/uploads/2024/07/3D-smile-2.jpg&w=512&h=512&fit=cover",
-    "fileHash": "sha256-02332ba2be46a2aea3253d7e33aa43669aa2392c156a6f17a6915c828b256323",
-    "fileSize": 59385
+    "fileHash": "sha256-d6da1f4fbdac0d29cd3d3c6439c0231c061aec05212236f42d120d9bf2967d72",
+    "fileSize": 66670
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/HDPlay4u.cs3",
@@ -11259,6 +11259,27 @@
     "iconUrl": "https://images.weserv.nl/?url=ssl:movie2k.cx/img/logo.png&w=512&h=512&fit=contain",
     "fileHash": "sha256-000c40a95f95f69807ab033e8465147a697249595a45b4c8625f144d5524517a",
     "fileSize": 47702
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MovieBlast",
+    "internalName": "MovieBlast",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "MovieBlast App",
+    "fileSize": 196245,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "te",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movieblast.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8998a1534ff986421493691e243c7123607634c4281014109ed8e885540be936"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/moviebox.png",
@@ -15451,7 +15472,7 @@
       "Faisal"
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-    "fileSize": 1781286,
+    "fileSize": 1784251,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -15463,7 +15484,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-a17a1043ff78594321fa49574dba1870375164224e11c0be8cd6e4066fef7e9e"
+    "fileHash": "sha256-fa2d83c45c7853e1ae898d4f9eb3cc27a5867ab21855b81f5c7463473d52f817"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",

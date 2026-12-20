@@ -1351,6 +1351,13 @@
     "cached": false
   },
   {
+    "internalName": "MovieBlast",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
     "internalName": "MovieBoxProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
@@ -3734,14 +3741,14 @@
     "internalName": "AnimeSama",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/AnimeSama.cs3",
-    "version": 18,
+    "version": 26,
     "cached": false
   },
   {
     "internalName": "Flemmix",
     "source": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Flemmix.cs3",
-    "version": 64,
+    "version": 67,
     "cached": false
   },
   {
@@ -3964,8 +3971,8 @@
   {
     "internalName": "HDMozi",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v8.cs3",
-    "version": 8,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v9.cs3",
+    "version": 9,
     "cached": false
   },
   {
