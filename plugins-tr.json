@@ -418,10 +418,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-4af5bd2c55122238a39c142248f15ca76183125ca51eb4eeafe49f6f25bdd0ee",
+    "fileHash": "sha256-88807e5944941e3e4df65d96678edc53aeb0304e90a9d6b82236308a9a489aab",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 213097,
+    "fileSize": 216215,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -430,7 +430,7 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 20,
+    "version": 21,
     "internalName": "Asyadizileriizle",
     "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Asyadizileriizle.cs3",
@@ -1311,10 +1311,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-d1bf5bb8b5b133ef3e0024f14fe9bb4bed82df9fe6abf9425e2d5c082561595d",
+    "fileHash": "sha256-b0be8e43dc3907547635f93b7052acbcccbcad3371bdd4ba7d575756444bccab",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 197862,
+    "fileSize": 197861,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1323,7 +1323,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 13,
+    "version": 14,
     "internalName": "DDizimag",
     "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
@@ -1682,26 +1682,6 @@
     "description": "Dizifun, yabancı dizi - film, yerli dizi - film , türkçe dublaj , türkçe altyazılı ve anime dizi - film izlemeniz için sizinledir.",
     "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/DiziFun - Latte.cs3",
     "name": "DiziFun - Latte"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-e2ebf26826e68eee382ffb460b21962a7ce77e4944ce487664eb57cb090b6d0a",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 217551,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 24,
-    "internalName": "Dizigecesi",
-    "description": "Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigecesi.cs3",
-    "name": "Dizigecesi"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom1.co&sz=%size%",
@@ -6759,10 +6739,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-00c85f156ae01392d21b3e475ecf81211175e6ff22f2ac45c10ca10e55a4a8f9",
+    "fileHash": "sha256-a1bce81a6141ea7aa0884d0a29782cbe017cc71794c8a87bdd65d87cac4b749e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 210309,
+    "fileSize": 210850,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6772,7 +6752,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "YouTubeDiziFilm",
     "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",

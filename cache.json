@@ -1,6 +1,6 @@
 {
   "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=animeav1.com",
@@ -1452,7 +1452,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/builds/DDizi.cs3",
@@ -1737,7 +1737,7 @@
     ]
   },
   "https://raw.githubusercontent.com/maarrem/cs-Kekik/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://anm.cx/favicon.ico",
@@ -2568,7 +2568,7 @@
     ]
   },
   "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.4kfilmizlesene.org&sz=%size%",
@@ -3576,7 +3576,7 @@
     ]
   },
   "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.dailymotion.com&sz=%size%",
@@ -3696,7 +3696,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Gian-Fr/ItalianProvider/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=altadefinizione.vodka&sz=%size%",
@@ -3742,7 +3742,7 @@
     ]
   },
   "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://animeon.club/assets/images/short-logo.png",
@@ -4214,7 +4214,7 @@
     ]
   },
   "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CS.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/Bollyflix.cs3",
@@ -4337,7 +4337,7 @@
     ]
   },
   "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
@@ -5931,21 +5931,21 @@
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3",
         "status": 1,
-        "version": 4,
+        "version": 5,
         "name": "StreamBoost",
         "internalName": "StreamBoost",
         "authors": [
           "Phisher98"
         ],
         "description": "Multi-threaded direct stream accelerator for CloudStream's player to speed up 4K and HLS playback.",
-        "fileSize": 336892,
+        "fileSize": 351299,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "tvTypes": [
           "Others"
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/streamboost.png",
         "apiVersion": 1,
-        "fileHash": "sha256-198cf1c5e269f81a4e5e0ee8a4fcc8849bdd586d2139a92e424502945a313cd3"
+        "fileHash": "sha256-d182eeed210ef7cb5d101a53f4ed1ff1b60077b5225b78fc5f48d34c701326f7"
       },
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
@@ -6411,7 +6411,7 @@
     ]
   },
   "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
@@ -7377,7 +7377,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/builds/InternetArchiveProvider.cs3",
@@ -7404,7 +7404,7 @@
     ]
   },
   "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/9kMovies.cs3",
@@ -7667,7 +7667,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/3isk.cs3",
@@ -8624,7 +8624,7 @@
     ]
   },
   "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/refs/heads/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/AnimeUnity.cs3",
@@ -8916,7 +8916,7 @@
     ]
   },
   "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/AnimeUnion.cs3",
@@ -9382,7 +9382,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://ardmediathek.de&sz=%size%",
@@ -9912,7 +9912,7 @@
     ]
   },
   "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Anichin.cs3",
@@ -10505,7 +10505,7 @@
     ]
   },
   "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://cdn.bcdn.zip/wp-content/uploads/2017/04/nc-header-responsive.png",
@@ -10729,7 +10729,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/AnimeAV.cs3",
@@ -11438,7 +11438,7 @@
     ]
   },
   "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AllCalidadProvider.cs3",
@@ -12181,7 +12181,7 @@
     ]
   },
   "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/master/BingedReview/icon.png",
@@ -12289,7 +12289,7 @@
     ]
   },
   "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://www.arabic-toons.com/images/logo.png",
@@ -12562,7 +12562,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Reflex755/ReflexRepo/refs/heads/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=divicast.study&sz=64",
@@ -12616,7 +12616,7 @@
     ]
   },
   "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniChan.cs3",
@@ -13478,7 +13478,7 @@
     ]
   },
   "https://raw.githubusercontent.com/mouradchaouche/cloudstream-frenchrepo/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/mouradchaouche/cloudstream-frenchrepo/main/Build/img/wficon.png",
@@ -13624,7 +13624,7 @@
     ]
   },
   "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkAfterDark.png",
@@ -13670,10 +13670,10 @@
       },
       {
         "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkFlemmix.png",
-        "fileHash": "sha256-d289ca0df2510bd464dd56704e421073e9b52b1bd1fa0f4b0479632e834f07f6",
+        "fileHash": "sha256-e6c30eec57e4d039d0b064aba7f6022f0820a77cb4e864813eb54ffa17a168d4",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/yorik100/Cloudstream",
-        "fileSize": 160835,
+        "fileSize": 223712,
         "status": 3,
         "language": "fr",
         "authors": [
@@ -13683,9 +13683,9 @@
           "Movie",
           "TvSeries"
         ],
-        "version": 54,
+        "version": 64,
         "internalName": "Flemmix",
-        "description": "Flemmix/Wiflix · WebView fiche + observation automatique des lecteurs, lecture native CloudStream",
+        "description": "Flemmix/Wiflix · WebView : appui Android neutre avant dézoom automatique, repli par scroll, masquée/non interactive au choix, épisodes VF/VOSTFR, sources VF et VOSTFR séparées, priorité VF, extraction native HTTP en parallèle des WebView, lecture native",
         "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/builds/Flemmix.cs3",
         "name": "Flemmix/Wiflix"
       },
@@ -13737,7 +13737,7 @@
     ]
   },
   "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "version": 16,
@@ -13894,7 +13894,7 @@
         "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/reanime.png"
       },
       {
-        "version": 6,
+        "version": 7,
         "internalName": "An1me",
         "name": "An1me",
         "pluginClassName": "com.allforu.An1mePlugin",
@@ -13909,14 +13909,14 @@
           "AnimeMovie"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/An1me-v6.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/An1me-v7.cs3",
         "description": "An1me - Anime με ελληνικούς υπότιτλους και μεταγλώττιση (Greek subs & dub)",
-        "iconUrl": "https://an1me.to/wp-content/uploads/2024/12/logo_copy.png",
-        "fileHash": "sha256-c69e2e6ea7d3905b3a56554765de00e176f02ce20c32fa0a21d40e9ba735a317",
-        "fileSize": 77647
+        "iconUrl": "https://images.weserv.nl/?url=ssl:an1me.to/wp-content/uploads/2024/12/logo_copy.png&w=512&h=512&fit=contain",
+        "fileHash": "sha256-152d5d1ccb80145d77e371e29dbaf454bcd2929b07c50824bcf2a7ad69260fb9",
+        "fileSize": 77646
       },
       {
-        "version": 19,
+        "version": 20,
         "internalName": "Animeav1",
         "name": "AnimeAv1",
         "pluginClassName": "com.allforu.Animeav1Plugin",
@@ -13931,10 +13931,10 @@
           "AnimeMovie"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animeav1-v19.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animeav1-v20.cs3",
         "description": "AnimeAv1 - Anime en espanol latino (multi-servidor, sub)",
-        "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/animeav1.png",
-        "fileHash": "sha256-21c29d3ef887cf8493b57e1b7631fc1d97954fa81f60895c4b048fe0d103b481",
+        "iconUrl": "https://images.weserv.nl/?url=ssl:animeav1.com/img/logo-dark.svg&w=512&h=512&fit=contain",
+        "fileHash": "sha256-c5708d4818899d31f1a330c8310a657758ce037cf5f0f668df6926ad77c72a1b",
         "fileSize": 44550
       },
       {
@@ -13960,7 +13960,7 @@
         "fileSize": 45682
       },
       {
-        "version": 19,
+        "version": 20,
         "internalName": "Netcinez",
         "name": "Netcinez",
         "pluginClassName": "com.allforu.NetcinezPlugin",
@@ -13975,10 +13975,10 @@
           "TvSeries"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Netcinez-v19.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Netcinez-v20.cs3",
         "description": "Netcinez - Filmes, Series & Animes dublados (Portugues)",
-        "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/netcinez.png",
-        "fileHash": "sha256-35b543945799425e81c7993761f23e2f509ec6cf939709e121e5828add2b5082",
+        "iconUrl": "https://images.weserv.nl/?url=ssl:cdn.bcdn.zip/wp-content/uploads/2017/04/netcine-header-ALT-1.png&w=512&h=512&fit=contain",
+        "fileHash": "sha256-e82d6005fdac4a4984911d81a4aebcfdf11166a1855c854c67a2df42dce04d07",
         "fileSize": 64705
       },
       {
@@ -14161,7 +14161,7 @@
         "fileSize": 48108
       },
       {
-        "version": 11,
+        "version": 12,
         "internalName": "AnimePhoenix",
         "name": "Anime Phoenix",
         "pluginClassName": "com.allforu.AnimePhoenixPlugin",
@@ -14176,10 +14176,10 @@
           "AnimeMovie"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AnimePhoenix-v11.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AnimePhoenix-v12.cs3",
         "description": "Anime Phoenix - Arabic anime streaming (انمي مترجم)",
-        "iconUrl": "https://anime-phoenix.com/wp-content/uploads/2025/06/cropped-Icon-Cover2-1-192x192.jpg",
-        "fileHash": "sha256-5c5caf0bf9077cf98c97e145095270ff7db3f340b77e6a7d3137fa9ea3ba9e09",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=anime-phoenix.com&sz=256",
+        "fileHash": "sha256-43f6a5cd9c33e312713876d9aa95824a18b37fac962b4da20719922ed3401c0b",
         "fileSize": 50246
       },
       {
@@ -14205,7 +14205,7 @@
         "fileSize": 56934
       },
       {
-        "version": 10,
+        "version": 11,
         "internalName": "Movie2K",
         "name": "Movie2K",
         "pluginClassName": "com.allforu.Movie2KPlugin",
@@ -14220,10 +14220,10 @@
           "TvSeries"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Movie2K-v10.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Movie2K-v11.cs3",
         "description": "Movie2K - Filme und Serien online (German)",
-        "iconUrl": "https://movie2k.cx/img/logo.png",
-        "fileHash": "sha256-2e381fd59335e6bbad8f8b6928929395120954cedf4c29ced20e8e0607639994",
+        "iconUrl": "https://images.weserv.nl/?url=ssl:movie2k.cx/img/logo.png&w=512&h=512&fit=contain",
+        "fileHash": "sha256-000c40a95f95f69807ab033e8465147a697249595a45b4c8625f144d5524517a",
         "fileSize": 47702
       },
       {
@@ -14293,7 +14293,7 @@
         "fileSize": 44312
       },
       {
-        "version": 11,
+        "version": 12,
         "internalName": "Kinogo",
         "name": "Kinogo",
         "pluginClassName": "com.allforu.KinogoPlugin",
@@ -14308,10 +14308,10 @@
           "TvSeries"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Kinogo-v11.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Kinogo-v12.cs3",
         "description": "Kinogo - Russian movies & series (фильмы и сериалы)",
-        "iconUrl": "https://kinogo.la/templates/Kinogo/images/favicon/apple-touch-icon.png",
-        "fileHash": "sha256-e7815c069523051dcbfa75cbda529a5fe05156268b0bb6fb9ce330088a680ef3",
+        "iconUrl": "https://images.weserv.nl/?url=ssl:kinogo.la/templates/Kinogo/images/favicon/apple-touch-icon.png&w=512&h=512&fit=contain",
+        "fileHash": "sha256-4599d9deace7966a9ce08bc88aeb1078082b973de33683247a27a1f4f763f04a",
         "fileSize": 46220
       },
       {
@@ -14475,7 +14475,7 @@
         "fileSize": 58313
       },
       {
-        "version": 11,
+        "version": 12,
         "internalName": "PelishaxPro",
         "name": "PelishaxPro",
         "pluginClassName": "com.allforu.PelishaxProPlugin",
@@ -14492,11 +14492,11 @@
           "AnimeMovie"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/PelishaxPro-v11.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/PelishaxPro-v12.cs3",
         "description": "PelishaxPro - Peliculas, series y anime en HD (Latino, Castellano y Subtitulado)",
-        "iconUrl": "https://pelishaxpro.com/assets/img/logo.png",
-        "fileHash": "sha256-4c26034842d9d1fa4285b1fcf2e3ff11b9a300cccde8eec07edd41eddc841e9d",
-        "fileSize": 78181
+        "iconUrl": "https://pelishaxpro.com/assets/img/apple-touch-icon.png",
+        "fileHash": "sha256-835e84515eac840514a73c56750811b146ed0d35ec5d24917a17ad9d9b415af7",
+        "fileSize": 78184
       },
       {
         "version": 9,
@@ -14636,7 +14636,7 @@
         "fileSize": 45663
       },
       {
-        "version": 7,
+        "version": 8,
         "internalName": "HDMozi",
         "name": "HDMozi",
         "pluginClassName": "com.allforu.HDMoziPlugin",
@@ -14651,14 +14651,14 @@
           "TvSeries"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v7.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/HDMozi-v8.cs3",
         "description": "HDMozi - Magyar filmek és sorozatok online (Hungarian, HD)",
-        "iconUrl": "https://hdmozi.hu/wp-content/uploads/2024/07/3D-smile-2.jpg",
-        "fileHash": "sha256-1c525a32f4ff8f0aebb6a51843075334e52f9d3415c3b943024f76c2cdd8f31a",
+        "iconUrl": "https://images.weserv.nl/?url=ssl:hdmozi.hu/wp-content/uploads/2024/07/3D-smile-2.jpg&w=512&h=512&fit=cover",
+        "fileHash": "sha256-02332ba2be46a2aea3253d7e33aa43669aa2392c156a6f17a6915c828b256323",
         "fileSize": 59385
       },
       {
-        "version": 6,
+        "version": 7,
         "internalName": "Dizipal",
         "name": "Dizipal",
         "pluginClassName": "com.allforu.DizipalPlugin",
@@ -14672,14 +14672,14 @@
           "TvSeries"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Dizipal-v6.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Dizipal-v7.cs3",
         "description": "Dizipal - Türkçe altyazılı ve dublajlı yabancı diziler (Turkish subs & dubs)",
-        "iconUrl": "https://dizipal1453.com/wp-content/uploads/2026/04/dpalsymbol.png",
-        "fileHash": "sha256-726665a4f1548884215421a8f1236eca5b2f5447880839121b47a93b37fa0f7c",
+        "iconUrl": "https://images.weserv.nl/?url=ssl:dizipal1453.com/wp-content/uploads/2026/04/dpalsymbol.png&w=512&h=512&fit=contain",
+        "fileHash": "sha256-d94752eb6ee8c9d92af2aa7731e823098b9c2db21f82049ea3993b3a4f590888",
         "fileSize": 59841
       },
       {
-        "version": 6,
+        "version": 7,
         "internalName": "MoviesNiPipay",
         "name": "Movies Ni Pipay",
         "pluginClassName": "com.allforu.MoviesNiPipayPlugin",
@@ -14694,10 +14694,10 @@
           "TvSeries"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MoviesNiPipay-v6.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/MoviesNiPipay-v7.cs3",
         "description": "Movies Ni Pipay - Filipino movies & series (Tagalog, HD, fast updates)",
-        "iconUrl": "https://moviesnipipay.me/wp-content/uploads/2019/11/Movies-Ni-Pipay_small.png",
-        "fileHash": "sha256-371ee5f186e131618c6466d340f379f40364a6726fe4c4dd223acec7a6c51afe",
+        "iconUrl": "https://i1.wp.com/moviesnipipay.me/wp-content/uploads/2022/04/cropped-mviesnipipayfavicon-192x192.png",
+        "fileHash": "sha256-bf2b7e9f601b2625e3351ae0dfd680c76bb119491baf6e7f7ae064bceda55d90",
         "fileSize": 57391
       },
       {
@@ -14722,7 +14722,7 @@
         "fileSize": 43772
       },
       {
-        "version": 7,
+        "version": 8,
         "internalName": "Bombuj",
         "name": "Bombuj",
         "pluginClassName": "com.allforu.BombujPlugin",
@@ -14737,14 +14737,14 @@
           "TvSeries"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Bombuj-v7.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Bombuj-v8.cs3",
         "description": "Bombuj - České a slovenské filmy a seriály online",
-        "iconUrl": "https://www.bombuj.si/images/favicon.png",
-        "fileHash": "sha256-a40159012741e00ec24ca0d89b34034d602be10ba46b60e2b672c86ebd123e70",
+        "iconUrl": "https://images.weserv.nl/?url=ssl:www.bombuj.si/images/favicon.png&w=512&h=512&fit=contain",
+        "fileHash": "sha256-3a23b078bbc93f07f1079a6adc3ef6d9b0b42d9b0596cf5f72019e9dc1bda828",
         "fileSize": 83543
       },
       {
-        "version": 7,
+        "version": 8,
         "internalName": "AnimeVillage",
         "name": "AnimeVillage",
         "pluginClassName": "com.allforu.AnimeVillagePlugin",
@@ -14759,14 +14759,14 @@
           "AnimeMovie"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AnimeVillage-v7.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AnimeVillage-v8.cs3",
         "description": "AnimeVillage - Anime series, movies & OVAs with English subs and dubs (multi-quality HLS)",
-        "iconUrl": "https://www.animevillage.org/opengraph-image",
-        "fileHash": "sha256-e516775783961dfdfc3cef6742af26e09edac361dd09a35f2e39ba3c25916bab",
+        "iconUrl": "https://images.weserv.nl/?url=ssl:www.animevillage.org/opengraph-image&w=512&h=512&fit=contain",
+        "fileHash": "sha256-2b48f5443e1dd6b39f77e0bc8f611c49e3b51362ee2c257be95b981b2e7cbc53",
         "fileSize": 55121
       },
       {
-        "version": 2,
+        "version": 3,
         "internalName": "Animetsu",
         "name": "Animetsu",
         "pluginClassName": "com.allforu.AnimetsuPlugin",
@@ -14781,10 +14781,10 @@
           "AnimeMovie"
         ],
         "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v2.cs3",
+        "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v3.cs3",
         "description": "Animetsu - AniList anime catalogue with the site's Home rails, infinite scroll, sub & dub HLS playback",
-        "iconUrl": "https://animetsu.site/android-chrome-512x512.png",
-        "fileHash": "sha256-5f49077e5fe180e7f83e261f5674dc926d1db2261195daa675bb4f7b6b75a663",
+        "iconUrl": "https://animetsu.site/apple-touch-icon.png",
+        "fileHash": "sha256-d3ff95586f33c6ab94db5dd12d70041c6b86cd2f00f3a725447fc8e74d103c97",
         "fileSize": 71866
       },
       {
@@ -14836,7 +14836,7 @@
     ]
   },
   "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/main/BingeCloud/icon.png",
@@ -14885,7 +14885,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/4khdHub.cs3",
@@ -15588,14 +15588,14 @@
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
         "status": 1,
-        "version": 104,
+        "version": 105,
         "name": "StreamHubOne",
         "internalName": "StreamHubOne",
         "authors": [
           "Faisal"
         ],
         "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-        "fileSize": 1747594,
+        "fileSize": 1781286,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -15607,7 +15607,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-7b8b2c51279a77d0188299a0fc59a594a8712961364d43c11d27999e688ab686"
+        "fileHash": "sha256-a17a1043ff78594321fa49574dba1870375164224e11c0be8cd6e4066fef7e9e"
       },
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SubDubAnime.cs3",
@@ -15812,7 +15812,7 @@
     ]
   },
   "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "fileHash": "sha256-3c689f93a05d2a345c7a8a8fa745fe2d39f5a9733a84625f7a976aa934462474",
@@ -15962,7 +15962,7 @@
     ]
   },
   "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
@@ -16013,7 +16013,7 @@
     ]
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -16258,10 +16258,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-4af5bd2c55122238a39c142248f15ca76183125ca51eb4eeafe49f6f25bdd0ee",
+        "fileHash": "sha256-88807e5944941e3e4df65d96678edc53aeb0304e90a9d6b82236308a9a489aab",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 213097,
+        "fileSize": 216215,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -16270,7 +16270,7 @@
         "tvTypes": [
           "AsianDrama"
         ],
-        "version": 20,
+        "version": 21,
         "internalName": "Asyadizileriizle",
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Asyadizileriizle.cs3",
@@ -16439,10 +16439,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-22b99fc123e3ec0acce75e1832af293bc9a36dda9cb162d4b7fead26a8927aa1",
+        "fileHash": "sha256-b06c63dbaa994ea3dfee1d2d55bcf4370139fdc41147b3e45863334c132b78dc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 222711,
+        "fileSize": 223059,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -16452,7 +16452,7 @@
           "Cartoon",
           "Anime"
         ],
-        "version": 12,
+        "version": 13,
         "internalName": "CizgiVeDizi",
         "description": "Türkçe çizgi dizi, anime ve film arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiVeDizi.cs3",
@@ -16481,10 +16481,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-d1bf5bb8b5b133ef3e0024f14fe9bb4bed82df9fe6abf9425e2d5c082561595d",
+        "fileHash": "sha256-b0be8e43dc3907547635f93b7052acbcccbcad3371bdd4ba7d575756444bccab",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 197862,
+        "fileSize": 197861,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -16493,7 +16493,7 @@
         "tvTypes": [
           "TvSeries"
         ],
-        "version": 13,
+        "version": 14,
         "internalName": "DDizimag",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
@@ -16522,10 +16522,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-0925790ccb4886a2c59d6a73de4614a0340d01d7397733675ac32078202d13f9",
+        "fileHash": "sha256-1ca50b6bd41fdf64d0c3585a8eda34f4436ad1cd0aa9022dfb3d2b61a652e04c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 201412,
+        "fileSize": 210105,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -16534,7 +16534,7 @@
         "tvTypes": [
           "TvSeries"
         ],
-        "version": 16,
+        "version": 17,
         "internalName": "Ddizi",
         "description": "Yerli dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Ddizi.cs3",
@@ -16707,10 +16707,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-3756e891b96809bbf939b4ec8a9079d613f152f3cb9ba81a55a0019ea47d24e5",
+        "fileHash": "sha256-d7223a77ae2cb6ceb9632bd9c006f2f701e513d2dfeaeaf01629ac5a5f27ac5a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 204814,
+        "fileSize": 204813,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -16720,7 +16720,7 @@
           "TvSeries",
           "Movie"
         ],
-        "version": 27,
+        "version": 28,
         "internalName": "DiziLife",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3",
@@ -16748,10 +16748,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-90523f2c1621a7598989dbe681a4cf686d232ea3456b0fd52815b697bf39801b",
+        "fileHash": "sha256-59d1d41b4c0ff18df2ecd229937ddd0ef9d91f08e7ab43b66e8bd6b4da7a6c23",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 226516,
+        "fileSize": 226506,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -16761,7 +16761,7 @@
           "TvSeries",
           "Movie"
         ],
-        "version": 37,
+        "version": 38,
         "internalName": "DiziPal",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPal.cs3",
@@ -16968,26 +16968,6 @@
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizifon.cs3",
         "name": "Dizifon"
-      },
-      {
-        "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-e2ebf26826e68eee382ffb460b21962a7ce77e4944ce487664eb57cb090b6d0a",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 217551,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-          "F0Rextasy"
-        ],
-        "tvTypes": [
-          "Movie"
-        ],
-        "version": 24,
-        "internalName": "Dizigecesi",
-        "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigecesi.cs3",
-        "name": "Dizigecesi"
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -18751,10 +18731,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-00c85f156ae01392d21b3e475ecf81211175e6ff22f2ac45c10ca10e55a4a8f9",
+        "fileHash": "sha256-a1bce81a6141ea7aa0884d0a29782cbe017cc71794c8a87bdd65d87cac4b749e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 210309,
+        "fileSize": 210850,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -18764,7 +18744,7 @@
           "TvSeries",
           "Movie"
         ],
-        "version": 7,
+        "version": 8,
         "internalName": "YouTubeDiziFilm",
         "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",
@@ -18796,7 +18776,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://anirex.to/images/fav.png",
@@ -18959,7 +18939,7 @@
     ]
   },
   "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/4KHDHub.png",
@@ -19933,7 +19913,7 @@
     ]
   },
   "https://raw.githubusercontent.com/sealinwater/north/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/sealinwater/north/builds/North.cs3?v=56",
@@ -19964,7 +19944,7 @@
     ]
   },
   "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://animesfhd.net/stremio/logo.png",
@@ -19993,7 +19973,7 @@
     ]
   },
   "https://git.disroot.org/ayza/FStream/raw/branch/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://git.disroot.org/ayza/FStream/raw/branch/main/fstream.png",
@@ -20021,7 +20001,7 @@
     ]
   },
   "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://clouding.vn/wp-content/uploads/2022/10/cropped-Cloud-Services-192x192.png",
@@ -20162,7 +20142,7 @@
     ]
   },
   "https://cs.eclipsia.dpdns.org/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
@@ -20174,7 +20154,7 @@
           "Eclipsia"
         ],
         "description": "Curated collection of Providers",
-        "fileSize": 1158217,
+        "fileSize": 1158881,
         "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
         "language": "en",
         "tvTypes": [
@@ -20183,7 +20163,7 @@
         ],
         "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
         "apiVersion": 1,
-        "fileHash": "sha256-ea12f6f30400e910afee0dbfa088b90838d83eb2a417305352243e7c90aee4c1"
+        "fileHash": "sha256-3b179a7e420fc5a566b84af57c1a66ce83b9b2aea16105cb42f15db7a7f54a69"
       },
       {
         "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
@@ -20195,7 +20175,7 @@
           "Eclipsia"
         ],
         "description": "AniList & Kitsu Catalog with Anime Providers",
-        "fileSize": 1062195,
+        "fileSize": 1062978,
         "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
         "language": "en",
         "tvTypes": [
@@ -20207,7 +20187,7 @@
         ],
         "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
         "apiVersion": 1,
-        "fileHash": "sha256-c756730638e31fad68a5da30dc9ebb72029b1dd80fbe79f9b4214a494eaab3ae"
+        "fileHash": "sha256-f773a3005f6b14958da6183ca0d12cb3299fb9a265db4c8a5dffdb492173a6d3"
       },
       {
         "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
@@ -20219,7 +20199,7 @@
           "Eclipsia"
         ],
         "description": "Bangladesh Only",
-        "fileSize": 902135,
+        "fileSize": 902758,
         "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
         "language": "en",
         "tvTypes": [
@@ -20228,7 +20208,7 @@
         ],
         "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia-bdix.png",
         "apiVersion": 1,
-        "fileHash": "sha256-962cc07dd2493a28086baa9577e6eb230d75dd93d261a5f5e1de3314e273edc0"
+        "fileHash": "sha256-0bd33a9d583a9eeb4a0e80bcbf81c141bc873a17ab3d34a8e2f8655027458ca6"
       },
       {
         "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
@@ -20240,7 +20220,7 @@
           "Eclipsia"
         ],
         "description": "Live Sports Events",
-        "fileSize": 2946433,
+        "fileSize": 2983887,
         "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
         "language": "en",
         "tvTypes": [
@@ -20248,7 +20228,7 @@
         ],
         "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
         "apiVersion": 1,
-        "fileHash": "sha256-11a1397f1a46258a7cde1799cb01e9e743e7ec04f5fddb38dde120e1bcff3fcd"
+        "fileHash": "sha256-301831721755fc54c84cf7608518d5e633843880dad6d85285ff213587e17fe0"
       },
       {
         "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
@@ -20260,7 +20240,7 @@
           "Eclipsia"
         ],
         "description": "Netflix, Prime Video, Disney+ & more",
-        "fileSize": 790261,
+        "fileSize": 790862,
         "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
         "language": "en",
         "tvTypes": [
@@ -20269,7 +20249,7 @@
         ],
         "iconUrl": "https://cs.eclipsia.dpdns.org/icons/soryn.png",
         "apiVersion": 1,
-        "fileHash": "sha256-78e2349874081d5b7da2621bfd046ed8de05b78c2f42f3d148d6cf7bc836263e"
+        "fileHash": "sha256-2399e13aed34eeb172609ed5c911994c6d6759b563d398746566015f6080d7b4"
       }
     ],
     "pluginLists": [
@@ -20277,7 +20257,7 @@
     ]
   },
   "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "apiVersion": 1,
@@ -20444,7 +20424,7 @@
     ]
   },
   "https://repo.bigbullapp.com/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -20689,10 +20669,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-4af5bd2c55122238a39c142248f15ca76183125ca51eb4eeafe49f6f25bdd0ee",
+        "fileHash": "sha256-88807e5944941e3e4df65d96678edc53aeb0304e90a9d6b82236308a9a489aab",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 213097,
+        "fileSize": 216215,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -20701,7 +20681,7 @@
         "tvTypes": [
           "AsianDrama"
         ],
-        "version": 20,
+        "version": 21,
         "internalName": "Asyadizileriizle",
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
         "url": "https://repo.bigbullapp.com/dl/Asyadizileriizle.cs3",
@@ -20870,10 +20850,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-22b99fc123e3ec0acce75e1832af293bc9a36dda9cb162d4b7fead26a8927aa1",
+        "fileHash": "sha256-b06c63dbaa994ea3dfee1d2d55bcf4370139fdc41147b3e45863334c132b78dc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 222711,
+        "fileSize": 223059,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -20883,7 +20863,7 @@
           "Cartoon",
           "Anime"
         ],
-        "version": 12,
+        "version": 13,
         "internalName": "CizgiVeDizi",
         "description": "Türkçe çizgi dizi, anime ve film arşivi.",
         "url": "https://repo.bigbullapp.com/dl/CizgiVeDizi.cs3",
@@ -20912,10 +20892,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-d1bf5bb8b5b133ef3e0024f14fe9bb4bed82df9fe6abf9425e2d5c082561595d",
+        "fileHash": "sha256-b0be8e43dc3907547635f93b7052acbcccbcad3371bdd4ba7d575756444bccab",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 197862,
+        "fileSize": 197861,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -20924,7 +20904,7 @@
         "tvTypes": [
           "TvSeries"
         ],
-        "version": 13,
+        "version": 14,
         "internalName": "DDizimag",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
         "url": "https://repo.bigbullapp.com/dl/DDizimag.cs3",
@@ -20953,10 +20933,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-0925790ccb4886a2c59d6a73de4614a0340d01d7397733675ac32078202d13f9",
+        "fileHash": "sha256-1ca50b6bd41fdf64d0c3585a8eda34f4436ad1cd0aa9022dfb3d2b61a652e04c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 201412,
+        "fileSize": 210105,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -20965,7 +20945,7 @@
         "tvTypes": [
           "TvSeries"
         ],
-        "version": 16,
+        "version": 17,
         "internalName": "Ddizi",
         "description": "Yerli dizi arşivi.",
         "url": "https://repo.bigbullapp.com/dl/Ddizi.cs3",
@@ -21138,10 +21118,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-3756e891b96809bbf939b4ec8a9079d613f152f3cb9ba81a55a0019ea47d24e5",
+        "fileHash": "sha256-d7223a77ae2cb6ceb9632bd9c006f2f701e513d2dfeaeaf01629ac5a5f27ac5a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 204814,
+        "fileSize": 204813,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -21151,7 +21131,7 @@
           "TvSeries",
           "Movie"
         ],
-        "version": 27,
+        "version": 28,
         "internalName": "DiziLife",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
         "url": "https://repo.bigbullapp.com/dl/DiziLife.cs3",
@@ -21179,10 +21159,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-90523f2c1621a7598989dbe681a4cf686d232ea3456b0fd52815b697bf39801b",
+        "fileHash": "sha256-59d1d41b4c0ff18df2ecd229937ddd0ef9d91f08e7ab43b66e8bd6b4da7a6c23",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 226516,
+        "fileSize": 226506,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -21192,7 +21172,7 @@
           "TvSeries",
           "Movie"
         ],
-        "version": 37,
+        "version": 38,
         "internalName": "DiziPal",
         "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
         "url": "https://repo.bigbullapp.com/dl/DiziPal.cs3",
@@ -21399,26 +21379,6 @@
         "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
         "url": "https://repo.bigbullapp.com/dl/Dizifon.cs3",
         "name": "Dizifon"
-      },
-      {
-        "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-e2ebf26826e68eee382ffb460b21962a7ce77e4944ce487664eb57cb090b6d0a",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 217551,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-          "F0Rextasy"
-        ],
-        "tvTypes": [
-          "Movie"
-        ],
-        "version": 24,
-        "internalName": "Dizigecesi",
-        "description": "Türkçe dublaj ve altyazılı film arşivi.",
-        "url": "https://repo.bigbullapp.com/dl/Dizigecesi.cs3",
-        "name": "Dizigecesi"
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -23182,10 +23142,10 @@
       },
       {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-        "fileHash": "sha256-00c85f156ae01392d21b3e475ecf81211175e6ff22f2ac45c10ca10e55a4a8f9",
+        "fileHash": "sha256-a1bce81a6141ea7aa0884d0a29782cbe017cc71794c8a87bdd65d87cac4b749e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 210309,
+        "fileSize": 210850,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -23195,7 +23155,7 @@
           "TvSeries",
           "Movie"
         ],
-        "version": 7,
+        "version": 8,
         "internalName": "YouTubeDiziFilm",
         "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
         "url": "https://repo.bigbullapp.com/dl/YouTubeDiziFilm.cs3",
@@ -23227,7 +23187,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "name": "DramaDizilerim",
@@ -23695,7 +23655,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiMax.cs3?v=6fd839ff30f7",
@@ -23956,7 +23916,7 @@
     ]
   },
   "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=animecix.net&sz=%size%",
@@ -24748,7 +24708,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioLand/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "name": "MegaWio",
@@ -24778,7 +24738,7 @@
     ]
   },
   "https://raw.githubusercontent.com/manitux-app/cs-plugins/refs/heads/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.diziyou.one&sz=%size%",
@@ -24972,7 +24932,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AileTV.cs3",
@@ -27542,7 +27502,7 @@
     ]
   },
   "https://raw.githubusercontent.com/ctnkyaumt/cstest/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/builds/EnglishW.cs3",
@@ -27618,7 +27578,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/AlbaniaLive_v2.cs3",
@@ -28829,7 +28789,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/refs/heads/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/builds/TurkMegaSaglayici.cs3",
@@ -28851,7 +28811,7 @@
     ]
   },
   "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/aniworld.png",
@@ -29110,7 +29070,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png",
@@ -29461,7 +29421,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioSinema/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "name": "0 WioSinema",
@@ -30466,7 +30426,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/ArdaSpor.cs3?v=2944961cee66",
@@ -31418,7 +31378,7 @@
     ]
   },
   "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/refs/heads/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/builds/DiziBal.cs3",
@@ -31656,7 +31616,7 @@
     ]
   },
   "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/AnimeciX.cs3",
@@ -32303,7 +32263,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "name": "0 WioSpor",
@@ -32905,7 +32865,7 @@
     ]
   },
   "https://raw.githubusercontent.com/GD2021/CDEScript/refs/heads/main/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
@@ -32917,7 +32877,7 @@
           "Phisher98"
         ],
         "description": "Indian MultiLanguage Provider (Mostly Hindi)",
-        "fileSize": 302131,
+        "fileSize": 218580,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -32927,7 +32887,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/AllMovieLandProvider/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-4b689b17794ead716ea6e43141deadd29bf2db36f4eae9cbbecb096c42769fe9"
+        "fileHash": "sha256-ab983c557a20aeda047e1e9321e35ecdbdc0aa9b6af2ed778d526830d8fa1e6e"
       },
       {
         "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/AnimeWorld.cs3",
@@ -32959,7 +32919,7 @@
           "Phisher98"
         ],
         "description": "Anime and Movies",
-        "fileSize": 334248,
+        "fileSize": 251110,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -32969,7 +32929,7 @@
         ],
         "iconUrl": "https://a.favicon.im/animexin.dev?larger=true",
         "apiVersion": 1,
-        "fileHash": "sha256-473c54ad897f9d5609cca8858b9b205131562a288022f980c9649c9db6249ff4"
+        "fileHash": "sha256-bc34cdbe2ef1bbfd6e369581a785279e5abd1e719e2c48eb563a565c337b830d"
       },
       {
         "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/AsyaAnimeleri.cs3",
@@ -33015,14 +32975,14 @@
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
         "status": 1,
-        "version": 42,
+        "version": 43,
         "name": "Cinefreak",
         "internalName": "Cinefreak",
         "authors": [
           "Phisher98"
         ],
         "description": "Bangla/Hindi Movies/Series",
-        "fileSize": 472312,
+        "fileSize": 421486,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "bn",
         "tvTypes": [
@@ -33032,7 +32992,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/cinefreak.png",
         "apiVersion": 1,
-        "fileHash": "sha256-e05d8549209c3bd20dc9d577cba748c73dc6d6a593d8a93a8ba4abb2ee6db976"
+        "fileHash": "sha256-ebc19788317e4d8a2b103f6727fb2235b9bff0d098485c8541d59f23eeafc132"
       },
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=divicast.study&sz=64",
@@ -33108,7 +33068,7 @@
           "Phisher98"
         ],
         "description": "Contains SeaTV (Chinese)",
-        "fileSize": 279914,
+        "fileSize": 196880,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "zh",
         "tvTypes": [
@@ -33116,7 +33076,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Kohi-den/extensions-source/927f9c68fd64ce52f6212ae633d0f0585eca3545/src/en/donghuastream/res/mipmap-xxxhdpi/ic_launcher.png",
         "apiVersion": 1,
-        "fileHash": "sha256-ecfcf0be9c9d2b688e885c18d180a6c6a3709c899e3f18370e1bacbcb51c29d0"
+        "fileHash": "sha256-f554b6c8979b52d68ce6e3c69a9502515603007195215e8c02afcd5c60d5c214"
       },
       {
         "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DoramasFlixProvider.cs3",
@@ -33169,7 +33129,7 @@
           "Phisher98"
         ],
         "description": "Movies and Series (Mostly 720p)",
-        "fileSize": 286823,
+        "fileSize": 203546,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -33178,7 +33138,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=goojara.to/&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-866b7712456af2e9cdf629028a6a8cb5779eede27d700943979c8d448bcbc8f0"
+        "fileHash": "sha256-b06f30cbacfa59105a138c62dddec74e56a1609c5f3b8fbbc8ae197a351e3367"
       },
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
@@ -33190,7 +33150,7 @@
           "Phisher98"
         ],
         "description": "Movies/Series/Anime",
-        "fileSize": 422008,
+        "fileSize": 338210,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -33203,7 +33163,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/streamflare.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b0f838297621b76140f32bfd20f86913f969b13bf9b7b46b9034289d244a4ad8"
+        "fileHash": "sha256-0114bd5549346e3252beafc4dfcdfd2eb2986fa886860e9b8e6b156163ce584f"
       },
       {
         "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/JKAnimeProvider.cs3",
@@ -33235,7 +33195,7 @@
         "authors": [
           "Phisher98,Hexated,Peerless"
         ],
-        "fileSize": 286353,
+        "fileSize": 203095,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -33246,7 +33206,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=kisskh.co&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-5fabedf0cd124f70612f49ec4ceaef81254848ed3f3d0924eda8a5874df11615",
+        "fileHash": "sha256-bd3c4ee0bd0b186048fda733e0341f8ac7f56c118d0f3a0fd28f6244510d84ac",
         "description": "Korean/Asian dramas and shows with multi-language subtitles."
       },
       {
@@ -33309,7 +33269,7 @@
           "Phisher98"
         ],
         "description": "Asian Dramas",
-        "fileSize": 306241,
+        "fileSize": 222998,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -33318,7 +33278,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=onetouchtv.xyz/&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-06c30f67db41f6a6e8def8b4d35d92db95dbc8787879feaf9c9b1a725d621d9c"
+        "fileHash": "sha256-67d19c3eeaae5cf427cf2ae5646d8fdac660d3c26070edef242ee39b2c1c003e"
       },
       {
         "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/builds/SetFilmIzle.cs3",
@@ -33395,7 +33355,7 @@
     ]
   },
   "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.4kfilmizlesene.org&sz=%size%",
@@ -34682,7 +34642,7 @@
     ]
   },
   "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/repo.json": {
-    "at": 1797706302.1290057,
+    "at": 1797728875.7837455,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/AnimeciX.cs3?v=63a0b89a612fb5820898dcf02e73d8b8d9b558f5f0d8ccd7ab15fce2217cd89f",
