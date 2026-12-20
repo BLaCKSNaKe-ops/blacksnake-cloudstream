@@ -4768,10 +4768,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-ab1140ae98c4e3ff4323bd45870d52ac3f2914c3ec2529ad1a4ec9fa00ab29d1",
+    "fileHash": "sha256-4f5565c8bfd74fa73658f927a19d97c3cc2a4258594dc000bb73d2ce24618d33",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 198060,
+    "fileSize": 198065,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4781,7 +4781,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 8,
+    "version": 9,
     "internalName": "DDiziBox",
     "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
@@ -5062,10 +5062,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-cddfd05071650bd584e27770163382ddc829ad911ee2e1c10069f4578224d600",
+    "fileHash": "sha256-018daf9fe6d0e986870e0c47a553e9d88a3a12fc847f5b4ffe88935f3ed1502d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 194232,
+    "fileSize": 194234,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5074,7 +5074,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 15,
+    "version": 16,
     "internalName": "Dizibaba",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibaba.cs3",
@@ -5206,10 +5206,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-6fc6af1e2db84c27e43011664f3acc2087dd5d61ba8b281e12731eaddc300997",
+    "fileHash": "sha256-62970bd829c0577378fe3c2642480983d5e2db5f3e207ff2573cbf4343aeda71",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 209023,
+    "fileSize": 209024,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5220,7 +5220,7 @@
       "Movie",
       "Anime"
     ],
-    "version": 13,
+    "version": 14,
     "internalName": "DiziCehennemi",
     "description": "Türkçe film, dizi ve anime arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
@@ -14003,16 +14003,16 @@
     "name": "RecTV"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/rectv-bc_v10.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/rectv-bc_v11.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "rectv-bc",
     "internalName": "rectv-bc",
     "authors": [
       "Dr.Octagon"
     ],
-    "description": "RecTV BronzeCloud Edition v160 - Canlı TV, Spor, Dizi ve Film",
-    "fileSize": 55243,
+    "description": "RecTV BronzeCloud Edition v175 - Canlı TV, Spor, Dizi ve Film",
+    "fileSize": 61791,
     "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
     "language": "tr",
     "tvTypes": [
@@ -16801,14 +16801,14 @@
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/TukTukcima.cs3",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "Tuktukcima",
     "internalName": "TukTukcima",
     "authors": [
       "Abodabodd"
     ],
     "description": "",
-    "fileSize": 42931,
+    "fileSize": 43654,
     "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
     "language": "ar",
     "tvTypes": [
@@ -16817,7 +16817,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ10TEG3tTtkEF9_g3IslEP3xs0wx9EVhBs7b_H5M1gpg&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-c3269d7f149e53773adb026be70248cb9f88581f1eb9a7df8d670057e7bd1a31"
+    "fileHash": "sha256-2ed068ac49c7f2c7d524f9732b151aaff2472caf9379d19ac2b61d47a2d845f6"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/TuniflexBlog.cs3",
@@ -17537,6 +17537,28 @@
     "description": "Unimay Media є однією з провідних команд, що спеціалізується на локалізації та озвученні аніме для україномовної аудиторії.",
     "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/UnimayProvider.cs3",
     "name": "UnimayProvider"
+  },
+  {
+    "version": 1,
+    "internalName": "UniqueStream",
+    "name": "UniqueStream",
+    "pluginClassName": "com.allforu.UniqueStreamPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "ko",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/UniqueStream-v1.cs3",
+    "description": "UniqueStream - Korean dramas, movies & TV shows in HD (multi-audio, subtitles)",
+    "iconUrl": "https://uniquestream.net/wp-content/uploads/2025/02/cropped-png-192x192.png",
+    "fileHash": "sha256-9224770ef3f4a1878e91b407a805634d4effb8a2d2999ec68572e6f2c10a3432",
+    "fileSize": 64294
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",

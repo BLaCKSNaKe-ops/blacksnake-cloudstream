@@ -2243,7 +2243,7 @@
     "internalName": "TukTukcima",
     "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/TukTukcima.cs3",
-    "version": 2,
+    "version": 3,
     "cached": false
   },
   {
@@ -3913,6 +3913,13 @@
     "cached": false
   },
   {
+    "internalName": "UniqueStream",
+    "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/UniqueStream-v1.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
     "internalName": "TamilTvToons",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
     "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/TamilTvToons-v11.cs3",
@@ -4504,7 +4511,7 @@
     "internalName": "DDiziBox",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
@@ -4539,7 +4546,7 @@
     "internalName": "DiziCehennemi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
-    "version": 13,
+    "version": 14,
     "cached": false
   },
   {
@@ -4588,7 +4595,7 @@
     "internalName": "Dizibaba",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibaba.cs3",
-    "version": 15,
+    "version": 16,
     "cached": false
   },
   {
@@ -5833,8 +5840,8 @@
   {
     "internalName": "rectv-bc",
     "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/rectv-bc_v10.cs3",
-    "version": 10,
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/rectv-bc_v11.cs3",
+    "version": 11,
     "cached": false
   },
   {
