@@ -1132,14 +1132,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
     "status": 1,
-    "version": 15,
+    "version": 16,
     "name": "Animenosub",
     "internalName": "Animenosub",
     "authors": [
       "Phisher98"
     ],
     "description": "Anime and Movies",
-    "fileSize": 212092,
+    "fileSize": 221638,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -1149,7 +1149,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animenosub.to&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-023b6d19624732280900b65c50e823cdbb2da006d182aeeec2e1f4f3f63a3708"
+    "fileHash": "sha256-d37d241b9ab0589ab3fe3924499abee0c37dfa507f0c1ae12a2ab24ce1f86e41"
   },
   {
     "version": 10,
@@ -10228,7 +10228,7 @@
     "fileHash": "sha256-8ba9f23e1d2d34685fdc59e10dd318e8e5baf91d74b66a2311a4e0bec7fd3410"
   },
   {
-    "version": 12,
+    "version": 16,
     "internalName": "LaMovie",
     "name": "LaMovie",
     "pluginClassName": "com.allforu.LaMoviePlugin",
@@ -10245,11 +10245,11 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/LaMovie-v12.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/LaMovie-v16.cs3",
     "description": "LaMovie - Peliculas, series y anime en HD (Spanish)",
     "iconUrl": "https://lamovie.org/wp-content/uploads/2025/05/cropped-La.movie_-192x192.png",
-    "fileHash": "sha256-5f0e918f8fb35b5d167258aac0a003b5935c6140808ef123a8e508e62b0a141b",
-    "fileSize": 59548
+    "fileHash": "sha256-51bb7db8189fd4e541d6521e6023682eedd31da7ab271954c47ca825637fba98",
+    "fileSize": 73416
   },
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/LaMovieProvider.cs3",
@@ -15472,7 +15472,7 @@
       "Faisal"
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-    "fileSize": 1784251,
+    "fileSize": 1792391,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -15484,7 +15484,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-fa2d83c45c7853e1ae898d4f9eb3cc27a5867ab21855b81f5c7463473d52f817"
+    "fileHash": "sha256-31cfd495a3f756131dfb133372abbb11768234ef29a79b14bedd68da564c26a9"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",

@@ -1046,7 +1046,7 @@
     "internalName": "Animenosub",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
-    "version": 15,
+    "version": 16,
     "cached": false
   },
   {
@@ -3908,8 +3908,8 @@
   {
     "internalName": "LaMovie",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/LaMovie-v12.cs3",
-    "version": 12,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/LaMovie-v16.cs3",
+    "version": 16,
     "cached": false
   },
   {
