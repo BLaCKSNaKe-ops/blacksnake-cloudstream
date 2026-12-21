@@ -3992,8 +3992,8 @@
   {
     "internalName": "Cinebetix",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v13.cs3",
-    "version": 13,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v19.cs3",
+    "version": 19,
     "cached": false
   },
   {
@@ -4308,7 +4308,7 @@
     "internalName": "ZeeFliz",
     "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz.cs3",
-    "version": 2,
+    "version": 3,
     "cached": false
   },
   {
@@ -4329,7 +4329,7 @@
     "internalName": "EclipsiaAnime",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
-    "version": 14,
+    "version": 15,
     "cached": false
   },
   {
@@ -4343,7 +4343,7 @@
     "internalName": "LiveSports",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
@@ -5847,8 +5847,8 @@
   {
     "internalName": "BOAT",
     "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v113.cs3",
-    "version": 113,
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v114.cs3",
+    "version": 114,
     "cached": false
   },
   {

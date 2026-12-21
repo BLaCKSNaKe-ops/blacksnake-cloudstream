@@ -3227,9 +3227,9 @@
     "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v113.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v114.cs3",
     "status": 1,
-    "version": 113,
+    "version": 114,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -3795,7 +3795,7 @@
     "fileHash": "sha256-702532c7e59618ce7aabfd35a3b69b41a79525b57b1b365a08303e2ee9aa0226"
   },
   {
-    "version": 13,
+    "version": 19,
     "internalName": "Cinebetix",
     "name": "Cinebetix",
     "pluginClassName": "com.allforu.CinebetixPlugin",
@@ -3813,11 +3813,11 @@
       "Live"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v13.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v19.cs3",
     "description": "Cinebetix - Peliculas, series, anime y TV en vivo (Latino). Incluye verificacion Cloudflare con raton virtual para Android TV y control remoto.",
     "iconUrl": "https://www.cinebetix.com/icon-512.png",
-    "fileHash": "sha256-8779556ae9756c5f8f3c506af78e0c55363e6c9bd0fb671f93a9198480c90f8a",
-    "fileSize": 95199
+    "fileHash": "sha256-3d7b314caa18cb6e9c27fd5f2185a1c9508e023cc531080ccf4b3a58cdd45a5a",
+    "fileSize": 137378
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
@@ -6519,14 +6519,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
     "status": 1,
-    "version": 14,
+    "version": 15,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1063417,
+    "fileSize": 1086181,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6538,7 +6538,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-172223ebc283e2cdea304267e2849d57d29f7f99c7732ca0d71bb9ff968992c7"
+    "fileHash": "sha256-8906683eb51890783b6c32ea17852ef29d69c4a989aaeee2507d6c29c3218518"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
@@ -10632,14 +10632,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
     "status": 1,
-    "version": 9,
+    "version": 10,
     "name": "LiveSports",
     "internalName": "LiveSports",
     "authors": [
       "Eclipsia"
     ],
     "description": "Live Sports Events",
-    "fileSize": 2984292,
+    "fileSize": 2999375,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -10647,7 +10647,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
     "apiVersion": 1,
-    "fileHash": "sha256-cf38245b0d83f9cfdb914fad94a3d4212042622a13bbac254b71a287f2cf7bc1"
+    "fileHash": "sha256-f422ce90bd94af40dad84ada6de11879d261692e3bd7215a7506c910249fc127"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LiveTGTV + M3U PLAYER.cs3",
@@ -15636,7 +15636,7 @@
       "Faisal"
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-    "fileSize": 1808668,
+    "fileSize": 1808751,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -15648,7 +15648,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-53362173d8e5b3fe8bcae6c9eeb15e70433e12ba08b3267bfbb4b662beff8063"
+    "fileHash": "sha256-80044a5a44df52cd28f30c655e2c1f4ed539ae263802e990a9848129ab9176e3"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -19278,14 +19278,14 @@
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz.cs3",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "ZeeFliz",
     "internalName": "ZeeFliz",
     "authors": [
       "Faisal"
     ],
     "description": "ZeeFliz: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p",
-    "fileSize": 83333,
+    "fileSize": 83547,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -19294,7 +19294,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-023ca5f0780f3fa692a8232ad152ca5ce321c260843c39210039b0ce046cf193"
+    "fileHash": "sha256-8858271d5471b0732d1508dc81064623f85a42ccf0f13316565fd1adec88563f"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz4k.cs3",
