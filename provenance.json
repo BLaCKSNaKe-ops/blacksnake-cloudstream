@@ -1354,7 +1354,7 @@
     "internalName": "MovieBlast",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
-    "version": 1,
+    "version": 2,
     "cached": false
   },
   {
@@ -3768,8 +3768,8 @@
   {
     "internalName": "NoirX",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NoirX-v13.cs3",
-    "version": 13,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/NoirX-v15.cs3",
+    "version": 15,
     "cached": false
   },
   {
