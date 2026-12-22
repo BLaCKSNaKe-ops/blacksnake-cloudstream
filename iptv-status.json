@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-22T07:21:57.900203+00:00",
+  "checkedAt": "2026-12-22T13:12:11.362150+00:00",
   "source": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u",
   "channels": 47,
   "mode": "live_manifests",
-  "accessibleManifests": 45,
+  "accessibleManifests": 44,
   "playbackTested": false,
   "note": "Separate live-TV playlist; not a conversion of movie/series plugins. HTTP/HLS checks do not prove playback; region restrictions may affect checks.",
   "checks": [
@@ -252,8 +252,8 @@
       "name": "TRT 2 (1440p) [Geo-blocked]",
       "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
       "group": "Kültür",
-      "manifestAccessible": true,
-      "httpStatus": 200
+      "manifestAccessible": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "DreamTurk.tr@SD",
