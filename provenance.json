@@ -1106,6 +1106,20 @@
     "cached": false
   },
   {
+    "internalName": "BapPhim",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BapPhim.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "BlogDePelis",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BlogDePelis.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
     "internalName": "ByeDPI",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ByeDPI.cs3",
@@ -1319,7 +1333,7 @@
     "internalName": "MovieBoxProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
-    "version": 49,
+    "version": 50,
     "cached": false
   },
   {
@@ -1452,7 +1466,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 769,
+    "version": 770,
     "cached": false
   },
   {
@@ -4714,7 +4728,7 @@
     "internalName": "FilmizleCH",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleCH.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
