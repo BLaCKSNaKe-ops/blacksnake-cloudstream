@@ -6505,7 +6505,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1159369,
+    "fileSize": 1161044,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6514,7 +6514,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3ff79c27183e36a76e8cedd8583af8dfb39bdf891998198abc55140fa3e38f30"
+    "fileHash": "sha256-39262555036a51610526f6084a68ab852ab3f70e1a0402d7331fd824d14e79c6"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
@@ -6526,7 +6526,7 @@
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1086181,
+    "fileSize": 1086624,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6538,7 +6538,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-8906683eb51890783b6c32ea17852ef29d69c4a989aaeee2507d6c29c3218518"
+    "fileHash": "sha256-b7d1bd37d9bf981ec27cd9a330dd3dcc43513c5fe266729a0d74ef3241a47eb7"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
@@ -9607,14 +9607,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
     "status": 1,
-    "version": 57,
+    "version": 59,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 677810,
+    "fileSize": 717421,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -9623,7 +9623,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-7b5b88297374b2a45bd564386441a98221df31bc9826da136c50735696df0e5d"
+    "fileHash": "sha256-96751c8af89b5cdfc4d10a3322a97d23163f795be684dc965343800fd2301a4f"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KacakSpor.cs3?v=7932cf040989",
@@ -11772,14 +11772,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Movy.cs3",
     "status": 1,
-    "version": 7,
+    "version": 8,
     "name": "Movy",
     "internalName": "Movy",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movy - Movies and TV shows with multi-language audio (English, German, French, Hindi, Spanish, Tamil and more)",
-    "fileSize": 76635,
+    "fileSize": 77314,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -11788,9 +11788,9 @@
       "Anime",
       "AnimeMovie"
     ],
-    "iconUrl": "https://www.movy.sx/icon-192x192.png",
+    "iconUrl": "https://www.racz.to/apple-touch-icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-e807cb50d1f139503d01287fda213cba9de03abb6e7e48b5074c083bbd6db387"
+    "fileHash": "sha256-933a078bb82a4b3b980e41366e9af7261b0e846d44a414472e979baa6df38248"
   },
   {
     "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/Mp4Moviez.cs3",
@@ -13520,14 +13520,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Play4u.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "Play4u",
     "internalName": "Play4u",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Play4u - Movies and series with multi-language audio and quality options",
-    "fileSize": 63653,
+    "fileSize": 75688,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -13536,7 +13536,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=play4u.org&sz=64",
     "apiVersion": 1,
-    "fileHash": "sha256-c0215d46d978f75fd1dcfb8c383524ae7ad4b534456b55005ba10ad85f6449d1"
+    "fileHash": "sha256-b712c44c2f63353093ebd22fa03f70f4cc46034f6a948198487bca96dc59cd39"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/PlayFyTvProvider/playfy-tv-4.webp",
@@ -15629,14 +15629,14 @@
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
     "status": 1,
-    "version": 107,
+    "version": 109,
     "name": "StreamHubOne",
     "internalName": "StreamHubOne",
     "authors": [
       "Faisal"
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-    "fileSize": 1808751,
+    "fileSize": 1837028,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -15648,7 +15648,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-80044a5a44df52cd28f30c655e2c1f4ed539ae263802e990a9848129ab9176e3"
+    "fileHash": "sha256-ca849018ab93d25183d0338387b71eac9fcd86f8e959e51048030ccf59ba5389"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
