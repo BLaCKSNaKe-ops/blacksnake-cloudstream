@@ -739,9 +739,9 @@
     "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v114.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v115.cs3",
     "status": 1,
-    "version": 114,
+    "version": 115,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -908,9 +908,9 @@
     "fileHash": "sha256-24ee8de629379b568e99e719114638a63086932bb2292ee2deab5a1b940a582c"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v612.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v613.cs3",
     "status": 1,
-    "version": 612,
+    "version": 613,
     "name": "CineStream",
     "internalName": "CineStream",
     "authors": [
