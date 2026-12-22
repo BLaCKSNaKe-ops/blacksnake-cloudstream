@@ -966,10 +966,10 @@
     "cached": false
   },
   {
-    "internalName": "FStream",
-    "source": "https://git.disroot.org/ayza/FStream/raw/branch/main/repo.json",
-    "url": "https://git.disroot.org/ayza/FStream/raw/branch/main/FStream.cs3",
-    "version": 16,
+    "internalName": "AllMovieLandProvider",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
+    "version": 29,
     "cached": false
   },
   {
@@ -1064,6 +1064,13 @@
     "cached": false
   },
   {
+    "internalName": "Animexin",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",
+    "version": 31,
+    "cached": false
+  },
+  {
     "internalName": "AniPm",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
@@ -1134,6 +1141,13 @@
     "cached": false
   },
   {
+    "internalName": "Cinefreak",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
+    "version": 43,
+    "cached": false
+  },
+  {
     "internalName": "Cinemacity",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
@@ -1152,6 +1166,13 @@
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
     "version": 21,
+    "cached": false
+  },
+  {
+    "internalName": "Donghuastream",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Donghuastream.cs3",
+    "version": 25,
     "cached": false
   },
   {
@@ -1204,6 +1225,13 @@
     "cached": false
   },
   {
+    "internalName": "Goojara",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Goojara.cs3",
+    "version": 9,
+    "cached": false
+  },
+  {
     "internalName": "Gotaku",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Gotaku.cs3",
@@ -1253,6 +1281,13 @@
     "cached": false
   },
   {
+    "internalName": "IStreamFlare",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
+    "version": 14,
+    "cached": false
+  },
+  {
     "internalName": "Jellyfin",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Jellyfin.cs3",
@@ -1278,6 +1313,13 @@
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3",
     "version": 4,
+    "cached": false
+  },
+  {
+    "internalName": "KisskhProvider",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
+    "version": 29,
     "cached": false
   },
   {
@@ -1333,7 +1375,7 @@
     "internalName": "MovieBoxProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
-    "version": 50,
+    "version": 51,
     "cached": false
   },
   {
@@ -1383,6 +1425,13 @@
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OnePace.cs3",
     "version": 26,
+    "cached": false
+  },
+  {
+    "internalName": "OneTouchTV",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3",
+    "version": 9,
     "cached": false
   },
   {
@@ -1466,7 +1515,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 770,
+    "version": 771,
     "cached": false
   },
   {
@@ -1606,7 +1655,7 @@
     "internalName": "AK47SportsProvider",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/AK47SportsProvider.cs3",
-    "version": 3,
+    "version": 4,
     "cached": false
   },
   {
@@ -1676,7 +1725,7 @@
     "internalName": "CrexiFyProvider",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CrexiFyProvider.cs3",
-    "version": 2,
+    "version": 3,
     "cached": false
   },
   {
@@ -1725,7 +1774,7 @@
     "internalName": "GeeSportsProvider",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/GeeSportsProvider.cs3",
-    "version": 2,
+    "version": 3,
     "cached": false
   },
   {
@@ -1830,7 +1879,7 @@
     "internalName": "PlayZTVProvider",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
-    "version": 52,
+    "version": 53,
     "cached": false
   },
   {
@@ -1872,7 +1921,7 @@
     "internalName": "SportzxProvider",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3",
-    "version": 35,
+    "version": 36,
     "cached": false
   },
   {
@@ -3559,14 +3608,14 @@
     "internalName": "JustPlay",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
-    "version": 59,
+    "version": 61,
     "cached": false
   },
   {
     "internalName": "Kdesa",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
-    "version": 15,
+    "version": 17,
     "cached": false
   },
   {
@@ -3594,7 +3643,7 @@
     "internalName": "Multimovies",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Multimovies.cs3",
-    "version": 15,
+    "version": 16,
     "cached": false
   },
   {
@@ -3636,14 +3685,14 @@
     "internalName": "RaghavAnime",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
-    "version": 100,
+    "version": 101,
     "cached": false
   },
   {
     "internalName": "RaghavAnimeKitsu",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
-    "version": 51,
+    "version": 52,
     "cached": false
   },
   {
@@ -4571,6 +4620,13 @@
     "cached": false
   },
   {
+    "internalName": "DiziFilmNow",
+    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmNow.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
     "internalName": "DiziRoll",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3",
@@ -4746,6 +4802,13 @@
     "cached": false
   },
   {
+    "internalName": "FullHDFilmOrg",
+    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilmOrg.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
     "internalName": "HDFilmDiziIzle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDiziIzle.cs3",
@@ -4872,6 +4935,13 @@
     "cached": false
   },
   {
+    "internalName": "Sinecini",
+    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinecini.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
     "internalName": "SinemaIzle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaIzle.cs3",
@@ -4974,6 +5044,13 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3",
     "version": 13,
+    "cached": false
+  },
+  {
+    "internalName": "YeniKaynak",
+    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YeniKaynak.cs3",
+    "version": 1,
     "cached": false
   },
   {
@@ -6034,6 +6111,13 @@
     "cached": false
   },
   {
+    "internalName": "WioCanliTV",
+    "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioCanliTV.cs3?v=f1cffe575866",
+    "version": 3,
+    "cached": false
+  },
+  {
     "internalName": "AtomSpor",
     "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/AtomSpor.cs3?v=bd733112e552",
@@ -6162,8 +6246,8 @@
   {
     "internalName": "NetVGold",
     "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/NetVGold.cs3?v=c9c5ba8d9cae",
-    "version": 4,
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/NetVGold.cs3?v=dca370c5062c",
+    "version": 5,
     "cached": false
   },
   {
@@ -6246,8 +6330,8 @@
   {
     "internalName": "VionTV",
     "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/VionTV.cs3?v=0ecdb893ac01",
-    "version": 10,
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/VionTV.cs3?v=7278a794fcb2",
+    "version": 11,
     "cached": false
   },
   {
