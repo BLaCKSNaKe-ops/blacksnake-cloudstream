@@ -14129,13 +14129,13 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Reanime.cs3",
     "status": 1,
-    "version": 6,
+    "version": 7,
     "name": "Reanime",
     "internalName": "Reanime",
     "authors": [
       "Phisher98"
     ],
-    "fileSize": 239315,
+    "fileSize": 301031,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -14143,9 +14143,8 @@
       "Anime",
       "OVA"
     ],
-    "iconUrl": "https://reanime.to/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-1c4ce6070d8b88da5b652508e2d9605d635914bbeb3cea652792380714a1f8cc"
+    "fileHash": "sha256-44633de116dce829e846197dd92983246f29e19a879bd24aebd5985cebf8656a"
   },
   {
     "iconUrl": "https://rectvapp.com.tr/wp-content/uploads/2024/08/cropped-cropped-Screenshot_2023-08-31_at_11.02.55_PM-removebg-preview-32x32.webp",
@@ -15744,7 +15743,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 772,
+    "version": 773,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -15752,7 +15751,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2496307,
+    "fileSize": 2500733,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -15765,7 +15764,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-010f1123319259d11daa226078a9479e2e3b782951862c621fd842b6a72c10b9"
+    "fileHash": "sha256-0039117c98c8a3650900d921b85b92cc35089e518028aadff9cdb3a73f177e18"
   },
   {
     "version": 11,
