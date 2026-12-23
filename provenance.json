@@ -3608,14 +3608,14 @@
     "internalName": "JustPlay",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
-    "version": 61,
+    "version": 62,
     "cached": false
   },
   {
     "internalName": "Kdesa",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
-    "version": 17,
+    "version": 18,
     "cached": false
   },
   {
@@ -4062,8 +4062,8 @@
   {
     "internalName": "QuickPlay",
     "source": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/QuickPlay-v2.cs3",
-    "version": 2,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/QuickPlay-v4.cs3",
+    "version": 4,
     "cached": false
   },
   {
@@ -4501,13 +4501,6 @@
     "cached": false
   },
   {
-    "internalName": "AsyaFanatikleri",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
-    "version": 20,
-    "cached": false
-  },
-  {
     "internalName": "AsyaFilmIzle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFilmIzle.cs3",
@@ -4714,7 +4707,7 @@
     "internalName": "Dizist",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
-    "version": 24,
+    "version": 25,
     "cached": false
   },
   {
@@ -4848,13 +4841,6 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KralFilmizle.cs3",
     "version": 10,
-    "cached": false
-  },
-  {
-    "internalName": "LiderFilm",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LiderFilm.cs3",
-    "version": 13,
     "cached": false
   },
   {
@@ -5882,8 +5868,8 @@
   {
     "internalName": "BOAT",
     "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v115.cs3",
-    "version": 115,
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v116.cs3",
+    "version": 116,
     "cached": false
   },
   {
@@ -6113,8 +6099,8 @@
   {
     "internalName": "WioCanliTV",
     "source": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioCanliTV.cs3?v=f1cffe575866",
-    "version": 3,
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioCanliTV.cs3?v=18a3df56dc03",
+    "version": 6,
     "cached": false
   },
   {
@@ -6402,13 +6388,6 @@
     "source": "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/SporTV.cs3",
     "version": 2,
-    "cached": false
-  },
-  {
-    "internalName": "KoolTV",
-    "source": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KoolTV.cs3?v=bf354d6dcbf4",
-    "version": 1,
     "cached": false
   },
   {
