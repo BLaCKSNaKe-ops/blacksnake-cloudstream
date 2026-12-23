@@ -741,9 +741,9 @@
     "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v116.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v117.cs3",
     "status": 1,
-    "version": 116,
+    "version": 117,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -910,9 +910,9 @@
     "fileHash": "sha256-24ee8de629379b568e99e719114638a63086932bb2292ee2deab5a1b940a582c"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v614.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v615.cs3",
     "status": 1,
-    "version": 614,
+    "version": 615,
     "name": "CineStream",
     "internalName": "CineStream",
     "authors": [
@@ -3035,10 +3035,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/fullhdfilmorg.png",
-    "fileHash": "sha256-5e41d38cfb4e0f02c4507fa6e6c1e0bdfb7757436424c3eb5936b36b21b0ec7e",
+    "fileHash": "sha256-ad0a14b06cb93c14240c5779b89e1c7e67c8e3b360dd4c28f32067c275f9a44d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 209625,
+    "fileSize": 210532,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3047,7 +3047,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "FullHDFilmOrg",
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilmOrg.cs3",
