@@ -1032,7 +1032,7 @@
     "internalName": "Animekhor",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
-    "version": 16,
+    "version": 17,
     "cached": false
   },
   {
@@ -1515,7 +1515,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 771,
+    "version": 772,
     "cached": false
   },
   {

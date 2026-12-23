@@ -1133,14 +1133,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
     "status": 1,
-    "version": 16,
+    "version": 17,
     "name": "Animekhor",
     "internalName": "Animekhor",
     "authors": [
       "Phisher98"
     ],
     "description": "Anime and Movies includes (Donghuaword)",
-    "fileSize": 184198,
+    "fileSize": 196790,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "zh",
     "tvTypes": [
@@ -1149,7 +1149,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-da9aa395022795b668d45f9ee92c21fc3891897ca76b6172d53f4921e89ec44c"
+    "fileHash": "sha256-34386a91e5250a3700aca13a95ad29c92f337909f023d6f312de3d21a3fea493"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -15744,7 +15744,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 771,
+    "version": 772,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -15752,7 +15752,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2498514,
+    "fileSize": 2496307,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -15765,7 +15765,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-1d9c31290ec116bb7c2f9bad2c09147757fdbab46b6284ed9982d64516b188fb"
+    "fileHash": "sha256-010f1123319259d11daa226078a9479e2e3b782951862c621fd842b6a72c10b9"
   },
   {
     "version": 11,
