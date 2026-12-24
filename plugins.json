@@ -1213,14 +1213,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
     "status": 1,
-    "version": 17,
+    "version": 18,
     "name": "Animekhor",
     "internalName": "Animekhor",
     "authors": [
       "Phisher98"
     ],
     "description": "Anime and Movies includes (Donghuaword)",
-    "fileSize": 196790,
+    "fileSize": 200428,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "zh",
     "tvTypes": [
@@ -1229,7 +1229,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-34386a91e5250a3700aca13a95ad29c92f337909f023d6f312de3d21a3fea493"
+    "fileHash": "sha256-ba0b8d5217e7cc82c523ff347ba47794f49589bf30b357ca12e67b567187d7a0"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -3477,9 +3477,9 @@
     "fileHash": "sha256-af1a4f7124ebd4ae2a5523bace3ae1ed5baccb2d513b945593c52f1889620169"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v118.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v119.cs3",
     "status": 1,
-    "version": 118,
+    "version": 119,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -6660,10 +6660,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-8c399c497ad52d0a9a31deb4005153e9830ec634e8f58ae988a46fd873d7e0ee",
+    "fileHash": "sha256-f2e9263ecc94999bd6816ede3c1a4a3e8079840abd28c2123b6ab10ca7ff2f70",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 207794,
+    "fileSize": 207875,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6673,7 +6673,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "DramaDunyam",
     "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDunyam.cs3",
@@ -8374,26 +8374,6 @@
     "description": "Romence altyazılı dizi ve film kataloğu.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Fsonlinehd.cs3",
     "name": "Fsonlinehd"
-  },
-  {
-    "iconUrl": "https://git.disroot.org/ayza/FStream/raw/branch/main/fstream.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://git.disroot.org/ayza/FStream/",
-    "fileSize": 108629,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-      "disroot.org/ayza/FStream"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 16,
-    "internalName": "FStream",
-    "description": "Ajout de NetflixMirror 1080p (repo CSX extension codée par HORIS), Programmez des sources facilement avec la nouvelle implementation !",
-    "url": "https://git.disroot.org/ayza/FStream/raw/branch/main/FStream.cs3",
-    "name": "FStream"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -17137,10 +17117,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-c8997036a20e41d3cd5d8baabcd3c5bcb24ce621999856f0397cc5ed7e3cb11a",
+    "fileHash": "sha256-fd2f825d33a2d87606add4d0232343f634d5dd925f37d5067bea328fbf488ce9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 211815,
+    "fileSize": 211808,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -17150,7 +17130,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Superfilmizle",
     "description": "Türkçe dublaj ve altyazılı film, dizi ve anime arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Superfilmizle.cs3",

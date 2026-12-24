@@ -944,9 +944,9 @@
     "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v118.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v119.cs3",
     "status": 1,
-    "version": 118,
+    "version": 119,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -1134,9 +1134,9 @@
     "fileHash": "sha256-24ee8de629379b568e99e719114638a63086932bb2292ee2deab5a1b940a582c"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v616.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v617.cs3",
     "status": 1,
-    "version": 616,
+    "version": 617,
     "name": "CineStream",
     "internalName": "CineStream",
     "authors": [
@@ -1146,7 +1146,7 @@
       "megix"
     ],
     "description": "Film, Dizi, Asya Dizileri ve Torrentler için hepsi bir arada çözüm",
-    "fileSize": 787762,
+    "fileSize": 787763,
     "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
     "language": "tr",
     "tvTypes": [
@@ -2723,10 +2723,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-8c399c497ad52d0a9a31deb4005153e9830ec634e8f58ae988a46fd873d7e0ee",
+    "fileHash": "sha256-f2e9263ecc94999bd6816ede3c1a4a3e8079840abd28c2123b6ab10ca7ff2f70",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 207794,
+    "fileSize": 207875,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2736,7 +2736,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "DramaDunyam",
     "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDunyam.cs3",
@@ -6627,10 +6627,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-c8997036a20e41d3cd5d8baabcd3c5bcb24ce621999856f0397cc5ed7e3cb11a",
+    "fileHash": "sha256-fd2f825d33a2d87606add4d0232343f634d5dd925f37d5067bea328fbf488ce9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 211815,
+    "fileSize": 211808,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6640,7 +6640,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Superfilmizle",
     "description": "Türkçe dublaj ve altyazılı film, dizi ve anime arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Superfilmizle.cs3",
