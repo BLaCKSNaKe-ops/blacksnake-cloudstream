@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T07:21:29.574961+00:00",
+  "checkedAt": "2026-12-24T13:11:50.554959+00:00",
   "source": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u",
   "channels": 47,
   "mode": "live_manifests",
@@ -108,8 +108,8 @@
       "name": "NOW (720p)",
       "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
       "group": "Genel",
-      "manifestAccessible": false,
-      "error": "The read operation timed out"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "ShowTV.tr@SD",
@@ -252,8 +252,8 @@
       "name": "TRT 2 (1440p) [Geo-blocked]",
       "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
       "group": "Kültür",
-      "manifestAccessible": true,
-      "httpStatus": 200
+      "manifestAccessible": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "DreamTurk.tr@SD",
