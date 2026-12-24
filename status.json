@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T13:11:20.926388+00:00",
+  "checkedAt": "2026-12-24T18:58:49.902144+00:00",
   "mode": "live_metadata",
   "playbackTested": false,
   "binariesTested": true,
@@ -2639,8 +2639,8 @@
       "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Alooytv.cs3",
       "internalName": "Alooytv",
       "status": "package_ok",
-      "bytes": 17951,
-      "sha256": "25391a3382ff5c9e3b19612795ee15d825991b027ff175e3b45362409e4d8497"
+      "bytes": 18509,
+      "sha256": "a790b057a3dbf9672ff3ec2cbb504adbeb65600bb82eb9c46732af97653c5c20"
     },
     {
       "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Anim3rb.cs3",
@@ -3731,8 +3731,8 @@
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Gnulahd.cs3",
       "internalName": "Gnulahd",
       "status": "package_ok",
-      "bytes": 74408,
-      "sha256": "4c57118add1d28744e25177de7b18e4ae5fd2f93be1ee74821d0fae709161d0c"
+      "bytes": 80681,
+      "sha256": "8515e008608eddc3351cf9eac2b3bbc0823ed8fcfded5f7148fa3d9edff182e7"
     },
     {
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Hackstore.cs3",
@@ -3780,8 +3780,8 @@
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/LayarKaca.cs3",
       "internalName": "LayarKaca",
       "status": "package_ok",
-      "bytes": 69907,
-      "sha256": "cf87d075af9e675fd98a3f66c654e16f143d551d698025414adbfdfe041e62d4"
+      "bytes": 69906,
+      "sha256": "e3ed64f6c533c8f47fe6c8252c322656f1f40b90b501cd19dd639403ff0abad2"
     },
     {
       "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Movix.cs3",
@@ -4376,7 +4376,7 @@
       "internalName": "GoTaku",
       "status": "package_ok",
       "bytes": 72452,
-      "sha256": "790da407529867811a456e561ae722b6603d776b6bad20c8ae5e6d744dbb6899"
+      "sha256": "ebb023225e6b34671b483c28b8b6eafa8669d54f8d578a230aaa23126d5d9d5d"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/HDHub4u.cs3",
@@ -4473,15 +4473,15 @@
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
       "internalName": "RaghavAnime",
       "status": "package_ok",
-      "bytes": 661560,
-      "sha256": "3190ebfb5a0a6d1da68af28ed1d333a57a249ed1e384926189c52f1ee0c4848a"
+      "bytes": 677993,
+      "sha256": "2c86a418ea3c6ce8eb1de83e854c93be9a94ae755e008d607577f724c8111324"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
       "internalName": "RaghavAnimeKitsu",
       "status": "package_ok",
-      "bytes": 648468,
-      "sha256": "5a2cfd258a845e8220b0700eb33a944c3f8792b5e365d38420f24407cf82c102"
+      "bytes": 666031,
+      "sha256": "c1890524a1b9145ae473a2e5ca1e46a0c8791d8c4b9aa49424128e2a81bba77a"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RareAnimesIndia.cs3",
@@ -4494,8 +4494,8 @@
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/ReAnime.cs3",
       "internalName": "ReAnime",
       "status": "package_ok",
-      "bytes": 64863,
-      "sha256": "2c38d059a21f7a3bfc0acd43419993e49ef905dfaf5dffcb8d90a30d257846ad"
+      "bytes": 79344,
+      "sha256": "fccd7bd1b29dce8d8c9a325ea19bccf66af6d8e72fe51ebb4893d911f6b9aadc"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TheMoviesFlix.cs3",
@@ -5670,8 +5670,8 @@
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
       "internalName": "CanliTV",
       "status": "package_ok",
-      "bytes": 339756,
-      "sha256": "da4479722b402f706423b3b752f9dbf148865d7340225d716b18912352b53116"
+      "bytes": 341756,
+      "sha256": "4f2f5265fea6b44b16cf4169d26836a6515bfc750d49bc9d6e2c98cd6f3647a2"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Cimaclub.cs3",
@@ -5691,8 +5691,8 @@
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiVeDizi.cs3",
       "internalName": "CizgiVeDizi",
       "status": "package_ok",
-      "bytes": 236750,
-      "sha256": "286fbb85d20ebf80d23060c18ed23eb4b54a65bef52f41e2602957808717c4d8"
+      "bytes": 236742,
+      "sha256": "0a0bf4f04edc1d01319ff9d935c3bebfb04d9a2dba7d1d144f13bf3a4b968cfe"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Cizgimax.cs3",
@@ -6930,8 +6930,8 @@
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",
       "internalName": "YouTubeDiziFilm",
       "status": "package_ok",
-      "bytes": 226038,
-      "sha256": "5ba47bf145846b28283c9f6bebc90ff9ef91e18716de2e5f8f28742a5dc78e3d"
+      "bytes": 227016,
+      "sha256": "c2905fdd54d6cba872c3616815e424681f0afa268127be8288b16f806c791beb"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Youplex.cs3",
@@ -7560,8 +7560,8 @@
       "url": "https://repo.bigbullapp.com/dl/CanliTV.cs3",
       "internalName": "CanliTV",
       "status": "package_ok",
-      "bytes": 339756,
-      "sha256": "da4479722b402f706423b3b752f9dbf148865d7340225d716b18912352b53116"
+      "bytes": 341756,
+      "sha256": "4f2f5265fea6b44b16cf4169d26836a6515bfc750d49bc9d6e2c98cd6f3647a2"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Cimaclub.cs3",
@@ -7581,8 +7581,8 @@
       "url": "https://repo.bigbullapp.com/dl/CizgiVeDizi.cs3",
       "internalName": "CizgiVeDizi",
       "status": "package_ok",
-      "bytes": 236750,
-      "sha256": "286fbb85d20ebf80d23060c18ed23eb4b54a65bef52f41e2602957808717c4d8"
+      "bytes": 236742,
+      "sha256": "0a0bf4f04edc1d01319ff9d935c3bebfb04d9a2dba7d1d144f13bf3a4b968cfe"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Cizgimax.cs3",
@@ -7951,898 +7951,770 @@
     {
       "url": "https://repo.bigbullapp.com/dl/FilmKovasi.cs3",
       "internalName": "FilmKovasi",
-      "status": "package_ok",
-      "bytes": 215107,
-      "sha256": "d7bb8bffecd78c5d312edf0449e9f94cfa7becb71ecfd04b88ce0526cc556bc1"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmMakinesi.cs3",
       "internalName": "FilmMakinesi",
-      "status": "package_ok",
-      "bytes": 261475,
-      "sha256": "820423845a49a228db0291d302f0d1c56d6a9a85eedd6be7612dd393163de293"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmMakinesi2.cs3",
       "internalName": "FilmMakinesi2",
-      "status": "package_ok",
-      "bytes": 214103,
-      "sha256": "a962b90aa4283e6e37201041ab92bf76bf36d131c05914226a33d80ffa4471e4"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmModu.cs3",
       "internalName": "FilmModu",
-      "status": "package_ok",
-      "bytes": 208443,
-      "sha256": "63059a4c745e33e06e425a956faee161441b6389716a337d8a5e51bb08ee70dd"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmciBaba.cs3",
       "internalName": "FilmciBaba",
-      "status": "package_ok",
-      "bytes": 214347,
-      "sha256": "864e89f64e54f8cccefa825f9c27baa9673da76957cd51a430244b9000f0d9dc"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Filmeserialeonline.cs3",
       "internalName": "Filmeserialeonline",
-      "status": "package_ok",
-      "bytes": 212039,
-      "sha256": "35d58c4c5eb29253ce69084a23429e486cc8e448cb12be57a72e56d6b4f5c723"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Filmgecesi.cs3",
       "internalName": "Filmgecesi",
-      "status": "package_ok",
-      "bytes": 214439,
-      "sha256": "2500fd5e73399410a1da50322c321e2931ef9a258a773172c1b76c14739ffdfb"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmiFullizle.cs3",
       "internalName": "FilmiFullizle",
-      "status": "package_ok",
-      "bytes": 208912,
-      "sha256": "0c244cf5734704f2abeb9d611b4f3e18cc2e0f83f50efb8ddfa687580f9f4136"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Filmizle.cs3",
       "internalName": "Filmizle",
-      "status": "package_ok",
-      "bytes": 213117,
-      "sha256": "c8f62c9f53f22c6aea88f1619813486516cef19bd1e836505f01b7ceb6437c38"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmizleCH.cs3",
       "internalName": "FilmizleCH",
-      "status": "package_ok",
-      "bytes": 244216,
-      "sha256": "99ba5c1bf5278177463267ea898dc9678798954360a2ccbbb56ec3b4fc20a745"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmizleHell.cs3",
       "internalName": "FilmizleHell",
-      "status": "package_ok",
-      "bytes": 207348,
-      "sha256": "cac6ecd09b7405b48ee82b652befd8d44c6826d448ec74d2e13a0317b7e0f77f"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Filmizles.cs3",
       "internalName": "Filmizles",
-      "status": "package_ok",
-      "bytes": 208876,
-      "sha256": "af0b1165011ac2521d80091854d763757ddd60a5b6b53ad33b857ada0f2f7bcd"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Filmizleyim.cs3",
       "internalName": "Filmizleyim",
-      "status": "package_ok",
-      "bytes": 221942,
-      "sha256": "87527b2504d9a057ab71f38814b66ce2beed16db95073a2fa5a07d28642c334c"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Filmizyon.cs3",
       "internalName": "Filmizyon",
-      "status": "package_ok",
-      "bytes": 215154,
-      "sha256": "beea261b087f6575a82d0b3df0dbba7ea50ccf6fb7eed41125278596a8095eee"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Filmmirasim.cs3",
       "internalName": "Filmmirasim",
-      "status": "package_ok",
-      "bytes": 205873,
-      "sha256": "b6c5a020042442be350eceea792a826ee0db8ebcb4f239fe791b4c592f637236"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Fsonlinehd.cs3",
       "internalName": "Fsonlinehd",
-      "status": "package_ok",
-      "bytes": 210756,
-      "sha256": "c23e03ceedcd5a1c472647e693308e21902e82a4e04a2c6665bbfe0b5ff52c13"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FullFilmizlede.cs3",
       "internalName": "FullFilmizlede",
-      "status": "package_ok",
-      "bytes": 210856,
-      "sha256": "2543e7c8830f743588ad50afae5c846635a9a30aa0e0d74234de244b6cd30284"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FullHDFilm.cs3",
       "internalName": "FullHDFilm",
-      "status": "package_ok",
-      "bytes": 223633,
-      "sha256": "a4bd9be1c7d9e18e7032f8b320d9334b742ea4855e33214c95ded6252d45d29b"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FullHDFilmOrg.cs3",
       "internalName": "FullHDFilmOrg",
-      "status": "package_ok",
-      "bytes": 224679,
-      "sha256": "e36ec7c4d51d91461e437ebd760b329745df2df2eaa4b0448659b92792e70811"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FullHDFilmizlesene.cs3",
       "internalName": "FullHDFilmizlesene",
-      "status": "package_ok",
-      "bytes": 213555,
-      "sha256": "1fd6ba90d1ff2a9049dcfb1972e4d07f2f5d7617dcec1ffdbc82ac605aff8e97"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Fusionmovies.cs3",
       "internalName": "Fusionmovies",
-      "status": "package_ok",
-      "bytes": 211901,
-      "sha256": "f2a30e00c8f08c222a8ea93f7a0b118069f332b180b6ba18156b5e4027a36059"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Gamatotv.cs3",
       "internalName": "Gamatotv",
-      "status": "package_ok",
-      "bytes": 211360,
-      "sha256": "e2f5d1413297f6e5f2c56d333e24a48b07bf73557806f6e9922ccd9bd482f605"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/GoodMovie2.cs3",
       "internalName": "GoodMovie2",
-      "status": "package_ok",
-      "bytes": 204915,
-      "sha256": "4003dfd7eeffaff68f358bdb0b3b724cacc13bf7ced706d9f44a3168725b2c83"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDCehennemi.cs3",
       "internalName": "HDCehennemi",
-      "status": "package_ok",
-      "bytes": 211714,
-      "sha256": "79902f72a50036082f35f26cca8ad748e49cc69c7bf1a275f974d7f650142c89"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmCehennemi.cs3",
       "internalName": "HDFilmCehennemi",
-      "status": "package_ok",
-      "bytes": 288598,
-      "sha256": "bac87f65606dc28594499f1cbc8bcfdf93c3013b4955d13cb90490d3c7d693d9"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmCehennemi2.cs3",
       "internalName": "HDFilmCehennemi2",
-      "status": "package_ok",
-      "bytes": 232822,
-      "sha256": "7a2511cbc25ba5ebe2054398e05ccc855c28912c8cfbca12fef7e9d27eed363e"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmDelisi.cs3",
       "internalName": "HDFilmDelisi",
-      "status": "package_ok",
-      "bytes": 221814,
-      "sha256": "3cae33cb12ed17ff433240f6a99047a24c90ec424e84dddbea14db6023a33fc7"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmDiziIzle.cs3",
       "internalName": "HDFilmDiziIzle",
-      "status": "package_ok",
-      "bytes": 245015,
-      "sha256": "51144112371520dcc338c4c33b47dcaed7424568703fa872b46662aa7da77fc3"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmIzleseneNet.cs3",
       "internalName": "HDFilmIzleseneNet",
-      "status": "package_ok",
-      "bytes": 214129,
-      "sha256": "803f94277f7ac7238abb05bb7279c27e1e4a35bfc50bd7b5b325fed4996c76aa"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmizleBest.cs3",
       "internalName": "HDFilmizleBest",
-      "status": "package_ok",
-      "bytes": 222073,
-      "sha256": "054a3ef209fcc5dd9920b6f3c222f53d03d211c54461a1a8ccfdf8f24f02f99a"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmizlet.cs3",
       "internalName": "HDFilmizlet",
-      "status": "package_ok",
-      "bytes": 216157,
-      "sha256": "793969367045cb85f106e64c926b721c5307b0dd6ef10042b3e0f625a45df230"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDrezka.cs3",
       "internalName": "HDrezka",
-      "status": "package_ok",
-      "bytes": 207389,
-      "sha256": "2c93a922cb08227ec8e36f95dfb05a988fabc47685336a8ff8f7b5dde275e4b1"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/InatTV.cs3",
       "internalName": "InatTV",
-      "status": "package_ok",
-      "bytes": 293835,
-      "sha256": "98938301884f2b3a227f824160cbd140ee973b742dd53ce56cfd05765dc9d5bb"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Itasha.cs3",
       "internalName": "Itasha",
-      "status": "package_ok",
-      "bytes": 212373,
-      "sha256": "8e7980732877e957a316f34bae11bd735df79147eefda70ed42504d149396247"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Izle7.cs3",
       "internalName": "Izle7",
-      "status": "package_ok",
-      "bytes": 209424,
-      "sha256": "b2e7cf570c5cb7b6d64e31e5c9b186cb8ce866a33ebb1482f86230d81a175801"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/IzleFilm.cs3",
       "internalName": "IzleFilm",
-      "status": "package_ok",
-      "bytes": 206258,
-      "sha256": "1d2838b1a95405ab84e00de5434f213ae65c16361575e5f919f7d725ea82ea75"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/JetFilmizle.cs3",
       "internalName": "JetFilmizle",
-      "status": "package_ok",
-      "bytes": 229532,
-      "sha256": "9cb45150af523bcc54c3dae201f441a6a8e1f1596cf81389493d337d8c1b18d8"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Kaizoku.cs3",
       "internalName": "Kaizoku",
-      "status": "package_ok",
-      "bytes": 221872,
-      "sha256": "0b730d5754812400720ec72d4924d38d80c39e178ff78ca9f1b7c1f37dee6fb3"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/KanalD.cs3",
       "internalName": "KanalD",
-      "status": "package_ok",
-      "bytes": 212617,
-      "sha256": "b6bdc9f43041503d0547242f4e4d7ce2719077da60072105f70659fd92b14669"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Kodasusaka.cs3",
       "internalName": "Kodasusaka",
-      "status": "package_ok",
-      "bytes": 209284,
-      "sha256": "b101197517ed98d876683bc1a2443e995c5f612b35d3f31e4cf680863b9e70e2"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/KoreanTurk.cs3",
       "internalName": "KoreanTurk",
-      "status": "package_ok",
-      "bytes": 216223,
-      "sha256": "1b5f18e5eab18d9b079b54076491746ee57f3db801f841757cc885ecedf03962"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Koredizi.cs3",
       "internalName": "Koredizi",
-      "status": "package_ok",
-      "bytes": 209026,
-      "sha256": "ed6a0e4d6ffaeb25b93a708c117d62295b1530d169dd522e5367bdc308166f5f"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Kototv.cs3",
       "internalName": "Kototv",
-      "status": "package_ok",
-      "bytes": 207426,
-      "sha256": "ee99256228de240794f0abb8116767018bc09d5b0e6a9b75dee7e19bdd49edc6"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/KralFilmizle.cs3",
       "internalName": "KralFilmizle",
-      "status": "package_ok",
-      "bytes": 207964,
-      "sha256": "14bec0013d9ad737948f95265993cee5592fe85ebd6b394e79f9e2c6a53d9c31"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Kultfilmler.cs3",
       "internalName": "Kultfilmler",
-      "status": "package_ok",
-      "bytes": 213421,
-      "sha256": "ad70b34c950164e52efa2086faf058f248121e30da7cbb123dcf7f863c81bd7d"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/LiderFilm.cs3",
       "internalName": "LiderFilm",
-      "status": "package_ok",
-      "bytes": 219631,
-      "sha256": "a5539e0e7a3ccb2c17e5a67ecd858b59a55566a44bbf7767e6d5161c4e269d36"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/LookMovie.cs3",
       "internalName": "LookMovie",
-      "status": "package_ok",
-      "bytes": 216023,
-      "sha256": "7480aa31a44f585f73cb822e578220ee7cb01e5d39a3cbb3fd2ae920c32b3dca"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/LoveFilm.cs3",
       "internalName": "LoveFilm",
-      "status": "package_ok",
-      "bytes": 221077,
-      "sha256": "c52e856b924d9c49bb7301cb739d2e78fb969fe49212947abd2706e031a48195"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Meoo.cs3",
       "internalName": "Meoo",
-      "status": "package_ok",
-      "bytes": 211966,
-      "sha256": "8f7aac21c33fbd32ca6f54fa044aca16ac8ec9fda0b95494550649a9c704da52"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/MiniDiziIzle.cs3",
       "internalName": "MiniDiziIzle",
-      "status": "package_ok",
-      "bytes": 210271,
-      "sha256": "05facfa1f1db57b5fc486bae4136359e47f5e34186279f45cd476d36d33c44d8"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/MinikaCocuk.cs3",
       "internalName": "MinikaCocuk",
-      "status": "package_ok",
-      "bytes": 209393,
-      "sha256": "16e22c382b875f45c7214ea0b58ae3026a10863f26d11459503822577607107f"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/MinikaGO.cs3",
       "internalName": "MinikaGO",
-      "status": "package_ok",
-      "bytes": 205658,
-      "sha256": "52faae18c8c8ede87cc0209665a8bdf89653baf4f142ef0e4f2c5a7eeccce279"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/MonosChinos.cs3",
       "internalName": "MonosChinos",
-      "status": "package_ok",
-      "bytes": 209462,
-      "sha256": "35889d0ac80a46cd56bece040e72ff45c3c894a731c9fb1eff7396d8fde324e8"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/MotPhim.cs3",
       "internalName": "MotPhim",
-      "status": "package_ok",
-      "bytes": 209103,
-      "sha256": "08d29ea7877ddd0a412761216949d5537ff23352ce29db1c40574c9dbe761800"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Motchillyy.cs3",
       "internalName": "Motchillyy",
-      "status": "package_ok",
-      "bytes": 208669,
-      "sha256": "da22494ed517a0ad4ad3d94bf4f0c755c1ef82f9b0595365bdae6f292b6bd1a3"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Movi47.cs3",
       "internalName": "Movi47",
-      "status": "package_ok",
-      "bytes": 218962,
-      "sha256": "62e9c081f5d5697b8be36c72ce654cf3f153a1870a4e24cfe5aa83c1c6aef539"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Movie089.cs3",
       "internalName": "Movie089",
-      "status": "package_ok",
-      "bytes": 208037,
-      "sha256": "c705fedf3e4a1b058ef29f016c19c40dc2f0f5df5de9f054e868481b2865bb33"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Movie4.cs3",
       "internalName": "Movie4",
-      "status": "package_ok",
-      "bytes": 215476,
-      "sha256": "ea3637e4f41ea3c99352af71c209fb88d6c21103e4c2e2d9ba28844f03b03657"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Moviesjoy.cs3",
       "internalName": "Moviesjoy",
-      "status": "package_ok",
-      "bytes": 215069,
-      "sha256": "67e694638ed39b96060935e1a090a60cd0517ad209a8edc42094854526760813"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/NetFilmizle.cs3",
       "internalName": "NetFilmizle",
-      "status": "package_ok",
-      "bytes": 218169,
-      "sha256": "769393d1735f3b2b937574b9e0be4a7f7b2ca1a91b8536a1021a0b0534f7d460"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/NowTV.cs3",
       "internalName": "NowTV",
-      "status": "package_ok",
-      "bytes": 210776,
-      "sha256": "855744fe05604de4889c67e7279d20ada137d126234f5b33a20c1e16c2142a02"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Onepacetr.cs3",
       "internalName": "Onepacetr",
-      "status": "package_ok",
-      "bytes": 208856,
-      "sha256": "9c8f0fe832ce5611284a56311beb1eb477e1137483d386e10cfe135695a47f9d"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/OnlineDizi.cs3",
       "internalName": "OnlineDizi",
-      "status": "package_ok",
-      "bytes": 217874,
-      "sha256": "7def658ed8ab649912468f8a10bc0c44dada40c3d40a95fabbc06274879e84e7"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/OnlineFilmizle.cs3",
       "internalName": "OnlineFilmizle",
-      "status": "package_ok",
-      "bytes": 204554,
-      "sha256": "47cb6915ba0f45a14a7e7dd942ecc2803ad8c65814d684970ef4e919784f17f1"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/OpenAnime.cs3",
       "internalName": "OpenAnime",
-      "status": "package_ok",
-      "bytes": 221623,
-      "sha256": "f7a5a69bd0b1cde6b773c5c3e670fcb321c5d4521d98248a522f061e5bdfaeb3"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Pelisflix.cs3",
       "internalName": "Pelisflix",
-      "status": "package_ok",
-      "bytes": 210808,
-      "sha256": "6c04cbe6e88d4caf77bc7259f6b96ac4c3d851ea861c7ee17f5407f8f60da87d"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Pinoymoviehubs.cs3",
       "internalName": "Pinoymoviehubs",
-      "status": "package_ok",
-      "bytes": 209085,
-      "sha256": "1f1788b28b6bd83d0187279951d80591d112db09dd66cd43852d2d407ea724a4"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Pinoymoviepedia.cs3",
       "internalName": "Pinoymoviepedia",
-      "status": "package_ok",
-      "bytes": 206307,
-      "sha256": "28a747f9015e4e862ce702e8e0fab3c040b8a5bbedc23f58f3675f9cfcb27323"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Pressplayz.cs3",
       "internalName": "Pressplayz",
-      "status": "package_ok",
-      "bytes": 213214,
-      "sha256": "93b547e1f8e2919fc314b8498f1fa109a3e81b48e7bf19b9e8fa29f30162984a"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/PuhuTV.cs3",
       "internalName": "PuhuTV",
-      "status": "package_ok",
-      "bytes": 213190,
-      "sha256": "29d99ec8d8f1037a24249bf125e685542796cb5d24207266b206ecf33b359fac"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Rectv.cs3",
       "internalName": "Rectv",
-      "status": "package_ok",
-      "bytes": 221893,
-      "sha256": "f6ca575938b37e6d4deace06f0a6375894b11ca26b74fdaf4558d25bca4336b8"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Retroflix.cs3",
       "internalName": "Retroflix",
-      "status": "package_ok",
-      "bytes": 205537,
-      "sha256": "ea6b6e55082b31a625beec7735f54bc1f7bc9a5d3eef57d6275dada65ce6c503"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/RoketDizi.cs3",
       "internalName": "RoketDizi",
-      "status": "package_ok",
-      "bytes": 224347,
-      "sha256": "8c7a6668530c9b6720f19b68ec91fd289937b8e3af2bded142d3da58fb3fc543"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/RoketFilm.cs3",
       "internalName": "RoketFilm",
-      "status": "package_ok",
-      "bytes": 214305,
-      "sha256": "26a233ea83b6bbfd77668009e06fedc2534e983925195295c38aad6b55ce77a5"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Samehadaku.cs3",
       "internalName": "Samehadaku",
-      "status": "package_ok",
-      "bytes": 209251,
-      "sha256": "40ab2a931dd95d595f90c2477831849864d6368c14e320cf286ed798d0ce826c"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SeiCode.cs3",
       "internalName": "SeiCode",
-      "status": "package_ok",
-      "bytes": 210621,
-      "sha256": "b7834b39300325fd13f401e610d286cffe03e10138f18384e9eb71398ce89c40"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SelcukFlix.cs3",
       "internalName": "SelcukFlix",
-      "status": "package_ok",
-      "bytes": 231852,
-      "sha256": "94b293ab01d3706ee986ce54e5e820c59be023109e8933c08dc01d0618b7a920"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Seriesdays.cs3",
       "internalName": "Seriesdays",
-      "status": "package_ok",
-      "bytes": 208392,
-      "sha256": "185eff63aaaf6d5433f77775502d99ff5166dc61b3b1843c29289669039d4b9d"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SetFilmIzle.cs3",
       "internalName": "SetFilmIzle",
-      "status": "package_ok",
-      "bytes": 216604,
-      "sha256": "9f0584f3f9fb248545ba2ec1cb15340a750c4bb55cc8b9c97d3d1e22d4473562"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Sezonlukdizi.cs3",
       "internalName": "Sezonlukdizi",
-      "status": "package_ok",
-      "bytes": 229860,
-      "sha256": "92c71e68e33a24e7683cc1d4b8f5d882ecba7c78588277713162df2ddc08f94b"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Shonen.cs3",
       "internalName": "Shonen",
-      "status": "package_ok",
-      "bytes": 209181,
-      "sha256": "c3bd1d050345e271e08ce04110b22aa5200677539911c3e459d3d30874ad80d0"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Shortizle.cs3",
       "internalName": "Shortizle",
-      "status": "package_ok",
-      "bytes": 210344,
-      "sha256": "c4be4c94dec384fbf3410cbde0bc282c9ded3deeb7a97aa5893dc665d96d3b44"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/ShowTV.cs3",
       "internalName": "ShowTV",
-      "status": "package_ok",
-      "bytes": 205608,
-      "sha256": "6b4b660b40bab28bf1008e30a94a327513d1e7b5bafe07dcfed19ab58f322eca"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Silverscrin.cs3",
       "internalName": "Silverscrin",
-      "status": "package_ok",
-      "bytes": 206309,
-      "sha256": "8bbdde61ac02e019b029f0185294e93eb1513b1fa584b4d4091b33cb013a3796"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Sinecini.cs3",
       "internalName": "Sinecini",
-      "status": "package_ok",
-      "bytes": 224475,
-      "sha256": "fa559d1a7d1d78be36272c084b3b206727fd3806f2dc6778f00d0ced9e7be0ef"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SinemaCX.cs3",
       "internalName": "SinemaCX",
-      "status": "package_ok",
-      "bytes": 211413,
-      "sha256": "f1a02c5cfd64c0bafa0621ab22c4a939057f6c3c152d0758ac9e25fc0c3f1582"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SinemaIzle.cs3",
       "internalName": "SinemaIzle",
-      "status": "package_ok",
-      "bytes": 220609,
-      "sha256": "e7d00b8be210252015c7a838d3ac333662a63e5fdfbaaa240c7aa6c31624083f"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Sinemakolik.cs3",
       "internalName": "Sinemakolik",
-      "status": "package_ok",
-      "bytes": 210101,
-      "sha256": "b3fe51e42f0fadd974f9a4c3b4c010532f743e7fe2093592f6c3fbf841181f1d"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Sinemetrik.cs3",
       "internalName": "Sinemetrik",
-      "status": "package_ok",
-      "bytes": 230116,
-      "sha256": "b7b1054c3ceb0bb79fae9deec304214514f420b67555977a30f69c922ea116b3"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Sinezy.cs3",
       "internalName": "Sinezy",
-      "status": "package_ok",
-      "bytes": 213617,
-      "sha256": "aa89ed9e2bd2da1ff0581503dbf4f66ae5d85905dea52a68c3154c37be3573d7"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SonAnime.cs3",
       "internalName": "SonAnime",
-      "status": "package_ok",
-      "bytes": 218975,
-      "sha256": "9fe513825e3d9efdbfa7640bb428f66b0c11e77fe784812b6f9abda0d6b626aa"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/StarTV.cs3",
       "internalName": "StarTV",
-      "status": "package_ok",
-      "bytes": 207938,
-      "sha256": "d468ea811ea0e1334ba8d98231b0d3083a7f8a0caf90fc8e7b02ac54bfeefb4a"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/StreamImdb.cs3",
       "internalName": "StreamImdb",
-      "status": "package_ok",
-      "bytes": 237764,
-      "sha256": "8c89f549db56df08a0f57d0ac6ed917fe6ac3ac264052760611c566a3c39018e"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Streamingunity.cs3",
       "internalName": "Streamingunity",
-      "status": "package_ok",
-      "bytes": 215298,
-      "sha256": "89e4e8ccd176965958e81b5b4b31217494286642ada8c46ea4d561dd0579d307"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Supercartoons.cs3",
       "internalName": "Supercartoons",
-      "status": "package_ok",
-      "bytes": 206824,
-      "sha256": "14c83464e61ebafca8f9b10ce844337b9de3080e3610524f4569e570aa950485"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Superfilmizle.cs3",
       "internalName": "Superfilmizle",
-      "status": "package_ok",
-      "bytes": 211808,
-      "sha256": "fd2f825d33a2d87606add4d0232343f634d5dd925f37d5067bea328fbf488ce9"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TLCtr.cs3",
       "internalName": "TLCtr",
-      "status": "package_ok",
-      "bytes": 213273,
-      "sha256": "ed99f243196031e54e815782fb94e0296fc0a0cf2020257a910f5344a56d27e4"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TRT1.cs3",
       "internalName": "TRT1",
-      "status": "package_ok",
-      "bytes": 218314,
-      "sha256": "5578a61c9e81a1a9c4519f7b30f6dc9f569f791c0ac7f6046dc0acd8b00cf463"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TV2.cs3",
       "internalName": "TV2",
-      "status": "package_ok",
-      "bytes": 210256,
-      "sha256": "ece76c854abee0bc5d009536519aba598d5fe410419bec3da0248d44cffbb8bf"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TV8.cs3",
       "internalName": "TV8",
-      "status": "package_ok",
-      "bytes": 206926,
-      "sha256": "25a684b261770ee41b1c35396fe7a4b1d2ddb9d2c359b12d264b9692764a3d8f"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Thugtv.cs3",
       "internalName": "Thugtv",
-      "status": "package_ok",
-      "bytes": 214488,
-      "sha256": "a1bb67066c99783201500ad8fb05d10f09e10feda93fd2ee5b9819e274216865"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Toruko.cs3",
       "internalName": "Toruko",
-      "status": "package_ok",
-      "bytes": 213663,
-      "sha256": "ac97cd20bfce5b73f43f35644c9fae349e2a67fbce0b9b3226f749c3b5007e87"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TrDiziIzle.cs3",
       "internalName": "TrDiziIzle",
-      "status": "package_ok",
-      "bytes": 214905,
-      "sha256": "8f4864aada900c1fa6971ca35b948bba70bbfc5360baf7cee2eebd4d23689e01"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TurkAnimeTV.cs3",
       "internalName": "TurkAnimeTV",
-      "status": "package_ok",
-      "bytes": 217504,
-      "sha256": "601659e3573e16b5317ed3a72d7c28a6d81cfccd52cb7d5b95ba1448b1c28ad2"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Turkanimelist.cs3",
       "internalName": "Turkanimelist",
-      "status": "package_ok",
-      "bytes": 213244,
-      "sha256": "49737cb8c4eb9ca02a145fe6eb5c65236e0757a917e5f8fd76b2ce4b989ac7f1"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TurkceCizgiFilmArsivi.cs3",
       "internalName": "TurkceCizgiFilmArsivi",
-      "status": "package_ok",
-      "bytes": 220014,
-      "sha256": "6f48f29410e8c3344acef5d380a837db7523f61385518a5ab034034f8f178b8e"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TurkceDizi.cs3",
       "internalName": "TurkceDizi",
-      "status": "package_ok",
-      "bytes": 226749,
-      "sha256": "d3f67508216a8adad5da65dfd769338b05d1104331cdcd3707b7a52e5bd92889"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TurkceFilmIzleHD.cs3",
       "internalName": "TurkceFilmIzleHD",
-      "status": "package_ok",
-      "bytes": 206137,
-      "sha256": "32330c001000720a5ca85a35ae5f5a429d27c47dab9d6b72ab8ba53639c868f4"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TvDiziler.cs3",
       "internalName": "TvDiziler",
-      "status": "package_ok",
-      "bytes": 214740,
-      "sha256": "0530e8713f3ac9d1e1db1c095f0d9691aff4e388ee7d344964775051b899357e"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/UltraFilmizle.cs3",
       "internalName": "UltraFilmizle",
-      "status": "package_ok",
-      "bytes": 214114,
-      "sha256": "e9909f2fe6e14b344098b8ca3001c2760aea1510bc2bb7d51d71a29713c236dc"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/VenusFilmizle.cs3",
       "internalName": "VenusFilmizle",
-      "status": "package_ok",
-      "bytes": 215401,
-      "sha256": "182f56db2c626a213900a4e424144a81bf3ba4b4e85b25350b53fc0e162c3139"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Vezifilmehd.cs3",
       "internalName": "Vezifilmehd",
-      "status": "package_ok",
-      "bytes": 213683,
-      "sha256": "33c5bc69d861bb2215bfb85b5069ab07afdca357c375cf25058bfc9cba20936a"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Veziseriale.cs3",
       "internalName": "Veziseriale",
-      "status": "package_ok",
-      "bytes": 212283,
-      "sha256": "750ad9788a8ef7d72fb4870beebb1d7df4a846aad7c41e2d399d4fa1ef66c188"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Watchdocumentaries.cs3",
       "internalName": "Watchdocumentaries",
-      "status": "package_ok",
-      "bytes": 206565,
-      "sha256": "8947f8f6d2ad00caba1de996277753a53b3f1fc83f8781f5ffe61537ab19e860"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/WebFilmizle.cs3",
       "internalName": "WebFilmizle",
-      "status": "package_ok",
-      "bytes": 213201,
-      "sha256": "84a126c28d78db9b372300d00504c2a7071120fc1853ef5343047969f34e6e12"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/WebdramaTurkey2.cs3",
       "internalName": "WebdramaTurkey2",
-      "status": "package_ok",
-      "bytes": 229278,
-      "sha256": "8d039bffab51e929446ca61027261998c42e6be8755f9dc12ff7bb5f99d6fc18"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Weboo.cs3",
       "internalName": "Weboo",
-      "status": "package_ok",
-      "bytes": 219474,
-      "sha256": "83c45fb2e1231ae3c207328f17612725e6522fb8d7cbe982042e96659c37b40d"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/WebteIzle.cs3",
       "internalName": "WebteIzle",
-      "status": "package_ok",
-      "bytes": 217931,
-      "sha256": "44dadf8e5c9dfdd1b51358b24e3b3a322eba4f45ff159b78515ae5e78260689a"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/WedoTv.cs3",
       "internalName": "WedoTv",
-      "status": "package_ok",
-      "bytes": 210131,
-      "sha256": "61b0d0302f1ab3b11578debd780d93d8deaf5302e9ea777958ada92ce0113777"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Wiflix.cs3",
       "internalName": "Wiflix",
-      "status": "package_ok",
-      "bytes": 207320,
-      "sha256": "f9ef0e2dc4fd541e9f0fb515d3f1a37e0888023328b7ac3f3308c03b55bf56b1"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Yabancidizi.cs3",
       "internalName": "Yabancidizi",
-      "status": "package_ok",
-      "bytes": 230821,
-      "sha256": "3f3c6a6658530b676c8f3e56c8313fc2ba009f994d61549bdbc5450f77af0394"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/YeniKaynak.cs3",
       "internalName": "YeniKaynak",
-      "status": "package_ok",
-      "bytes": 213015,
-      "sha256": "445e023eb637e4ecfc838ac9c7818fae39574d8b9af6697fee46e793e5caf275"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/YerliDiziler.cs3",
       "internalName": "YerliDiziler",
-      "status": "package_ok",
-      "bytes": 220155,
-      "sha256": "a937c168671894012bf9cb4af08e1b3191d03c71379cf87f1249945a374a66dd"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/YesilCamTv.cs3",
       "internalName": "YesilCamTv",
-      "status": "package_ok",
-      "bytes": 216982,
-      "sha256": "532ee90e820853a28b77dae67c83625a4d644a838d9be1324c4927343932afdc"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/YouTubeDiziFilm.cs3",
       "internalName": "YouTubeDiziFilm",
-      "status": "package_ok",
-      "bytes": 226038,
-      "sha256": "5ba47bf145846b28283c9f6bebc90ff9ef91e18716de2e5f8f28742a5dc78e3d"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Youplex.cs3",
       "internalName": "Youplex",
-      "status": "package_ok",
-      "bytes": 219620,
-      "sha256": "7982f0061e7b3280d26f0a234b2e8942cd0565dccb90e765da538aabb2ec1938"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Zetflix.cs3",
       "internalName": "Zetflix",
-      "status": "package_ok",
-      "bytes": 209319,
-      "sha256": "6439b8f5d94758d4d8c4a4e77fa12e73346fbd3d27fe4ae721cd291190a97918"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/ZipFilmizle.cs3",
       "internalName": "ZipFilmizle",
-      "status": "package_ok",
-      "bytes": 213818,
-      "sha256": "9ee4ecd549a050d1e24380cdd5f7a62c5232a97805f7af586478acde6c999ce2"
+      "status": "package_failed",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/DramaDizilerim.cs3?v=768bc901ccf9",
@@ -10273,11 +10145,11 @@
       "sha256": "fc9af0367ee880cc60d73a297ac65fb049f61a04e4b8bb8c3baf4e721c577388"
     },
     {
-      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v119.cs3",
+      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v120.cs3",
       "internalName": "BOAT",
       "status": "package_ok",
       "bytes": 749664,
-      "sha256": "81f9f72e25f6fa8abb7954090e1ad91bf64f3d1296a93b83bb7177ecbfbce387"
+      "sha256": "c9bf940ffb5c72835251d135a4e963ee8e1b1595875b67e2b63ced897731fc3a"
     },
     {
       "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineJoy_v11.cs3",
@@ -10287,11 +10159,11 @@
       "sha256": "0bfaa4ac1ed8422d4fa23a1459c897617f92bbd5160d359cb9862a16f0c497d7"
     },
     {
-      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v617.cs3",
+      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v618.cs3",
       "internalName": "CineStream",
       "status": "package_ok",
       "bytes": 787763,
-      "sha256": "4649ad181c95f297e095c4919097e32c62f4e11ba563afe10401f2e3bdd803c8"
+      "sha256": "59c9ddef30e0dbf3866108c87052f68206be2507f6a4490ac015f850e8847b4d"
     },
     {
       "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CizgiMax_v20.cs3",
@@ -10557,7 +10429,7 @@
       "internalName": "rectv-bc",
       "status": "package_ok",
       "bytes": 61791,
-      "sha256": "115f49bb665f7f8a41c31711709429414ec8a02ce0f284ccc3fa6dc09c671cde"
+      "sha256": "ce9433704c02516f5c740d13c60fad68860bbb26f98daa6cfa239de75f2a1f1a"
     },
     {
       "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/SelcukFlix_v4.cs3",
@@ -12600,13 +12472,13 @@
   "healthySources": 59,
   "turkishPlugins": 389,
   "globalPlugins": 990,
-  "duplicatesRemoved": 817,
-  "turkishDuplicatesRemoved": 660,
+  "duplicatesRemoved": 689,
+  "turkishDuplicatesRemoved": 543,
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
       "priority": 0,
-      "checkedAt": "2026-12-24T13:10:50.317911+00:00",
+      "checkedAt": "2026-12-24T18:58:26.359199+00:00",
       "name": "MRC - CloudStream Türkçe Eklenti Deposu",
       "status": "metadata_ok",
       "count": 70,
@@ -12617,7 +12489,7 @@
     {
       "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/main/repo.json",
       "priority": 1,
-      "checkedAt": "2026-12-24T13:10:50.318212+00:00",
+      "checkedAt": "2026-12-24T18:58:26.359565+00:00",
       "name": "Oygy8b5F Cloudstream Repo",
       "status": "metadata_ok",
       "count": 13,
@@ -12628,7 +12500,7 @@
     {
       "url": "https://raw.githubusercontent.com/maarrem/cs-Kekik/master/repo.json",
       "priority": 2,
-      "checkedAt": "2026-12-24T13:10:50.318482+00:00",
+      "checkedAt": "2026-12-24T18:58:26.359968+00:00",
       "name": "Turkish Providers Repository | @KekikAkademi",
       "status": "metadata_ok",
       "count": 42,
@@ -12639,7 +12511,7 @@
     {
       "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
       "priority": 3,
-      "checkedAt": "2026-12-24T13:10:50.318737+00:00",
+      "checkedAt": "2026-12-24T18:58:26.360345+00:00",
       "name": "Nikyokki",
       "status": "metadata_ok",
       "count": 50,
@@ -12650,7 +12522,7 @@
     {
       "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/master/repo.json",
       "priority": 4,
-      "checkedAt": "2026-12-24T13:10:50.319086+00:00",
+      "checkedAt": "2026-12-24T18:58:26.360823+00:00",
       "name": "Turkish Providers Repository | @feroxxcs",
       "listErrors": [
         {
@@ -12664,21 +12536,21 @@
     {
       "url": "https://raw.githubusercontent.com/sarapcanagii/Pitipitii/master/repo.json",
       "priority": 5,
-      "checkedAt": "2026-12-24T13:10:50.319471+00:00",
+      "checkedAt": "2026-12-24T18:58:26.362323+00:00",
       "status": "unavailable",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/master/repo.json",
       "priority": 6,
-      "checkedAt": "2026-12-24T13:10:50.319759+00:00",
+      "checkedAt": "2026-12-24T18:58:26.364023+00:00",
       "status": "unavailable",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json",
       "priority": 7,
-      "checkedAt": "2026-12-24T13:10:50.320091+00:00",
+      "checkedAt": "2026-12-24T18:58:26.364417+00:00",
       "name": "Cloudstream providers repository",
       "status": "metadata_ok",
       "count": 5,
@@ -12689,7 +12561,7 @@
     {
       "url": "https://raw.githubusercontent.com/Gian-Fr/ItalianProvider/builds/repo.json",
       "priority": 10,
-      "checkedAt": "2026-12-24T13:10:50.320529+00:00",
+      "checkedAt": "2026-12-24T18:58:26.365040+00:00",
       "name": "Italian providers repository",
       "status": "metadata_ok",
       "count": 2,
@@ -12700,7 +12572,7 @@
     {
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/master/repo.json",
       "priority": 11,
-      "checkedAt": "2026-12-24T13:10:50.321505+00:00",
+      "checkedAt": "2026-12-24T18:58:26.365598+00:00",
       "name": "CakesTwix Providers Repository Codeberg",
       "status": "metadata_ok",
       "count": 21,
@@ -12711,7 +12583,7 @@
     {
       "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CS.json",
       "priority": 13,
-      "checkedAt": "2026-12-24T13:10:50.432703+00:00",
+      "checkedAt": "2026-12-24T18:58:26.443899+00:00",
       "name": "Megix Repo(Hindi & English)",
       "status": "metadata_ok",
       "count": 5,
@@ -12722,7 +12594,7 @@
     {
       "url": "https://git.disroot.org/ayza/FStream/raw/branch/main/repo.json",
       "priority": 14,
-      "checkedAt": "2026-12-24T13:10:50.472435+00:00",
+      "checkedAt": "2026-12-24T18:58:26.452496+00:00",
       "status": "unavailable",
       "error": "Expecting value: line 1 column 1 (char 0)",
       "cached": true,
@@ -12732,7 +12604,7 @@
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
       "priority": 15,
-      "checkedAt": "2026-12-24T13:10:50.496949+00:00",
+      "checkedAt": "2026-12-24T18:58:26.476707+00:00",
       "name": "Phisher Repo",
       "status": "metadata_ok",
       "count": 101,
@@ -12743,7 +12615,7 @@
     {
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
       "priority": 16,
-      "checkedAt": "2026-12-24T13:10:50.522618+00:00",
+      "checkedAt": "2026-12-24T18:58:26.492780+00:00",
       "name": "CNC Repo(All Language)",
       "status": "metadata_ok",
       "count": 49,
@@ -12754,7 +12626,7 @@
     {
       "url": "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/master/repo.json",
       "priority": 17,
-      "checkedAt": "2026-12-24T13:10:50.537559+00:00",
+      "checkedAt": "2026-12-24T18:58:26.516622+00:00",
       "name": "Luna712's CloudStream extension repository",
       "status": "metadata_ok",
       "count": 1,
@@ -12765,7 +12637,7 @@
     {
       "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
       "priority": 18,
-      "checkedAt": "2026-12-24T13:10:50.552035+00:00",
+      "checkedAt": "2026-12-24T18:58:26.533207+00:00",
       "name": "Redowan's BDIX repository",
       "status": "metadata_ok",
       "count": 11,
@@ -12776,7 +12648,7 @@
     {
       "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
       "priority": 19,
-      "checkedAt": "2026-12-24T13:10:50.606428+00:00",
+      "checkedAt": "2026-12-24T18:58:26.552801+00:00",
       "name": "3rabi عربي",
       "status": "metadata_ok",
       "count": 44,
@@ -12787,7 +12659,7 @@
     {
       "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/refs/heads/builds/repo.json",
       "priority": 20,
-      "checkedAt": "2026-12-24T13:10:50.650664+00:00",
+      "checkedAt": "2026-12-24T18:58:26.581735+00:00",
       "name": "doGior's Had Enough",
       "status": "metadata_ok",
       "count": 13,
@@ -12798,7 +12670,7 @@
     {
       "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json",
       "priority": 21,
-      "checkedAt": "2026-12-24T13:10:50.653461+00:00",
+      "checkedAt": "2026-12-24T18:58:26.597607+00:00",
       "name": "DieGon Repository",
       "status": "metadata_ok",
       "count": 22,
@@ -12809,7 +12681,7 @@
     {
       "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
       "priority": 22,
-      "checkedAt": "2026-12-24T13:10:50.725551+00:00",
+      "checkedAt": "2026-12-24T18:58:26.635081+00:00",
       "name": "Vietnamese Extension",
       "status": "metadata_ok",
       "count": 7,
@@ -12820,7 +12692,7 @@
     {
       "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json",
       "priority": 23,
-      "checkedAt": "2026-12-24T13:10:50.727657+00:00",
+      "checkedAt": "2026-12-24T18:58:26.649493+00:00",
       "name": "German providers repository",
       "status": "metadata_ok",
       "count": 25,
@@ -12831,7 +12703,7 @@
     {
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/repo.json",
       "priority": 24,
-      "checkedAt": "2026-12-24T13:10:50.781938+00:00",
+      "checkedAt": "2026-12-24T18:58:26.665029+00:00",
       "name": "Indostream Repo",
       "status": "metadata_ok",
       "count": 27,
@@ -12842,7 +12714,7 @@
     {
       "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json",
       "priority": 25,
-      "checkedAt": "2026-12-24T13:10:50.791745+00:00",
+      "checkedAt": "2026-12-24T18:58:26.677288+00:00",
       "name": "saimuel repo",
       "status": "metadata_ok",
       "count": 10,
@@ -12853,7 +12725,7 @@
     {
       "url": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
       "priority": 26,
-      "checkedAt": "2026-12-24T13:10:50.792618+00:00",
+      "checkedAt": "2026-12-24T18:58:26.718128+00:00",
       "name": "cs-karma",
       "status": "metadata_ok",
       "count": 34,
@@ -12864,7 +12736,7 @@
     {
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
       "priority": 27,
-      "checkedAt": "2026-12-24T13:10:50.852029+00:00",
+      "checkedAt": "2026-12-24T18:58:26.753010+00:00",
       "name": "Storm-ext Fork by redblacker8",
       "status": "metadata_ok",
       "count": 36,
@@ -12875,7 +12747,7 @@
     {
       "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/builds/repo.json",
       "priority": 28,
-      "checkedAt": "2026-12-24T13:10:50.958174+00:00",
+      "checkedAt": "2026-12-24T18:58:26.760377+00:00",
       "name": "Cinephile",
       "status": "metadata_ok",
       "count": 5,
@@ -12886,7 +12758,7 @@
     {
       "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/repo.json",
       "priority": 29,
-      "checkedAt": "2026-12-24T13:10:50.980137+00:00",
+      "checkedAt": "2026-12-24T18:58:26.770401+00:00",
       "name": "Cartoony Repo",
       "status": "metadata_ok",
       "count": 12,
@@ -12897,7 +12769,7 @@
     {
       "url": "https://raw.githubusercontent.com/Reflex755/ReflexRepo/refs/heads/builds/repo.json",
       "priority": 30,
-      "checkedAt": "2026-12-24T13:10:50.989202+00:00",
+      "checkedAt": "2026-12-24T18:58:26.810672+00:00",
       "name": "Reflex Repo",
       "status": "metadata_ok",
       "count": 2,
@@ -12908,7 +12780,7 @@
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
       "priority": 31,
-      "checkedAt": "2026-12-24T13:10:51.066963+00:00",
+      "checkedAt": "2026-12-24T18:58:26.827816+00:00",
       "name": "raghav repo",
       "status": "metadata_ok",
       "count": 40,
@@ -12919,7 +12791,7 @@
     {
       "url": "https://raw.githubusercontent.com/mouradchaouche/cloudstream-frenchrepo/main/repo.json",
       "priority": 32,
-      "checkedAt": "2026-12-24T13:10:51.096258+00:00",
+      "checkedAt": "2026-12-24T18:58:26.835047+00:00",
       "name": "AMSC French",
       "status": "metadata_ok",
       "count": 7,
@@ -12930,7 +12802,7 @@
     {
       "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
       "priority": 33,
-      "checkedAt": "2026-12-24T13:10:51.106098+00:00",
+      "checkedAt": "2026-12-24T18:58:26.868676+00:00",
       "name": "French providers repository",
       "status": "metadata_ok",
       "count": 5,
@@ -12941,7 +12813,7 @@
     {
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
       "priority": 34,
-      "checkedAt": "2026-12-24T13:10:51.163990+00:00",
+      "checkedAt": "2026-12-24T18:58:26.898886+00:00",
       "name": "AllForU",
       "status": "metadata_ok",
       "count": 50,
@@ -12952,7 +12824,7 @@
     {
       "url": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/repo.json",
       "priority": 36,
-      "checkedAt": "2026-12-24T13:10:51.179061+00:00",
+      "checkedAt": "2026-12-24T18:58:26.919382+00:00",
       "name": "FLUMMOX Repo",
       "status": "metadata_ok",
       "count": 2,
@@ -12963,7 +12835,7 @@
     {
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "priority": 37,
-      "checkedAt": "2026-12-24T13:10:51.231014+00:00",
+      "checkedAt": "2026-12-24T18:58:26.928448+00:00",
       "name": "Desi Repo",
       "status": "metadata_ok",
       "count": 43,
@@ -12974,7 +12846,7 @@
     {
       "url": "https://cs.eclipsia.dpdns.org/repo.json",
       "priority": 38,
-      "checkedAt": "2026-12-24T13:10:51.232373+00:00",
+      "checkedAt": "2026-12-24T18:58:26.944918+00:00",
       "name": "Eclipsia",
       "status": "metadata_ok",
       "count": 5,
@@ -12985,7 +12857,7 @@
     {
       "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
       "priority": 39,
-      "checkedAt": "2026-12-24T13:10:51.282120+00:00",
+      "checkedAt": "2026-12-24T18:58:26.955054+00:00",
       "name": "aslafy-z CloudStream plugins - Stable",
       "status": "metadata_ok",
       "count": 8,
@@ -12996,7 +12868,7 @@
     {
       "url": "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/repo.json",
       "priority": 40,
-      "checkedAt": "2026-12-24T13:10:51.293402+00:00",
+      "checkedAt": "2026-12-24T18:58:26.970674+00:00",
       "name": "SM-ARB",
       "status": "metadata_ok",
       "count": 7,
@@ -13007,7 +12879,7 @@
     {
       "url": "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json",
       "priority": 41,
-      "checkedAt": "2026-12-24T13:10:51.334950+00:00",
+      "checkedAt": "2026-12-24T18:58:27.049281+00:00",
       "name": "Indflix",
       "status": "metadata_ok",
       "count": 2,
@@ -13018,7 +12890,7 @@
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
       "priority": 42,
-      "checkedAt": "2026-12-24T13:10:51.386493+00:00",
+      "checkedAt": "2026-12-24T18:58:27.054694+00:00",
       "name": "BigBullApp",
       "status": "metadata_ok",
       "count": 216,
@@ -13029,7 +12901,7 @@
     {
       "url": "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/master/repo.json",
       "priority": 43,
-      "checkedAt": "2026-12-24T13:10:51.432170+00:00",
+      "checkedAt": "2026-12-24T18:58:27.082152+00:00",
       "name": "🇧🇩 Mamun015 BDIX Repository",
       "status": "metadata_ok",
       "count": 6,
@@ -13040,7 +12912,7 @@
     {
       "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json",
       "priority": 44,
-      "checkedAt": "2026-12-24T13:10:51.454304+00:00",
+      "checkedAt": "2026-12-24T18:58:27.164131+00:00",
       "name": "PlavioHD",
       "status": "metadata_ok",
       "count": 46,
@@ -13051,7 +12923,7 @@
     {
       "url": "https://raw.githubusercontent.com/sealinwater/north/builds/repo.json",
       "priority": 45,
-      "checkedAt": "2026-12-24T13:10:51.482587+00:00",
+      "checkedAt": "2026-12-24T18:58:27.166767+00:00",
       "name": "North",
       "status": "metadata_ok",
       "count": 1,
@@ -13062,7 +12934,7 @@
     {
       "url": "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/repo.json",
       "priority": 46,
-      "checkedAt": "2026-12-24T13:10:51.527330+00:00",
+      "checkedAt": "2026-12-24T18:58:27.167074+00:00",
       "name": "AnimesFHD",
       "status": "metadata_ok",
       "count": 1,
@@ -13073,7 +12945,7 @@
     {
       "url": "https://repo.bigbullapp.com/repo.json",
       "priority": 47,
-      "checkedAt": "2026-12-24T13:10:51.573723+00:00",
+      "checkedAt": "2026-12-24T18:58:27.194713+00:00",
       "name": "BigBullApp",
       "status": "metadata_ok",
       "count": 216,
@@ -13084,7 +12956,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
       "priority": 48,
-      "checkedAt": "2026-12-24T13:10:51.600004+00:00",
+      "checkedAt": "2026-12-24T18:58:27.210256+00:00",
       "name": "WioDrama",
       "status": "metadata_ok",
       "count": 20,
@@ -13095,7 +12967,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json",
       "priority": 49,
-      "checkedAt": "2026-12-24T13:10:51.607217+00:00",
+      "checkedAt": "2026-12-24T18:58:27.212094+00:00",
       "name": "WioKids",
       "status": "metadata_ok",
       "count": 11,
@@ -13106,7 +12978,7 @@
     {
       "url": "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json",
       "priority": 50,
-      "checkedAt": "2026-12-24T13:10:51.657905+00:00",
+      "checkedAt": "2026-12-24T18:58:27.245454+00:00",
       "name": "NeO | Türkçe Eklentiler",
       "status": "metadata_ok",
       "count": 37,
@@ -13117,7 +12989,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/builds/repo.json",
       "priority": 51,
-      "checkedAt": "2026-12-24T13:10:51.698393+00:00",
+      "checkedAt": "2026-12-24T18:58:27.311646+00:00",
       "name": "MegaWio",
       "status": "metadata_ok",
       "count": 1,
@@ -13128,7 +13000,7 @@
     {
       "url": "https://raw.githubusercontent.com/manitux-app/cs-plugins/refs/heads/main/repo.json",
       "priority": 52,
-      "checkedAt": "2026-12-24T13:10:51.754075+00:00",
+      "checkedAt": "2026-12-24T18:58:27.313624+00:00",
       "name": "Manitux Cloudstream Plugins",
       "status": "metadata_ok",
       "count": 9,
@@ -13139,7 +13011,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
       "priority": 53,
-      "checkedAt": "2026-12-24T13:10:51.758808+00:00",
+      "checkedAt": "2026-12-24T18:58:27.360626+00:00",
       "name": "TurkSinema",
       "status": "metadata_ok",
       "count": 118,
@@ -13150,7 +13022,7 @@
     {
       "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/master/repo.json",
       "priority": 54,
-      "checkedAt": "2026-12-24T13:10:51.768209+00:00",
+      "checkedAt": "2026-12-24T18:58:27.429810+00:00",
       "name": "cstest",
       "status": "metadata_ok",
       "count": 3,
@@ -13161,7 +13033,7 @@
     {
       "url": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
       "priority": 55,
-      "checkedAt": "2026-12-24T13:10:51.875544+00:00",
+      "checkedAt": "2026-12-24T18:58:27.473390+00:00",
       "name": "BronzeCloud",
       "status": "metadata_ok",
       "count": 57,
@@ -13172,7 +13044,7 @@
     {
       "url": "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/refs/heads/master/repo.json",
       "priority": 56,
-      "checkedAt": "2026-12-24T13:10:51.949226+00:00",
+      "checkedAt": "2026-12-24T18:58:27.490111+00:00",
       "name": "Türk Mega Repo",
       "status": "metadata_ok",
       "count": 1,
@@ -13183,7 +13055,7 @@
     {
       "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
       "priority": 57,
-      "checkedAt": "2026-12-24T13:10:51.983373+00:00",
+      "checkedAt": "2026-12-24T18:58:27.496261+00:00",
       "name": "Latte - Sinetech.TR",
       "status": "metadata_ok",
       "count": 12,
@@ -13194,7 +13066,7 @@
     {
       "url": "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json",
       "priority": 58,
-      "checkedAt": "2026-12-24T13:10:51.987397+00:00",
+      "checkedAt": "2026-12-24T18:58:27.507496+00:00",
       "name": "Makoto'nun Cloudstream Reposu",
       "status": "metadata_ok",
       "count": 18,
@@ -13205,7 +13077,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/builds/repo.json",
       "priority": 59,
-      "checkedAt": "2026-12-24T13:10:51.990376+00:00",
+      "checkedAt": "2026-12-24T18:58:27.605431+00:00",
       "name": "WioSinema",
       "status": "metadata_ok",
       "count": 43,
@@ -13216,7 +13088,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
       "priority": 60,
-      "checkedAt": "2026-12-24T13:10:52.006485+00:00",
+      "checkedAt": "2026-12-24T18:58:27.614511+00:00",
       "name": "TurkSpor",
       "status": "metadata_ok",
       "count": 46,
@@ -13227,7 +13099,7 @@
     {
       "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/refs/heads/main/repo.json",
       "priority": 61,
-      "checkedAt": "2026-12-24T13:10:52.150924+00:00",
+      "checkedAt": "2026-12-24T18:58:27.623628+00:00",
       "name": "blackhope01",
       "status": "metadata_ok",
       "count": 11,
@@ -13238,7 +13110,7 @@
     {
       "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
       "priority": 62,
-      "checkedAt": "2026-12-24T13:10:52.189788+00:00",
+      "checkedAt": "2026-12-24T18:58:27.635123+00:00",
       "name": "BTVault",
       "status": "metadata_ok",
       "count": 31,
@@ -13249,7 +13121,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json",
       "priority": 63,
-      "checkedAt": "2026-12-24T13:10:52.201712+00:00",
+      "checkedAt": "2026-12-24T18:58:27.744752+00:00",
       "name": "WioSpor",
       "status": "metadata_ok",
       "count": 22,
@@ -13260,7 +13132,7 @@
     {
       "url": "https://raw.githubusercontent.com/GD2021/CDEScript/refs/heads/main/repo.json",
       "priority": 64,
-      "checkedAt": "2026-12-24T13:10:52.216835+00:00",
+      "checkedAt": "2026-12-24T18:58:27.766605+00:00",
       "name": "CDEScript",
       "status": "metadata_ok",
       "count": 22,
@@ -13271,7 +13143,7 @@
     {
       "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
       "priority": 65,
-      "checkedAt": "2026-12-24T13:10:52.334351+00:00",
+      "checkedAt": "2026-12-24T18:58:27.801296+00:00",
       "name": "Turkish Providers Repository | @Ramsan",
       "status": "metadata_ok",
       "count": 65,
@@ -13282,7 +13154,7 @@
     {
       "url": "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/repo.json",
       "priority": 66,
-      "checkedAt": "2026-12-24T13:10:52.362758+00:00",
+      "checkedAt": "2026-12-24T18:58:27.802437+00:00",
       "name": "gsrepo",
       "status": "metadata_ok",
       "count": 28,

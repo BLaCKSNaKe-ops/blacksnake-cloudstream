@@ -2082,7 +2082,7 @@
     "internalName": "Alooytv",
     "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Alooytv.cs3",
-    "version": 4,
+    "version": 5,
     "cached": false
   },
   {
@@ -3055,7 +3055,7 @@
     "internalName": "Gnulahd",
     "source": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Gnulahd.cs3",
-    "version": 13,
+    "version": 14,
     "cached": false
   },
   {
@@ -3692,14 +3692,14 @@
     "internalName": "RaghavAnime",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
-    "version": 101,
+    "version": 105,
     "cached": false
   },
   {
     "internalName": "RaghavAnimeKitsu",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
-    "version": 52,
+    "version": 56,
     "cached": false
   },
   {
@@ -5498,7 +5498,7 @@
     "internalName": "YouTubeDiziFilm",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
@@ -6330,8 +6330,8 @@
   {
     "internalName": "BOAT",
     "source": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v119.cs3",
-    "version": 119,
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v120.cs3",
+    "version": 120,
     "cached": false
   },
   {

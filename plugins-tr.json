@@ -944,9 +944,9 @@
     "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v119.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v120.cs3",
     "status": 1,
-    "version": 119,
+    "version": 120,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -1134,9 +1134,9 @@
     "fileHash": "sha256-24ee8de629379b568e99e719114638a63086932bb2292ee2deab5a1b940a582c"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v617.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v618.cs3",
     "status": 1,
-    "version": 617,
+    "version": 618,
     "name": "CineStream",
     "internalName": "CineStream",
     "authors": [
@@ -8023,10 +8023,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-5ba47bf145846b28283c9f6bebc90ff9ef91e18716de2e5f8f28742a5dc78e3d",
+    "fileHash": "sha256-c2905fdd54d6cba872c3616815e424681f0afa268127be8288b16f806c791beb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 226038,
+    "fileSize": 227016,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -8036,7 +8036,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "YouTubeDiziFilm",
     "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",

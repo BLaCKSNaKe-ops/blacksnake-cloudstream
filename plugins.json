@@ -451,14 +451,14 @@
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Alooytv.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "name": "Alooytv",
     "internalName": "Alooytv",
     "authors": [
       "Abodabodd"
     ],
     "description": "",
-    "fileSize": 17951,
+    "fileSize": 18509,
     "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
     "language": "ar",
     "tvTypes": [
@@ -467,7 +467,7 @@
     ],
     "iconUrl": "https://fitnur.com/uploads/avatars/c5ae8dadf88bcea9549657ec451a1563.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-25391a3382ff5c9e3b19612795ee15d825991b027ff175e3b45362409e4d8497"
+    "fileHash": "sha256-a790b057a3dbf9672ff3ec2cbb504adbeb65600bb82eb9c46732af97653c5c20"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=altadefinizione.vodka&sz=%size%",
@@ -3477,9 +3477,9 @@
     "fileHash": "sha256-af1a4f7124ebd4ae2a5523bace3ae1ed5baccb2d513b945593c52f1889620169"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v119.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v120.cs3",
     "status": 1,
-    "version": 119,
+    "version": 120,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -8195,7 +8195,7 @@
       "kraptor",
       "ByAyzen"
     ],
-    "description": "1950’lerden günümüze… 40.000’den fazla maç ve 100.000’den fazla oyuncu.",
+    "description": "From the 1950s to today… over 40,000 matches and 100,000 players.",
     "fileSize": 43402,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "en",
@@ -8602,14 +8602,14 @@
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Gnulahd.cs3",
     "status": 1,
-    "version": 13,
+    "version": 14,
     "name": "Gnulahd",
     "internalName": "Gnulahd",
     "authors": [
       "ByAyzen"
     ],
     "description": "GnulaHD",
-    "fileSize": 74408,
+    "fileSize": 80681,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "mx",
     "tvTypes": [
@@ -8619,7 +8619,7 @@
     ],
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww3.gnulahd.nu/&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-4c57118add1d28744e25177de7b18e4ae5fd2f93be1ee74821d0fae709161d0c"
+    "fileHash": "sha256-8515e008608eddc3351cf9eac2b3bbc0823ed8fcfded5f7148fa3d9edff182e7"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/gofilm.png",
@@ -15060,14 +15060,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
     "status": 1,
-    "version": 101,
+    "version": 105,
     "name": "RaghavAnime",
     "internalName": "RaghavAnime",
     "authors": [
-      "raghav"
+      "KSHITIJ8473"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-    "fileSize": 661560,
+    "fileSize": 677993,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -15077,19 +15077,19 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3190ebfb5a0a6d1da68af28ed1d333a57a249ed1e384926189c52f1ee0c4848a"
+    "fileHash": "sha256-2c86a418ea3c6ce8eb1de83e854c93be9a94ae755e008d607577f724c8111324"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
     "status": 1,
-    "version": 52,
+    "version": 56,
     "name": "RaghavAnimeKitsu",
     "internalName": "RaghavAnimeKitsu",
     "authors": [
-      "raghav"
+      "KSHITIJ8473"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-    "fileSize": 648468,
+    "fileSize": 666031,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -15099,7 +15099,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5a2cfd258a845e8220b0700eb33a944c3f8792b5e365d38420f24407cf82c102"
+    "fileHash": "sha256-c1890524a1b9145ae473a2e5ca1e46a0c8791d8c4b9aa49424128e2a81bba77a"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RareAnimesIndia.cs3",
@@ -20540,10 +20540,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-5ba47bf145846b28283c9f6bebc90ff9ef91e18716de2e5f8f28742a5dc78e3d",
+    "fileHash": "sha256-c2905fdd54d6cba872c3616815e424681f0afa268127be8288b16f806c791beb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 226038,
+    "fileSize": 227016,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -20553,7 +20553,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "YouTubeDiziFilm",
     "description": "Resmî Türkçe dizi ve film oynatma listeleri.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",
