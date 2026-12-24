@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T19:03:28.168669+00:00",
+  "checkedAt": "2026-12-24T01:16:43.197496+00:00",
   "mode": "live_metadata",
   "playbackTested": false,
   "binariesTested": true,
@@ -1463,8 +1463,9 @@
     {
       "url": "https://git.disroot.org/ayza/FStream/raw/branch/main/FStream.cs3",
       "internalName": "FStream",
-      "status": "package_failed",
-      "error": "File is not a zip file"
+      "status": "package_ok",
+      "bytes": 127293,
+      "sha256": "9fb6ab0dd536be46550617704eef94c6cef2bf062dafdf0a061f436b3ea8a6bd"
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
@@ -2359,15 +2360,15 @@
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProvider.cs3",
       "internalName": "MovieBoxProvider",
       "status": "package_ok",
-      "bytes": 96133,
-      "sha256": "9f43d159fa470ec85664827dfce4d0cacab4abd1b92027b3bb6d7f16b653e662"
+      "bytes": 94089,
+      "sha256": "278fd9c744f70f0940a7f204cea7a366922c8682a04d8d9d759d7a288167cb35"
     },
     {
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
       "internalName": "MovieBoxProviderIN",
       "status": "package_ok",
-      "bytes": 93561,
-      "sha256": "33e5375e2ab72bbac7d8cad431157c829155a417aab79439bbd6d926d24aaf6d"
+      "bytes": 91776,
+      "sha256": "3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217"
     },
     {
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieLinkBDProvider.cs3",
@@ -4351,6 +4352,13 @@
       "sha256": "282c43012d0677ae8f88427a71508d311d05bb0b51cb9ec5912a3c3ab9917fda"
     },
     {
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Cno.cs3",
+      "internalName": "Cno",
+      "status": "package_ok",
+      "bytes": 77407,
+      "sha256": "de624bd98365000902ca6580c41b06c4ffb56e6743a1e919508f33bbf39f941d"
+    },
+    {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/DamiTVProvider.cs3",
       "internalName": "DamiTVProvider",
       "status": "package_ok",
@@ -4389,15 +4397,15 @@
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
       "internalName": "JustPlay",
       "status": "package_ok",
-      "bytes": 727545,
-      "sha256": "b95081591b52371a69942d820a19085ff536fdea166ca0f4d8eb0b197cac0983"
+      "bytes": 745828,
+      "sha256": "32d43076f543788859aba65aaf659b8787f180a8fe910f340ad27e57654b7b2d"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
       "internalName": "Kdesa",
       "status": "package_ok",
-      "bytes": 92161,
-      "sha256": "587fa23ee4c8d92bba50767d7389c4725d1a36ca37d35d96a0eefa0f3a56da27"
+      "bytes": 92222,
+      "sha256": "2b5162026afd5cb467b4f4f9c92a930838146a62902c19a01de5c73bbdb34c14"
     },
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LiveTGTV + M3U PLAYER.cs3",
@@ -5285,8 +5293,8 @@
       "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
       "internalName": "Eclipsia",
       "status": "package_ok",
-      "bytes": 1164631,
-      "sha256": "9af42d6a2f20eccb924c37607c37eeaab2e3145a964ff59a6a1234cd75866889"
+      "bytes": 1166099,
+      "sha256": "9105d0945e76923fa7ff9242f2e7185df8635b746cd1408e63c201d01b241afd"
     },
     {
       "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
@@ -5313,8 +5321,8 @@
       "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
       "internalName": "NetMirror",
       "status": "package_ok",
-      "bytes": 794584,
-      "sha256": "bbcd877293b648b26b671bf43176a8baa7bac42972fe3fc218f60be2fa4283ca"
+      "bytes": 795425,
+      "sha256": "7e6b87d9ffc2be6e17bcdc4a772ce736c595dd29af508ce0febf3392b7ddfa8b"
     },
     {
       "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/ARTE-v2026.10.22.46/ARTE.cs3",
@@ -5436,991 +5444,1516 @@
       "sha256": "b2c74cb6e4d3e34f8de843adab3e2367543d62d623955d124eb01ddd7a2b1874"
     },
     {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ATV.cs3",
-      "internalName": "ATV",
-      "status": "package_ok",
-      "bytes": 200511,
-      "sha256": "884a2b87907c86ef95aeb38e0285db7f2fd93217c5b6111749e398a275e6a5d8"
-    },
-    {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniArsiv.cs3",
       "internalName": "AniArsiv",
       "status": "package_ok",
-      "bytes": 197982,
-      "sha256": "1f56f4ef17ad7b10c54fbddbf91168c861a21f94b0678dfb3a5fca8f84c2a3d3"
+      "bytes": 211690,
+      "sha256": "9e590f51fdac9375ccd43a3f6c37f78a2b5dbb3eb712dbb50ef828c5e244d435"
     },
     {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeTR.cs3",
-      "internalName": "AnimeTR",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anichin.cs3",
+      "internalName": "Anichin",
       "status": "package_ok",
-      "bytes": 210512,
-      "sha256": "c31dc6f5855bd64db7f1e3185672ec06ea35f5d3d36b87e0b6799dc555270f20"
+      "bytes": 207171,
+      "sha256": "7dafef4978c4a75198e817d963f329abd922e37a93a12d83a3a4be5669e9b9f5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniHQ.cs3",
+      "internalName": "AniHQ",
+      "status": "package_ok",
+      "bytes": 218658,
+      "sha256": "ca12d9788cb74b745d0b1ecc49b87319bd1a9f2e329d6b00bfece1a12b94776e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anikage.cs3",
+      "internalName": "Anikage",
+      "status": "package_ok",
+      "bytes": 212814,
+      "sha256": "a8be15d18fea25aeea95ae75ae81883558a78be33bfb63494ff7e971cc73cfe7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniKare.cs3",
+      "internalName": "AniKare",
+      "status": "package_ok",
+      "bytes": 214629,
+      "sha256": "861da47a46919fbcb895f983f22356c0effaf3810d30996f769f0f14b86c864d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anime9.cs3",
+      "internalName": "Anime9",
+      "status": "package_ok",
+      "bytes": 205796,
+      "sha256": "b2c1790817ccf48354c3dc44ed74a3a589a037b540e0da6dba7351b688e95103"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeciX.cs3",
       "internalName": "AnimeciX",
       "status": "package_ok",
-      "bytes": 205019,
-      "sha256": "358f9c593f687eae81e898f883eafa8715171c913fba6c89d593c4610c0bf90a"
+      "bytes": 219333,
+      "sha256": "e613133cdfe6429f820a99de220e86da6ea00b61af14360499abd42079b0b945"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animeflv.cs3",
+      "internalName": "Animeflv",
+      "status": "package_ok",
+      "bytes": 208296,
+      "sha256": "c4cf05ab1155e409be58e0fdcfdbc313bbbc09fcb5a631da7c7ed02d3509837b"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animeler.cs3",
       "internalName": "Animeler",
       "status": "package_ok",
-      "bytes": 198511,
-      "sha256": "808d69a81d9920a335cd5eb5dc21f877bfcf9bbb85c8a333e06690f98f34ecce"
+      "bytes": 212235,
+      "sha256": "fa742dcb4a70bc37b523430e549fe8f5bffb54f3b7a4a752f342e8ff6122b82e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeTR.cs3",
+      "internalName": "AnimeTR",
+      "status": "package_ok",
+      "bytes": 224751,
+      "sha256": "08474685a0786aa7ed163ba22c60cd71681e35749dfd129dd40ea05bbf0df55a"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animexe.cs3",
       "internalName": "Animexe",
       "status": "package_ok",
-      "bytes": 206862,
-      "sha256": "1ad541332665a49219d917f2a7bc1ba2b660c30cc4f999863eae343989bb64e1"
+      "bytes": 221269,
+      "sha256": "22a6138bec1101fb9319d1a403f778f93bd572783e4274da78a0d0b583cb3518"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animexin.cs3",
+      "internalName": "Animexin",
+      "status": "package_ok",
+      "bytes": 206051,
+      "sha256": "c820361af59f3db1563d2982e2c7fb9e09828cafdfd9f430a5ee973ceb4536b2"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anizm.cs3",
       "internalName": "Anizm",
       "status": "package_ok",
-      "bytes": 209088,
-      "sha256": "2a98aae0ecf5a6c6c449e227fedc4c20a3de15dd0b07349d11e165b02573cf3e"
+      "bytes": 223497,
+      "sha256": "93d8e57d2c35656edf57424536114ae54e4a4c0231989365e2337f5c3f071e45"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anizume.cs3",
+      "internalName": "Anizume",
+      "status": "package_ok",
+      "bytes": 214190,
+      "sha256": "5ec9316950d65607806ced987789734fad32c31d08f600c7632226663b7bd203"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
+      "internalName": "Arc018",
+      "status": "package_ok",
+      "bytes": 208132,
+      "sha256": "ff99c2c53fdaa695da624acc977a60f391feb50370566b303ced9ec3472786f9"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaAnimeleri.cs3",
       "internalName": "AsyaAnimeleri",
       "status": "package_ok",
-      "bytes": 212390,
-      "sha256": "4d76299ce8f421260a1984ee44953ee316582134a18f01945dacc819cebc6dbd"
+      "bytes": 226744,
+      "sha256": "7c24100c0d298a4f35bbc4dc4e8f89fce01dc6dcad1232e744b0f24766e24e23"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaDizi.cs3",
       "internalName": "AsyaDizi",
       "status": "package_ok",
-      "bytes": 212350,
-      "sha256": "6bea8872311d754b8ceb67fb15ec8ce8c8ef420333db26ef54085344b84a2246"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFilmIzle.cs3",
-      "internalName": "AsyaFilmIzle",
-      "status": "package_ok",
-      "bytes": 198761,
-      "sha256": "4d1884a4b15788eece5accff757f3d204e0cad20a2f9be4855dfd0d23543edda"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaMax.cs3",
-      "internalName": "AsyaMax",
-      "status": "package_ok",
-      "bytes": 204073,
-      "sha256": "24d3ddc354bc6c5316ddf31f69d1298f11ba7a9b519601effb231426168e8c7e"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaWatch.cs3",
-      "internalName": "AsyaWatch",
-      "status": "package_ok",
-      "bytes": 214520,
-      "sha256": "3beaa4c0fa292226fa3bc1cd53c5d87f6d244072033b93823ee83c85adb18c48"
+      "bytes": 226671,
+      "sha256": "3f57751883320a9ff6be00b57f349a1f1d7b5ce67505dc923c29a7011fe64ec6"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Asyadizileriizle.cs3",
       "internalName": "Asyadizileriizle",
       "status": "package_ok",
-      "bytes": 216215,
-      "sha256": "88807e5944941e3e4df65d96678edc53aeb0304e90a9d6b82236308a9a489aab"
+      "bytes": 230136,
+      "sha256": "bcb975377ba22482790f548b890bf861a2fd92001339835caa0aa1b914668b88"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFilmIzle.cs3",
+      "internalName": "AsyaFilmIzle",
+      "status": "package_ok",
+      "bytes": 212697,
+      "sha256": "f87fe4448f219f07766f9af3773bcd1fbdde366f72d43fa90a9fb5f93617a14e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaMax.cs3",
+      "internalName": "AsyaMax",
+      "status": "package_ok",
+      "bytes": 218382,
+      "sha256": "838e8c4c7ccc4d89a981d2d82ebe86e643637e9a56807f20fcdbce8d56ea79cf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaWatch.cs3",
+      "internalName": "AsyaWatch",
+      "status": "package_ok",
+      "bytes": 228820,
+      "sha256": "23e3f80988931f80b4f274ad384073175515f495b73d4008b031e74421c2d596"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
+      "internalName": "Atlantic",
+      "status": "package_ok",
+      "bytes": 214279,
+      "sha256": "7f65887dc1e59c6b1615e3f5fc97c6a74a17c6a0fffe0f597fb0062c803cc684"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ATV.cs3",
+      "internalName": "ATV",
+      "status": "package_ok",
+      "bytes": 214311,
+      "sha256": "98a56fde53fe45fdd5478e12c92c11197884e077e611116333c301fd7e11c7ca"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/B98tv.cs3",
+      "internalName": "B98tv",
+      "status": "package_ok",
+      "bytes": 212113,
+      "sha256": "bbe0e774cdbbc675d4387b7de24eef5ee0361d4e394f0d1d93b81387f4de3760"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BelgeselIzlesene.cs3",
+      "internalName": "BelgeselIzlesene",
+      "status": "package_ok",
+      "bytes": 205181,
+      "sha256": "6dbfc23dd65e911a2fba0d8e59a0dab45463418a3dffaf3ac4b26cd8dda9c1fe"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BelgeselX.cs3",
       "internalName": "BelgeselX",
       "status": "package_ok",
-      "bytes": 209216,
-      "sha256": "03579c161d51389201d99cd1dc17bf83a83bf17723ee6752e2fbfa5c2784dd9b"
+      "bytes": 223487,
+      "sha256": "d383efb5efdaeecab4661230501b333a02cc4622dc37c01f9119288400f6be3f"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BiCaps.cs3",
       "internalName": "BiCaps",
       "status": "package_ok",
-      "bytes": 204370,
-      "sha256": "63a17008fe2bf0664b684dc8cc6ea3cddbe58262a35f87442efeadc6938a40e4"
+      "bytes": 218558,
+      "sha256": "90bdb496983552c826949369915788a4aae2fad048be67d850247c5f91a21d20"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3",
       "internalName": "BigBullPremium",
       "status": "package_ok",
-      "bytes": 254696,
-      "sha256": "8e3530c2c63083d7a498840726c12b377dcb6179bd5bc7806a4546d69ea6b1bf"
+      "bytes": 284070,
+      "sha256": "6fba880d9faae3627daf6f2387a564f03209dddbfea2b0a2d9c7fcade510e4e6"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BiluTV.cs3",
+      "internalName": "BiluTV",
+      "status": "package_ok",
+      "bytes": 208869,
+      "sha256": "d1bc63867eb0d54c9c00004245b4f06225161f928e22f10a30f10ac7feb6f789"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BirAsyaDizi.cs3",
       "internalName": "BirAsyaDizi",
       "status": "package_ok",
-      "bytes": 216329,
-      "sha256": "03b212fcd73bda0eedff648d89cc64fb7746b309278b14efcf31fad678a81835"
+      "bytes": 230256,
+      "sha256": "3e4ce1cb19e2bd24c0e1bf080b678293502363d20c35df92cf1f4c0597a07c71"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BuzFilmizle3.cs3",
       "internalName": "BuzFilmizle3",
       "status": "package_ok",
-      "bytes": 199911,
-      "sha256": "c06210969d4606d2f9f49802dcbd45e0cabaa1d43577e42a76d05ad05d57cb4b"
+      "bytes": 213981,
+      "sha256": "df119ebf07012426c04bba304fae56038ad3a8e001af7ca9f87b1f7af051a675"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliDizi.cs3",
       "internalName": "CanliDizi",
       "status": "package_ok",
-      "bytes": 204688,
-      "sha256": "2ed2abe6aa9d83a35b5908770020df568e9b653db1a36c3da0df70597a7a6784"
+      "bytes": 218852,
+      "sha256": "36b84d317652d9a23aacf1195e2dd8b10e1f3bd66ac1367077982e8a3aa27925"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
       "internalName": "CanliTV",
       "status": "package_ok",
-      "bytes": 325219,
-      "sha256": "5b53cc187287bb8c854049210d611a20cc515c7eb3acbf908ddb0bfe7d5c0849"
+      "bytes": 339756,
+      "sha256": "da4479722b402f706423b3b752f9dbf148865d7340225d716b18912352b53116"
     },
     {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiSite.cs3",
-      "internalName": "CizgiSite",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Cimaclub.cs3",
+      "internalName": "Cimaclub",
       "status": "package_ok",
-      "bytes": 202139,
-      "sha256": "ab2529acb021719ae9dfc614a6ede3a1b92d088c1425553cea491344497d53d6"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiVeDizi.cs3",
-      "internalName": "CizgiVeDizi",
-      "status": "package_ok",
-      "bytes": 223059,
-      "sha256": "b06c63dbaa994ea3dfee1d2d55bcf4370139fdc41147b3e45863334c132b78dc"
+      "bytes": 207793,
+      "sha256": "aa5e6acea0b95ced03bff66054c7d44f467532e25dbb1eeb673f81f817a35f32"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Cizgimax.cs3",
       "internalName": "Cizgimax",
       "status": "package_ok",
-      "bytes": 222248,
-      "sha256": "e99a08b2531a1f5929a6d00316200797b960a4b63e52ba9e4744ec2817c8cf74"
+      "bytes": 235957,
+      "sha256": "5ceb5b5b50f59070b32a5b9b6f3dc4ff288ceb5a4bb29e3e9288c67f36fb5e05"
     },
     {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
-      "internalName": "DDiziBox",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiSite.cs3",
+      "internalName": "CizgiSite",
       "status": "package_ok",
-      "bytes": 198065,
-      "sha256": "4f5565c8bfd74fa73658f927a19d97c3cc2a4258594dc000bb73d2ce24618d33"
+      "bytes": 215573,
+      "sha256": "87dc3fe3accd2ea2bed9d457a441dca720ede49be99d819922453a019071da4c"
     },
     {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
-      "internalName": "DDizimag",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiVeDizi.cs3",
+      "internalName": "CizgiVeDizi",
       "status": "package_ok",
-      "bytes": 197861,
-      "sha256": "b0be8e43dc3907547635f93b7052acbcccbcad3371bdd4ba7d575756444bccab"
+      "bytes": 236750,
+      "sha256": "286fbb85d20ebf80d23060c18ed23eb4b54a65bef52f41e2602957808717c4d8"
     },
     {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DMAX.cs3",
-      "internalName": "DMAX",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Daoban.cs3",
+      "internalName": "Daoban",
       "status": "package_ok",
-      "bytes": 199987,
-      "sha256": "3d9e4447853309bc5b2d2d7ac7a85149f2c1875ce73c462f7dcdd545741b5780"
+      "bytes": 212731,
+      "sha256": "764bfac28ee666d190feeb555712680b35518db09d822b50b5e312e32acfcca6"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Ddizi.cs3",
       "internalName": "Ddizi",
       "status": "package_ok",
-      "bytes": 210105,
-      "sha256": "1ca50b6bd41fdf64d0c3585a8eda34f4436ad1cd0aa9022dfb3d2b61a652e04c"
+      "bytes": 224392,
+      "sha256": "990189eb1345c88775cc753bd947f99337ba6601a2e91f1bdaa5154f2bb254d7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
+      "internalName": "DDiziBox",
+      "status": "package_ok",
+      "bytes": 211807,
+      "sha256": "0f8ab6fa6815fc8ddc0ef0a522d5822823e222da81d299bb51eec1f66d081306"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
+      "internalName": "DDizimag",
+      "status": "package_ok",
+      "bytes": 212355,
+      "sha256": "3a6cbc3d24421d31f134d122fcee41479b7fbbacc2e4d11a73f7453de5cc0145"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Desicinemas.cs3",
+      "internalName": "Desicinemas",
+      "status": "package_ok",
+      "bytes": 209924,
+      "sha256": "8e8fd61b37f39cc2d10610b2a727a30775879f952e0403a55639e89434599d98"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Divxfilmeonline.cs3",
+      "internalName": "Divxfilmeonline",
+      "status": "package_ok",
+      "bytes": 210764,
+      "sha256": "26d5660b969f56bd3369af5214a7134fa4bd6f2f4d83a5a36783559ed07e4fed"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziAbi.cs3",
       "internalName": "DiziAbi",
       "status": "package_ok",
-      "bytes": 209805,
-      "sha256": "0613e18ca82866283b9b113d3570d26582a5a19d2f89711a5578d31ebb971387"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBak.cs3",
-      "internalName": "DiziBak",
-      "status": "package_ok",
-      "bytes": 215095,
-      "sha256": "205462ee1a8782aa87b6bff088e07cb1bf9c998753bbbad1e30c550f43a1c737"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBal.cs3",
-      "internalName": "DiziBal",
-      "status": "package_ok",
-      "bytes": 205023,
-      "sha256": "600e8528e1ae2b388149db5ef76807f0f8eca3ebc2728ca9528ad258bb93610a"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBol.cs3",
-      "internalName": "DiziBol",
-      "status": "package_ok",
-      "bytes": 204900,
-      "sha256": "77a18e8f477662991526dfdc1f694e981ab1921458e0c67fce4286b9b805bf49"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCaN.cs3",
-      "internalName": "DiziCaN",
-      "status": "package_ok",
-      "bytes": 224348,
-      "sha256": "7ce29c9cedaccc16e8d7e93f73cb52ac82747832a940e283791666c65bce39c5"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
-      "internalName": "DiziCehennemi",
-      "status": "package_ok",
-      "bytes": 209024,
-      "sha256": "62970bd829c0577378fe3c2642480983d5e2db5f3e207ff2573cbf4343aeda71"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziDad.cs3",
-      "internalName": "DiziDad",
-      "status": "package_ok",
-      "bytes": 200656,
-      "sha256": "7754695736adb7fb5c24130d23ccd4bc5a22120e11def7fffc332d5d57333559"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmIzle.cs3",
-      "internalName": "DiziFilmIzle",
-      "status": "package_ok",
-      "bytes": 210791,
-      "sha256": "25d67bd569d3ce58db6584e4544dda16fa02c857cf64adce73b4bfacbe38a579"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmNow.cs3",
-      "internalName": "DiziFilmNow",
-      "status": "package_ok",
-      "bytes": 203319,
-      "sha256": "0a6ad025c37a314330cb5f080c82829812fa239ac3fce54d9797c6b9d000a3ba"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3",
-      "internalName": "DiziLife",
-      "status": "package_ok",
-      "bytes": 204813,
-      "sha256": "d7223a77ae2cb6ceb9632bd9c006f2f701e513d2dfeaeaf01629ac5a5f27ac5a"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziMom.cs3",
-      "internalName": "DiziMom",
-      "status": "package_ok",
-      "bytes": 202144,
-      "sha256": "1cd12406512fc1284cb3f94a596cb847bfc9cbdd5fa76b9733ad83ea0b198ddf"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPal.cs3",
-      "internalName": "DiziPal",
-      "status": "package_ok",
-      "bytes": 226518,
-      "sha256": "56934b58cafeeb221de1ec5e1d0b015483bf09cde46ce6b903c2a93fb4797911"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPod.cs3",
-      "internalName": "DiziPod",
-      "status": "package_ok",
-      "bytes": 216116,
-      "sha256": "f98ca6724b2abbfb8a8980ad8656ac7cc7df09249537707bb0d82a0b6cba904e"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3",
-      "internalName": "DiziRoll",
-      "status": "package_ok",
-      "bytes": 207386,
-      "sha256": "d3b743f2a5d2bcaf216307ba47a94d48fa3ebc937623e5e8907e9b8c2e1ca807"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziSol.cs3",
-      "internalName": "DiziSol",
-      "status": "package_ok",
-      "bytes": 207369,
-      "sha256": "01073c7cb2e6f63ba7560b3f28690091f20d20a941648f6a897784e7e0ce3dc9"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziWatch.cs3",
-      "internalName": "DiziWatch",
-      "status": "package_ok",
-      "bytes": 203445,
-      "sha256": "d726cb77cbf1f987e888f4f5a3a3700848a197b959ebfaeff0bde726cb8ce8ca"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziYou.cs3",
-      "internalName": "DiziYou",
-      "status": "package_ok",
-      "bytes": 198861,
-      "sha256": "15914f0fffa9bd00a4236927afe1b0173119fa49f28f754bbe4a1ec1da8a6d38"
+      "bytes": 224199,
+      "sha256": "52845bb2b241f15742cccc53b9a579ff2269be71d17d058a8429832ba0101544"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Diziasia.cs3",
       "internalName": "Diziasia",
       "status": "package_ok",
-      "bytes": 206394,
-      "sha256": "b459e9aa68937cd16fa4372ae39fe9297106627deaf7327f5b44db029f2013ae"
+      "bytes": 220863,
+      "sha256": "1121219cd37f50d5d0ad990060f1c576fd98546c37446c287a2727815dd21277"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibaba.cs3",
       "internalName": "Dizibaba",
       "status": "package_ok",
-      "bytes": 194234,
-      "sha256": "018daf9fe6d0e986870e0c47a553e9d88a3a12fc847f5b4ffe88935f3ed1502d"
+      "bytes": 207889,
+      "sha256": "c31d9fd3d0b6a0102d704ff3426393a2f80256e5fbc9528cab270462d99b4c90"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBak.cs3",
+      "internalName": "DiziBak",
+      "status": "package_ok",
+      "bytes": 229480,
+      "sha256": "5b6fb719b9ca060a17349b3d866b365e702ac6df897200b20d4b4e374b5c9eb7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBal.cs3",
+      "internalName": "DiziBal",
+      "status": "package_ok",
+      "bytes": 218929,
+      "sha256": "295efe098b3bb7132e8c69f2a614deacd9427fbe21f0486d194b05805f0a2d05"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBol.cs3",
+      "internalName": "DiziBol",
+      "status": "package_ok",
+      "bytes": 218974,
+      "sha256": "e8bc12714ff7043cd95bdb3ff6a63a1bf7b8d78589a4063683d2a83ff5852927"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibox.cs3",
       "internalName": "Dizibox",
       "status": "package_ok",
-      "bytes": 206260,
-      "sha256": "b957636d5958819541da4d597bc50391e10e1eb9cc8b1a92857dce41724a1de8"
+      "bytes": 220736,
+      "sha256": "19012a062da0cb02dac7874ec4a642a1f5ff5578c43eb552e110accf91575698"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziboxIzle.cs3",
       "internalName": "DiziboxIzle",
       "status": "package_ok",
-      "bytes": 200892,
-      "sha256": "e2f1d810db56b01bc25601582b3567ff8ebd94aef166e38d377fe52a2d94f5c6"
+      "bytes": 214617,
+      "sha256": "c87b9c0abf6190a23e93bc6f919f2089bc9824ae63c75b826872b2cc7e416685"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCaN.cs3",
+      "internalName": "DiziCaN",
+      "status": "package_ok",
+      "bytes": 237716,
+      "sha256": "c31972acddb2cb78cfce03b2ca21d7e8e48730d28318cff380b7ce4ccea1b1fa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
+      "internalName": "DiziCehennemi",
+      "status": "package_ok",
+      "bytes": 224235,
+      "sha256": "9fec65293adab1059975b29b5313766269d9d6ad764feea90901fa28168ab079"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziDad.cs3",
+      "internalName": "DiziDad",
+      "status": "package_ok",
+      "bytes": 214497,
+      "sha256": "f977f85c94585f338b36c5fe3655c68866239dde298fd150368c88735b510ec1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmIzle.cs3",
+      "internalName": "DiziFilmIzle",
+      "status": "package_ok",
+      "bytes": 225495,
+      "sha256": "1867bfb21142963ad1c16db3b29e1029dea26d4fa46a37990bd7fe110e9172a0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziFilmNow.cs3",
+      "internalName": "DiziFilmNow",
+      "status": "package_ok",
+      "bytes": 217095,
+      "sha256": "8bc177a4f3aec2ce00470d057f158b514897dc984ebe37d1492fd44a85567d35"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizifon.cs3",
       "internalName": "Dizifon",
       "status": "package_ok",
-      "bytes": 219521,
-      "sha256": "70924fb4f2e3c686a504355bd7667611e5a50a86c46b2e5cbe5df39c4d484952"
+      "bytes": 232967,
+      "sha256": "21ba4a0b73748a6548a2fff00f81042e3e9a8c48ea48d9517f1271cb962e613b"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigom.cs3",
       "internalName": "Dizigom",
       "status": "package_ok",
-      "bytes": 206114,
-      "sha256": "d1f858472a1a9f4cd20248dcf3798a842de08b1041ef292d063664228381126a"
+      "bytes": 220540,
+      "sha256": "78779c1a1348bbe71272c211d3566bc3b8ecadd8cf11b3289ac641066f648508"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Diziizle.cs3",
       "internalName": "Diziizle",
       "status": "package_ok",
-      "bytes": 198933,
-      "sha256": "22bb99b939d423f89104a3dc8a1d8b55b580a93a4d764a1b83add0c65ece55d2"
+      "bytes": 212705,
+      "sha256": "0b6bf1ccce5e3724baacb8c79f2ff4c57620fa28453b186af9d497b6515736a2"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizikorea3.cs3",
       "internalName": "Dizikorea3",
       "status": "package_ok",
-      "bytes": 207478,
-      "sha256": "1453e89bd137afcec78402c62e8b56b0cc330cf22facc4634776a372482dfb48"
+      "bytes": 221854,
+      "sha256": "46c9a8d5916d5f6c020c340eca4d7ffac16d7fb0bd72d4674e48e954bc688c20"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilab.cs3",
       "internalName": "Dizilab",
       "status": "package_ok",
-      "bytes": 199929,
-      "sha256": "f9b9fb79393d4d1db51f8657314bbbfd1e1e20551df01bf7657e1746cb068ba0"
+      "bytes": 213897,
+      "sha256": "ffd87815aeb92bfd76644eef71aaaa3492b0ab46efaeb09d98e7671c47087ee6"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziLife.cs3",
+      "internalName": "DiziLife",
+      "status": "package_ok",
+      "bytes": 218886,
+      "sha256": "5db5b4ed279112a2675212e33a0720dcf41836feefa69e0abe03f070f95eb678"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilla.cs3",
       "internalName": "Dizilla",
       "status": "package_ok",
-      "bytes": 213852,
-      "sha256": "95889db590f060a9bc5b76f53366f3b2d64389a762f005a240997b6db0578115"
+      "bytes": 228424,
+      "sha256": "e233d514a14bb1dc70aaed8e6e05db7d83cdeb0a0ff00a258e856c7f54f92906"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizimanya.cs3",
       "internalName": "Dizimanya",
       "status": "package_ok",
-      "bytes": 202400,
-      "sha256": "cec377d5360f55f31f501752384f81cc8dcbadee0ef97de5e8a9994b0afabffe"
+      "bytes": 216075,
+      "sha256": "c0338ed9b47b22a6979921bbd64c131ae33370be4eaffb30ca02fc376ea69177"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziMom.cs3",
+      "internalName": "DiziMom",
+      "status": "package_ok",
+      "bytes": 215942,
+      "sha256": "4d10378568b7388c98404a512def0667732f7adf2c6ca987edca05c87ca0f565"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPal.cs3",
+      "internalName": "DiziPal",
+      "status": "package_ok",
+      "bytes": 240758,
+      "sha256": "6332c4cfb21988032ada28bc4f363c7ca0757b47295aae639efb33094e46d95b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPalOrijinal.cs3",
+      "internalName": "DiziPalOrijinal",
+      "status": "package_ok",
+      "bytes": 220008,
+      "sha256": "5c96ec45a2e55440eb8ebd357fc2bf7aa0a886ed738538f5ef0d13fad5ff725f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPod.cs3",
+      "internalName": "DiziPod",
+      "status": "package_ok",
+      "bytes": 230507,
+      "sha256": "8d36b78589e6ed2d7ab5c3b2a0e6e835594e1fd65541056fc21014c8abdc1dbb"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizirella.cs3",
       "internalName": "Dizirella",
       "status": "package_ok",
-      "bytes": 209201,
-      "sha256": "86777fe8419b638030d8c67fc376171601e89999156c6d3a244e47e2139c566e"
+      "bytes": 223555,
+      "sha256": "ca75ccceffc7f2f81e97561010651c5e8d0417a87a2b8b06e5350e22adf84925"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3",
+      "internalName": "DiziRoll",
+      "status": "package_ok",
+      "bytes": 221958,
+      "sha256": "063c9a3d0de002e78f97f5f5c279fea8498ff9462c77a133ec6ea47f8746038f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziSol.cs3",
+      "internalName": "DiziSol",
+      "status": "package_ok",
+      "bytes": 221824,
+      "sha256": "7a02288a2593c5923808caf1e9dc0d894a38ba480bb954a35fff5e875fe9b80a"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
       "internalName": "Dizist",
       "status": "package_ok",
-      "bytes": 216498,
-      "sha256": "ba42d6032a737b28a23afb28b0d71252598c6fb343ad2db485013e0093419dea"
+      "bytes": 231400,
+      "sha256": "3f18f66fc108b3aefbda160676d89ff22175e39a3cb066ad6b166149a54e9971"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziWatch.cs3",
+      "internalName": "DiziWatch",
+      "status": "package_ok",
+      "bytes": 217260,
+      "sha256": "a482e09cf5e08ee7d0f1a74e7c9d5050661ea6a68b7d38ce0b63f5dd41b8f823"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziYou.cs3",
+      "internalName": "DiziYou",
+      "status": "package_ok",
+      "bytes": 212704,
+      "sha256": "4ae9ff38f5246b857269e02bbe71d58c9cf2f800aaa3e2aa3747e94d97b31295"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DMAX.cs3",
+      "internalName": "DMAX",
+      "status": "package_ok",
+      "bytes": 213862,
+      "sha256": "baf201c79bdcf6ab5d23d5673a29cf0771c2a467fa733914cfd9c1e71f92c14c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Donghive.cs3",
+      "internalName": "Donghive",
+      "status": "package_ok",
+      "bytes": 205779,
+      "sha256": "a2129b162983b7d979c57b91b445281507049aba86d99cf3dc6bd4b31f1434c6"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dongphimhay.cs3",
+      "internalName": "Dongphimhay",
+      "status": "package_ok",
+      "bytes": 209383,
+      "sha256": "50140fdb4d79556a05e1cf3233a0ca3f229a232b18d811e4a7dff76880edac36"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDizilerim.cs3",
       "internalName": "DramaDizilerim",
       "status": "package_ok",
-      "bytes": 204730,
-      "sha256": "5bbe459756b1469774c499ef83574315508bf8cadc8158b7654c794899ef7e16"
+      "bytes": 219296,
+      "sha256": "2cbe59c077da5ac938d8ce4e8e8bbc8ac9bfdc76a59d453a99af667642bce165"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDunyam.cs3",
       "internalName": "DramaDunyam",
       "status": "package_ok",
-      "bytes": 194167,
-      "sha256": "05e8dfef7da590e4a78a7cb3ed77005bc1a5bc6a0e0d47e74be2434eff87e53c"
+      "bytes": 207794,
+      "sha256": "8c399c497ad52d0a9a31deb4005153e9830ec634e8f58ae988a46fd873d7e0ee"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dramahq.cs3",
+      "internalName": "Dramahq",
+      "status": "package_ok",
+      "bytes": 210996,
+      "sha256": "f7128c99c4df223a0d71930d99baa432a425cf8ca3441f7921fcce4356d955d0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dramanice.cs3",
+      "internalName": "Dramanice",
+      "status": "package_ok",
+      "bytes": 207686,
+      "sha256": "6b20132bd32c2df763c539420e67bfc0889f894ca4c0d93712a94cb4cecd9856"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaVakti.cs3",
       "internalName": "DramaVakti",
       "status": "package_ok",
-      "bytes": 195302,
-      "sha256": "4b1388530dd1c23c7269b02c4b47bc3cbfbae43efeb0b55c69aad6b4655dc509"
+      "bytes": 208901,
+      "sha256": "a747846e28e1d1ba95ea63975ebdcdb5d83705ad5208911be330c8f7fb91bec8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dubbindo.cs3",
+      "internalName": "Dubbindo",
+      "status": "package_ok",
+      "bytes": 203814,
+      "sha256": "f676b34553b96a841b56d1f0159412003e6c69d318780d732e0fe8c70654a2e9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
+      "internalName": "Easterneuropeanmovies",
+      "status": "package_ok",
+      "bytes": 206461,
+      "sha256": "f6a9462e92dd150eab6f4deff5c13fb9e5d6f8aabaac168f302720592c45f55b"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmBurada.cs3",
       "internalName": "FilmBurada",
       "status": "package_ok",
-      "bytes": 203511,
-      "sha256": "a4a24fc04ca29ce67e83fc9c54140e7c65e9326caa76337e205f29824309b95f"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3",
-      "internalName": "FilmDozu",
-      "status": "package_ok",
-      "bytes": 193113,
-      "sha256": "270408fa02ed05efaffb987b98d09b062fc27ac8770104f882d7ed16eff2e04f"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmEkseni.cs3",
-      "internalName": "FilmEkseni",
-      "status": "package_ok",
-      "bytes": 206129,
-      "sha256": "6fcf3d007c71a691c4d67b0c0018b80dc4e0f2f6c4a74e1cf9907b20284d86ea"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmKovasi.cs3",
-      "internalName": "FilmKovasi",
-      "status": "package_ok",
-      "bytes": 201276,
-      "sha256": "5c04ce293cff8605dff41b329b4df1165c5e397ccb42502c6da064938d004eef"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi.cs3",
-      "internalName": "FilmMakinesi",
-      "status": "package_ok",
-      "bytes": 247584,
-      "sha256": "7ac4e31948add50ce4ba09fc4a7453ad0125602d93d3be0e480e5a896dca231a"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi2.cs3",
-      "internalName": "FilmMakinesi2",
-      "status": "package_ok",
-      "bytes": 200206,
-      "sha256": "545dab9311cc8536761a02d499f32c3b5bb64852cc9248bc732cc8b1450715de"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmModu.cs3",
-      "internalName": "FilmModu",
-      "status": "package_ok",
-      "bytes": 194880,
-      "sha256": "84ad78c24bdae0853ea62c7135616f74815e1c1943dec7321f462818102cacbe"
+      "bytes": 217463,
+      "sha256": "4b07c79881c13a4be384661fa7980112a6fc1e4d3e1bf329b850008fe3252334"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
       "internalName": "FilmciBaba",
       "status": "package_ok",
-      "bytes": 200410,
-      "sha256": "a7fc8148e4057755e6d079a60005dc560e5c98f7ce7b447b1be74cf5f6dce178"
+      "bytes": 214347,
+      "sha256": "864e89f64e54f8cccefa825f9c27baa9673da76957cd51a430244b9000f0d9dc"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3",
+      "internalName": "FilmDozu",
+      "status": "package_ok",
+      "bytes": 206808,
+      "sha256": "ae7a3692f716236c41f9ccd1a5a2f4f17b4e7a21523b0ba1735d04f59a52f53d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmEkseni.cs3",
+      "internalName": "FilmEkseni",
+      "status": "package_ok",
+      "bytes": 223505,
+      "sha256": "ec66a3deeed29e4b556b2edd59c78846e371afa6999550aaeab3789a687d6615"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmeserialeonline.cs3",
+      "internalName": "Filmeserialeonline",
+      "status": "package_ok",
+      "bytes": 212039,
+      "sha256": "35d58c4c5eb29253ce69084a23429e486cc8e448cb12be57a72e56d6b4f5c723"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmgecesi.cs3",
       "internalName": "Filmgecesi",
       "status": "package_ok",
-      "bytes": 200609,
-      "sha256": "8ab77a3328d25f0fbcf7bf149981e8f97ac7e4f6d6b864bf32ad5ecfab127660"
+      "bytes": 214439,
+      "sha256": "2500fd5e73399410a1da50322c321e2931ef9a258a773172c1b76c14739ffdfb"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmiFullizle.cs3",
       "internalName": "FilmiFullizle",
       "status": "package_ok",
-      "bytes": 195329,
-      "sha256": "944f0e49e816385b861af63ed724a91a703b3fd62bbb8b761107627dda58cfaf"
+      "bytes": 208912,
+      "sha256": "0c244cf5734704f2abeb9d611b4f3e18cc2e0f83f50efb8ddfa687580f9f4136"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizle.cs3",
       "internalName": "Filmizle",
       "status": "package_ok",
-      "bytes": 199078,
-      "sha256": "0af83be2dd30ed032cd48f68d32ae1dbbc4e48c8aa5749ffd58a703a32434ff0"
+      "bytes": 213117,
+      "sha256": "c8f62c9f53f22c6aea88f1619813486516cef19bd1e836505f01b7ceb6437c38"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleCH.cs3",
       "internalName": "FilmizleCH",
       "status": "package_ok",
-      "bytes": 230191,
-      "sha256": "a7f29e92f65d9ab0aec1c10d1c010622f2af23f1b65d75296b8a3ba1c13dbccb"
+      "bytes": 244216,
+      "sha256": "99ba5c1bf5278177463267ea898dc9678798954360a2ccbbb56ec3b4fc20a745"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmizleHell.cs3",
       "internalName": "FilmizleHell",
       "status": "package_ok",
-      "bytes": 193736,
-      "sha256": "b0747c3cb59291ab1e4d2d0d921d0cd4cee3c635b19a01e2df60a9763aa2f2fc"
+      "bytes": 207348,
+      "sha256": "cac6ecd09b7405b48ee82b652befd8d44c6826d448ec74d2e13a0317b7e0f77f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizles.cs3",
+      "internalName": "Filmizles",
+      "status": "package_ok",
+      "bytes": 208876,
+      "sha256": "af0b1165011ac2521d80091854d763757ddd60a5b6b53ad33b857ada0f2f7bcd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizleyim.cs3",
+      "internalName": "Filmizleyim",
+      "status": "package_ok",
+      "bytes": 221942,
+      "sha256": "87527b2504d9a057ab71f38814b66ce2beed16db95073a2fa5a07d28642c334c"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizyon.cs3",
       "internalName": "Filmizyon",
       "status": "package_ok",
-      "bytes": 201311,
-      "sha256": "f4f3926ea47cb7cc5273a900823110ebc15a59c5deaa6dc77e68b3011baf5daa"
+      "bytes": 215154,
+      "sha256": "beea261b087f6575a82d0b3df0dbba7ea50ccf6fb7eed41125278596a8095eee"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmKafasi.cs3",
+      "internalName": "FilmKafasi",
+      "status": "package_ok",
+      "bytes": 210407,
+      "sha256": "8fe113fa26d2bdca4d148239a219cd8b14335e46a27ec6c3ccc5fcede8ba663e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmKovasi.cs3",
+      "internalName": "FilmKovasi",
+      "status": "package_ok",
+      "bytes": 215107,
+      "sha256": "d7bb8bffecd78c5d312edf0449e9f94cfa7becb71ecfd04b88ce0526cc556bc1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi.cs3",
+      "internalName": "FilmMakinesi",
+      "status": "package_ok",
+      "bytes": 261475,
+      "sha256": "820423845a49a228db0291d302f0d1c56d6a9a85eedd6be7612dd393163de293"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi2.cs3",
+      "internalName": "FilmMakinesi2",
+      "status": "package_ok",
+      "bytes": 214103,
+      "sha256": "a962b90aa4283e6e37201041ab92bf76bf36d131c05914226a33d80ffa4471e4"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmmirasim.cs3",
       "internalName": "Filmmirasim",
       "status": "package_ok",
-      "bytes": 191873,
-      "sha256": "c7b4f103c06329ce4f370f0b24d6ff2999f85b1657a921ae94a4d8dd8e624da5"
+      "bytes": 205873,
+      "sha256": "b6c5a020042442be350eceea792a826ee0db8ebcb4f239fe791b4c592f637236"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmModu.cs3",
+      "internalName": "FilmModu",
+      "status": "package_ok",
+      "bytes": 208443,
+      "sha256": "63059a4c745e33e06e425a956faee161441b6389716a337d8a5e51bb08ee70dd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Fsonlinehd.cs3",
+      "internalName": "Fsonlinehd",
+      "status": "package_ok",
+      "bytes": 210756,
+      "sha256": "c23e03ceedcd5a1c472647e693308e21902e82a4e04a2c6665bbfe0b5ff52c13"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullFilmizlede.cs3",
+      "internalName": "FullFilmizlede",
+      "status": "package_ok",
+      "bytes": 210856,
+      "sha256": "2543e7c8830f743588ad50afae5c846635a9a30aa0e0d74234de244b6cd30284"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilm.cs3",
       "internalName": "FullHDFilm",
       "status": "package_ok",
-      "bytes": 207654,
-      "sha256": "a3995dc6724c07029c44b9a19a080cbe45921c15242644367168333e67ba1c9d"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilmOrg.cs3",
-      "internalName": "FullHDFilmOrg",
-      "status": "package_ok",
-      "bytes": 210532,
-      "sha256": "ad0a14b06cb93c14240c5779b89e1c7e67c8e3b360dd4c28f32067c275f9a44d"
+      "bytes": 223633,
+      "sha256": "a4bd9be1c7d9e18e7032f8b320d9334b742ea4855e33214c95ded6252d45d29b"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilmizlesene.cs3",
       "internalName": "FullHDFilmizlesene",
       "status": "package_ok",
-      "bytes": 199605,
-      "sha256": "b47bc78163f70fa0472c3f0cc9a04c1e7d73e37b0bee3a202c331a281af2ef54"
+      "bytes": 213555,
+      "sha256": "1fd6ba90d1ff2a9049dcfb1972e4d07f2f5d7617dcec1ffdbc82ac605aff8e97"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilmOrg.cs3",
+      "internalName": "FullHDFilmOrg",
+      "status": "package_ok",
+      "bytes": 224679,
+      "sha256": "e36ec7c4d51d91461e437ebd760b329745df2df2eaa4b0448659b92792e70811"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Fusionmovies.cs3",
+      "internalName": "Fusionmovies",
+      "status": "package_ok",
+      "bytes": 211901,
+      "sha256": "f2a30e00c8f08c222a8ea93f7a0b118069f332b180b6ba18156b5e4027a36059"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Gamatotv.cs3",
+      "internalName": "Gamatotv",
+      "status": "package_ok",
+      "bytes": 211360,
+      "sha256": "e2f5d1413297f6e5f2c56d333e24a48b07bf73557806f6e9922ccd9bd482f605"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/GoodMovie2.cs3",
+      "internalName": "GoodMovie2",
+      "status": "package_ok",
+      "bytes": 204915,
+      "sha256": "4003dfd7eeffaff68f358bdb0b3b724cacc13bf7ced706d9f44a3168725b2c83"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDCehennemi.cs3",
+      "internalName": "HDCehennemi",
+      "status": "package_ok",
+      "bytes": 211714,
+      "sha256": "79902f72a50036082f35f26cca8ad748e49cc69c7bf1a275f974d7f650142c89"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi.cs3",
       "internalName": "HDFilmCehennemi",
       "status": "package_ok",
-      "bytes": 274519,
-      "sha256": "ac07cb4dba30868c2d514c06a1de9a89f6fc644643249a33d6ef5cfca5f1a8cf"
+      "bytes": 288598,
+      "sha256": "bac87f65606dc28594499f1cbc8bcfdf93c3013b4955d13cb90490d3c7d693d9"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmCehennemi2.cs3",
       "internalName": "HDFilmCehennemi2",
       "status": "package_ok",
-      "bytes": 219364,
-      "sha256": "6c2199ccdfa8e59f0556454148a7d4b8a5b8f88008f03439d937654f89bc4aef"
+      "bytes": 232822,
+      "sha256": "7a2511cbc25ba5ebe2054398e05ccc855c28912c8cfbca12fef7e9d27eed363e"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDelisi.cs3",
       "internalName": "HDFilmDelisi",
       "status": "package_ok",
-      "bytes": 207268,
-      "sha256": "b32c46c691b7551c1653f5158b8f7374245268007a1388cf8fe2d1f9f40b3581"
+      "bytes": 221814,
+      "sha256": "3cae33cb12ed17ff433240f6a99047a24c90ec424e84dddbea14db6023a33fc7"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDiziIzle.cs3",
       "internalName": "HDFilmDiziIzle",
       "status": "package_ok",
-      "bytes": 230891,
-      "sha256": "32bfbd258d2ae7f9f89295ad94609128757e75ea4d129de523a42b07af5518d5"
+      "bytes": 245015,
+      "sha256": "51144112371520dcc338c4c33b47dcaed7424568703fa872b46662aa7da77fc3"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizleBest.cs3",
       "internalName": "HDFilmizleBest",
       "status": "package_ok",
-      "bytes": 207537,
-      "sha256": "e196f10e84879900c7c9bb095ff7a76640c3d6dca6eb509318fda7ca591e422f"
+      "bytes": 222073,
+      "sha256": "054a3ef209fcc5dd9920b6f3c222f53d03d211c54461a1a8ccfdf8f24f02f99a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmIzleseneNet.cs3",
+      "internalName": "HDFilmIzleseneNet",
+      "status": "package_ok",
+      "bytes": 214129,
+      "sha256": "803f94277f7ac7238abb05bb7279c27e1e4a35bfc50bd7b5b325fed4996c76aa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizlet.cs3",
+      "internalName": "HDFilmizlet",
+      "status": "package_ok",
+      "bytes": 216157,
+      "sha256": "793969367045cb85f106e64c926b721c5307b0dd6ef10042b3e0f625a45df230"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDrezka.cs3",
+      "internalName": "HDrezka",
+      "status": "package_ok",
+      "bytes": 207389,
+      "sha256": "2c93a922cb08227ec8e36f95dfb05a988fabc47685336a8ff8f7b5dde275e4b1"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3",
       "internalName": "InatTV",
       "status": "package_ok",
-      "bytes": 279620,
-      "sha256": "8f43a14b3acad54456587f86adfe703a4a3553e741f34215fad43d1bf0597fa2"
+      "bytes": 293835,
+      "sha256": "98938301884f2b3a227f824160cbd140ee973b742dd53ce56cfd05765dc9d5bb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Itasha.cs3",
+      "internalName": "Itasha",
+      "status": "package_ok",
+      "bytes": 212373,
+      "sha256": "8e7980732877e957a316f34bae11bd735df79147eefda70ed42504d149396247"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Izle7.cs3",
       "internalName": "Izle7",
       "status": "package_ok",
-      "bytes": 195897,
-      "sha256": "5927b5a6c7a3f09bca23c90af76558ac080ecd8440c6653fee4d9f49188fff75"
+      "bytes": 209424,
+      "sha256": "b2e7cf570c5cb7b6d64e31e5c9b186cb8ce866a33ebb1482f86230d81a175801"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/IzleFilm.cs3",
       "internalName": "IzleFilm",
       "status": "package_ok",
-      "bytes": 192369,
-      "sha256": "f631179e7773bade5b8b06e1aec63701f602d0ae7e0805409f059286a3421a5e"
+      "bytes": 206258,
+      "sha256": "1d2838b1a95405ab84e00de5434f213ae65c16361575e5f919f7d725ea82ea75"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/JetFilmizle.cs3",
       "internalName": "JetFilmizle",
       "status": "package_ok",
-      "bytes": 215169,
-      "sha256": "95dba60f99794fde43e9c1d4a85efee15fdb3fb080624142fcdae530a5e28ac9"
+      "bytes": 229532,
+      "sha256": "9cb45150af523bcc54c3dae201f441a6a8e1f1596cf81389493d337d8c1b18d8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kaizoku.cs3",
+      "internalName": "Kaizoku",
+      "status": "package_ok",
+      "bytes": 221872,
+      "sha256": "0b730d5754812400720ec72d4924d38d80c39e178ff78ca9f1b7c1f37dee6fb3"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KanalD.cs3",
       "internalName": "KanalD",
       "status": "package_ok",
-      "bytes": 198722,
-      "sha256": "86ba6f9b5350cc0aecc9607766e181ed0d334546ae76e6028fc904463f845c1b"
+      "bytes": 212617,
+      "sha256": "b6bdc9f43041503d0547242f4e4d7ce2719077da60072105f70659fd92b14669"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kodasusaka.cs3",
+      "internalName": "Kodasusaka",
+      "status": "package_ok",
+      "bytes": 209284,
+      "sha256": "b101197517ed98d876683bc1a2443e995c5f612b35d3f31e4cf680863b9e70e2"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KoreanTurk.cs3",
       "internalName": "KoreanTurk",
       "status": "package_ok",
-      "bytes": 202330,
-      "sha256": "1fc47308d16601cfdb2a93b59f5ed64d7ceefc7c76726b842f0f33db3bc8c01a"
+      "bytes": 216223,
+      "sha256": "1b5f18e5eab18d9b079b54076491746ee57f3db801f841757cc885ecedf03962"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Koredizi.cs3",
+      "internalName": "Koredizi",
+      "status": "package_ok",
+      "bytes": 209026,
+      "sha256": "ed6a0e4d6ffaeb25b93a708c117d62295b1530d169dd522e5367bdc308166f5f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
+      "internalName": "Kototv",
+      "status": "package_ok",
+      "bytes": 207426,
+      "sha256": "ee99256228de240794f0abb8116767018bc09d5b0e6a9b75dee7e19bdd49edc6"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KralFilmizle.cs3",
       "internalName": "KralFilmizle",
       "status": "package_ok",
-      "bytes": 194364,
-      "sha256": "ec21795d9d0e0fd8b62b712c1971c02d1c60a832852a1e5cc3702f02538b83b9"
+      "bytes": 207964,
+      "sha256": "14bec0013d9ad737948f95265993cee5592fe85ebd6b394e79f9e2c6a53d9c31"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kultfilmler.cs3",
       "internalName": "Kultfilmler",
       "status": "package_ok",
-      "bytes": 198597,
-      "sha256": "44ee9cc67822a2117ebb836097ecae9be95b7d7c17f0cd55a371a972806d5ecc"
+      "bytes": 213421,
+      "sha256": "ad70b34c950164e52efa2086faf058f248121e30da7cbb123dcf7f863c81bd7d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LiderFilm.cs3",
+      "internalName": "LiderFilm",
+      "status": "package_ok",
+      "bytes": 219631,
+      "sha256": "a5539e0e7a3ccb2c17e5a67ecd858b59a55566a44bbf7767e6d5161c4e269d36"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LookMovie.cs3",
+      "internalName": "LookMovie",
+      "status": "package_ok",
+      "bytes": 216023,
+      "sha256": "7480aa31a44f585f73cb822e578220ee7cb01e5d39a3cbb3fd2ae920c32b3dca"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LoveFilm.cs3",
       "internalName": "LoveFilm",
       "status": "package_ok",
-      "bytes": 206646,
-      "sha256": "db8c4c93f4b1d074808bb4af60e56b009deddc3a8128691787993b5513c881cb"
+      "bytes": 221077,
+      "sha256": "c52e856b924d9c49bb7301cb739d2e78fb969fe49212947abd2706e031a48195"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Meoo.cs3",
+      "internalName": "Meoo",
+      "status": "package_ok",
+      "bytes": 211966,
+      "sha256": "8f7aac21c33fbd32ca6f54fa044aca16ac8ec9fda0b95494550649a9c704da52"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MiniDiziIzle.cs3",
       "internalName": "MiniDiziIzle",
       "status": "package_ok",
-      "bytes": 196773,
-      "sha256": "2bf6f65780963e949183837444b84ed37d493ce310d750a34bb8b63fad38e2cb"
+      "bytes": 210271,
+      "sha256": "05facfa1f1db57b5fc486bae4136359e47f5e34186279f45cd476d36d33c44d8"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MinikaCocuk.cs3",
       "internalName": "MinikaCocuk",
       "status": "package_ok",
-      "bytes": 195901,
-      "sha256": "59c5869fc797239f932e611e80d2113aa72f2b4fb8f0eeda61a4e9f9b1f9d463"
+      "bytes": 209393,
+      "sha256": "16e22c382b875f45c7214ea0b58ae3026a10863f26d11459503822577607107f"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MinikaGO.cs3",
       "internalName": "MinikaGO",
       "status": "package_ok",
-      "bytes": 191717,
-      "sha256": "2b73ff13be85a4b3dc98e0a9fecb655706af5cb746f707796306f0c8d0daf3ec"
+      "bytes": 205658,
+      "sha256": "52faae18c8c8ede87cc0209665a8bdf89653baf4f142ef0e4f2c5a7eeccce279"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MonosChinos.cs3",
+      "internalName": "MonosChinos",
+      "status": "package_ok",
+      "bytes": 209462,
+      "sha256": "35889d0ac80a46cd56bece040e72ff45c3c894a731c9fb1eff7396d8fde324e8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Motchillyy.cs3",
+      "internalName": "Motchillyy",
+      "status": "package_ok",
+      "bytes": 208669,
+      "sha256": "da22494ed517a0ad4ad3d94bf4f0c755c1ef82f9b0595365bdae6f292b6bd1a3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MotPhim.cs3",
+      "internalName": "MotPhim",
+      "status": "package_ok",
+      "bytes": 209103,
+      "sha256": "08d29ea7877ddd0a412761216949d5537ff23352ce29db1c40574c9dbe761800"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movi47.cs3",
+      "internalName": "Movi47",
+      "status": "package_ok",
+      "bytes": 218962,
+      "sha256": "62e9c081f5d5697b8be36c72ce654cf3f153a1870a4e24cfe5aa83c1c6aef539"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie089.cs3",
+      "internalName": "Movie089",
+      "status": "package_ok",
+      "bytes": 208037,
+      "sha256": "c705fedf3e4a1b058ef29f016c19c40dc2f0f5df5de9f054e868481b2865bb33"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
+      "internalName": "Movie4",
+      "status": "package_ok",
+      "bytes": 215476,
+      "sha256": "ea3637e4f41ea3c99352af71c209fb88d6c21103e4c2e2d9ba28844f03b03657"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Moviesjoy.cs3",
+      "internalName": "Moviesjoy",
+      "status": "package_ok",
+      "bytes": 215069,
+      "sha256": "67e694638ed39b96060935e1a090a60cd0517ad209a8edc42094854526760813"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NetFilmizle.cs3",
       "internalName": "NetFilmizle",
       "status": "package_ok",
-      "bytes": 204016,
-      "sha256": "539e3aa520f532bdeeb0073305d94b443bc655e5928e30088ab1670f05083052"
+      "bytes": 218169,
+      "sha256": "769393d1735f3b2b937574b9e0be4a7f7b2ca1a91b8536a1021a0b0534f7d460"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NowTV.cs3",
       "internalName": "NowTV",
       "status": "package_ok",
-      "bytes": 197244,
-      "sha256": "1c2ff2aae83e73ff3f363e9fb92a06eca6c329f592f19d03248cf50205726b2a"
+      "bytes": 210776,
+      "sha256": "855744fe05604de4889c67e7279d20ada137d126234f5b33a20c1e16c2142a02"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Onepacetr.cs3",
       "internalName": "Onepacetr",
       "status": "package_ok",
-      "bytes": 195320,
-      "sha256": "3ce1518a5657de14f8983308238cbbcaf08e7c81e06d8642daeb92efc2ab18ee"
+      "bytes": 208856,
+      "sha256": "9c8f0fe832ce5611284a56311beb1eb477e1137483d386e10cfe135695a47f9d"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineDizi.cs3",
       "internalName": "OnlineDizi",
       "status": "package_ok",
-      "bytes": 204039,
-      "sha256": "371ac225f2a43c18fcd59e3bd839de63de6364601e451da72f8b77af8708c9d1"
+      "bytes": 217874,
+      "sha256": "7def658ed8ab649912468f8a10bc0c44dada40c3d40a95fabbc06274879e84e7"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineFilmizle.cs3",
       "internalName": "OnlineFilmizle",
       "status": "package_ok",
-      "bytes": 190408,
-      "sha256": "9a8a50833af8bbfb9b5275638928a83ea79fee2aba7da34e4af446929a65db27"
+      "bytes": 204554,
+      "sha256": "47cb6915ba0f45a14a7e7dd942ecc2803ad8c65814d684970ef4e919784f17f1"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OpenAnime.cs3",
       "internalName": "OpenAnime",
       "status": "package_ok",
-      "bytes": 207190,
-      "sha256": "4527bdd0a2565d9437365291e1c432c5404a21a0eef81af61b28d0c4d9e3682c"
+      "bytes": 221623,
+      "sha256": "f7a5a69bd0b1cde6b773c5c3e670fcb321c5d4521d98248a522f061e5bdfaeb3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Pelisflix.cs3",
+      "internalName": "Pelisflix",
+      "status": "package_ok",
+      "bytes": 210808,
+      "sha256": "6c04cbe6e88d4caf77bc7259f6b96ac4c3d851ea861c7ee17f5407f8f60da87d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Pinoymoviehubs.cs3",
+      "internalName": "Pinoymoviehubs",
+      "status": "package_ok",
+      "bytes": 209085,
+      "sha256": "1f1788b28b6bd83d0187279951d80591d112db09dd66cd43852d2d407ea724a4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Pinoymoviepedia.cs3",
+      "internalName": "Pinoymoviepedia",
+      "status": "package_ok",
+      "bytes": 206307,
+      "sha256": "28a747f9015e4e862ce702e8e0fab3c040b8a5bbedc23f58f3675f9cfcb27323"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Pressplayz.cs3",
+      "internalName": "Pressplayz",
+      "status": "package_ok",
+      "bytes": 213214,
+      "sha256": "93b547e1f8e2919fc314b8498f1fa109a3e81b48e7bf19b9e8fa29f30162984a"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/PuhuTV.cs3",
       "internalName": "PuhuTV",
       "status": "package_ok",
-      "bytes": 199292,
-      "sha256": "5fc39eb552ba25974fb4539cfd314f88c4ff65b35cc104e18bd30ca685ebba91"
+      "bytes": 213190,
+      "sha256": "29d99ec8d8f1037a24249bf125e685542796cb5d24207266b206ecf33b359fac"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Rectv.cs3",
       "internalName": "Rectv",
       "status": "package_ok",
-      "bytes": 207422,
-      "sha256": "96fe04514d33483a86875161b2a5e57660768038f2d3f6407ad941a9d590dd77"
+      "bytes": 221893,
+      "sha256": "f6ca575938b37e6d4deace06f0a6375894b11ca26b74fdaf4558d25bca4336b8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
+      "internalName": "Retroflix",
+      "status": "package_ok",
+      "bytes": 205537,
+      "sha256": "ea6b6e55082b31a625beec7735f54bc1f7bc9a5d3eef57d6275dada65ce6c503"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketDizi.cs3",
       "internalName": "RoketDizi",
       "status": "package_ok",
-      "bytes": 210079,
-      "sha256": "49ad5da68cc1007652ebd82df67042460928c6c24524d7663f1d1dff1485374d"
+      "bytes": 224347,
+      "sha256": "8c7a6668530c9b6720f19b68ec91fd289937b8e3af2bded142d3da58fb3fc543"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketFilm.cs3",
+      "internalName": "RoketFilm",
+      "status": "package_ok",
+      "bytes": 214305,
+      "sha256": "26a233ea83b6bbfd77668009e06fedc2534e983925195295c38aad6b55ce77a5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Samehadaku.cs3",
+      "internalName": "Samehadaku",
+      "status": "package_ok",
+      "bytes": 209251,
+      "sha256": "40ab2a931dd95d595f90c2477831849864d6368c14e320cf286ed798d0ce826c"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SeiCode.cs3",
       "internalName": "SeiCode",
       "status": "package_ok",
-      "bytes": 196949,
-      "sha256": "47b662d10e2bfad195d7154456eddd5541a79a8b8d18e15f49b27bc15e923014"
+      "bytes": 210621,
+      "sha256": "b7834b39300325fd13f401e610d286cffe03e10138f18384e9eb71398ce89c40"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SelcukFlix.cs3",
       "internalName": "SelcukFlix",
       "status": "package_ok",
-      "bytes": 217999,
-      "sha256": "2f809807b326bfa4822dbac52f8fc53d7d4d7e9c96ca79e9bd9a5ae31b97d4fb"
+      "bytes": 231852,
+      "sha256": "94b293ab01d3706ee986ce54e5e820c59be023109e8933c08dc01d0618b7a920"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Seriesdays.cs3",
+      "internalName": "Seriesdays",
+      "status": "package_ok",
+      "bytes": 208392,
+      "sha256": "185eff63aaaf6d5433f77775502d99ff5166dc61b3b1843c29289669039d4b9d"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SetFilmIzle.cs3",
       "internalName": "SetFilmIzle",
       "status": "package_ok",
-      "bytes": 202974,
-      "sha256": "9a4484e31c9500b72e3789ab71603454ec3351e7a87eb4bd2de5694220f060e0"
+      "bytes": 216604,
+      "sha256": "9f0584f3f9fb248545ba2ec1cb15340a750c4bb55cc8b9c97d3d1e22d4473562"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sezonlukdizi.cs3",
       "internalName": "Sezonlukdizi",
       "status": "package_ok",
-      "bytes": 215091,
-      "sha256": "e2c52763eac7a2ade0c9ef6a3cd2c0a6dfce578d5ffa4d63f61155c3e8c31948"
+      "bytes": 229860,
+      "sha256": "92c71e68e33a24e7683cc1d4b8f5d882ecba7c78588277713162df2ddc08f94b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Shonen.cs3",
+      "internalName": "Shonen",
+      "status": "package_ok",
+      "bytes": 209181,
+      "sha256": "c3bd1d050345e271e08ce04110b22aa5200677539911c3e459d3d30874ad80d0"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Shortizle.cs3",
       "internalName": "Shortizle",
       "status": "package_ok",
-      "bytes": 196695,
-      "sha256": "bd960a7cae13fb5162e84e9c241ba9a4ae234df597055f845b64377bd75843c0"
+      "bytes": 210344,
+      "sha256": "c4be4c94dec384fbf3410cbde0bc282c9ded3deeb7a97aa5893dc665d96d3b44"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ShowTV.cs3",
       "internalName": "ShowTV",
       "status": "package_ok",
-      "bytes": 191480,
-      "sha256": "5e006d90ae4845c69301fea9d557d50b48d247bf3460820812ed0fb9709a44d0"
+      "bytes": 205608,
+      "sha256": "6b4b660b40bab28bf1008e30a94a327513d1e7b5bafe07dcfed19ab58f322eca"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Silverscrin.cs3",
+      "internalName": "Silverscrin",
+      "status": "package_ok",
+      "bytes": 206309,
+      "sha256": "8bbdde61ac02e019b029f0185294e93eb1513b1fa584b4d4091b33cb013a3796"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinecini.cs3",
       "internalName": "Sinecini",
       "status": "package_ok",
-      "bytes": 210105,
-      "sha256": "88c8ee7a81b9d5f888ea72d65f96069fd7e2a79c820008175a739b9ac8e17d5d"
+      "bytes": 224475,
+      "sha256": "fa559d1a7d1d78be36272c084b3b206727fd3806f2dc6778f00d0ced9e7be0ef"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaCX.cs3",
       "internalName": "SinemaCX",
       "status": "package_ok",
-      "bytes": 197710,
-      "sha256": "d35fc3c67b339215cb6ad4af79d92e86ae4169f701883484bdd6cb2578af179b"
+      "bytes": 211413,
+      "sha256": "f1a02c5cfd64c0bafa0621ab22c4a939057f6c3c152d0758ac9e25fc0c3f1582"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SinemaIzle.cs3",
       "internalName": "SinemaIzle",
       "status": "package_ok",
-      "bytes": 206165,
-      "sha256": "808a048a26a251f68f62d79a707826348916af4df7a0f26bef468ca74d882bc9"
+      "bytes": 220609,
+      "sha256": "e7d00b8be210252015c7a838d3ac333662a63e5fdfbaaa240c7aa6c31624083f"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemakolik.cs3",
       "internalName": "Sinemakolik",
       "status": "package_ok",
-      "bytes": 196506,
-      "sha256": "dad60c634e54d0a13e72e70611949af1f547b3e9b9c985a8dbb10b5c873e1dd1"
+      "bytes": 210101,
+      "sha256": "b3fe51e42f0fadd974f9a4c3b4c010532f743e7fe2093592f6c3fbf841181f1d"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemetrik.cs3",
       "internalName": "Sinemetrik",
       "status": "package_ok",
-      "bytes": 215732,
-      "sha256": "6fe4da7c38dcc11e584de4354a482030c1e63e79bdce726f0a5581e0b3ad4c46"
+      "bytes": 230116,
+      "sha256": "b7b1054c3ceb0bb79fae9deec304214514f420b67555977a30f69c922ea116b3"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinezy.cs3",
       "internalName": "Sinezy",
       "status": "package_ok",
-      "bytes": 199481,
-      "sha256": "341292c66c2629edbe34977b00c52938308f2d96d15c94169f4a63e5858e013f"
+      "bytes": 213617,
+      "sha256": "aa89ed9e2bd2da1ff0581503dbf4f66ae5d85905dea52a68c3154c37be3573d7"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SonAnime.cs3",
       "internalName": "SonAnime",
       "status": "package_ok",
-      "bytes": 204865,
-      "sha256": "786f3c27fcad45d1e38f099e736fd378a8b88cfac7afe0902c2107cc17f267c2"
+      "bytes": 218975,
+      "sha256": "9fe513825e3d9efdbfa7640bb428f66b0c11e77fe784812b6f9abda0d6b626aa"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StarTV.cs3",
       "internalName": "StarTV",
       "status": "package_ok",
-      "bytes": 194429,
-      "sha256": "f2b1fea80cea467efe7b8ccc0055431115085e829d3d16d9cf96d45b88225f10"
+      "bytes": 207938,
+      "sha256": "d468ea811ea0e1334ba8d98231b0d3083a7f8a0caf90fc8e7b02ac54bfeefb4a"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StreamImdb.cs3",
       "internalName": "StreamImdb",
       "status": "package_ok",
-      "bytes": 224188,
-      "sha256": "43e70bd8f1bebc6dabeef5592230d80bae9400fab9ea0b18ac4c4f836c6a8730"
+      "bytes": 237764,
+      "sha256": "8c89f549db56df08a0f57d0ac6ed917fe6ac3ac264052760611c566a3c39018e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Streamingunity.cs3",
+      "internalName": "Streamingunity",
+      "status": "package_ok",
+      "bytes": 215298,
+      "sha256": "89e4e8ccd176965958e81b5b4b31217494286642ada8c46ea4d561dd0579d307"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Supercartoons.cs3",
+      "internalName": "Supercartoons",
+      "status": "package_ok",
+      "bytes": 206824,
+      "sha256": "14c83464e61ebafca8f9b10ce844337b9de3080e3610524f4569e570aa950485"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Superfilmizle.cs3",
+      "internalName": "Superfilmizle",
+      "status": "package_ok",
+      "bytes": 211815,
+      "sha256": "c8997036a20e41d3cd5d8baabcd3c5bcb24ce621999856f0397cc5ed7e3cb11a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Thugtv.cs3",
+      "internalName": "Thugtv",
+      "status": "package_ok",
+      "bytes": 214488,
+      "sha256": "a1bb67066c99783201500ad8fb05d10f09e10feda93fd2ee5b9819e274216865"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TLCtr.cs3",
       "internalName": "TLCtr",
       "status": "package_ok",
-      "bytes": 199480,
-      "sha256": "7f28f5c1b8afb2a77448e7a7c686b6f060ebb6bcb16b4dcec30c3d92260212fe"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TRT1.cs3",
-      "internalName": "TRT1",
-      "status": "package_ok",
-      "bytes": 204424,
-      "sha256": "a50fda7d1e2c7de29f159c68041f885e15fbeb534867cc7bbab34a29f48e61be"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV2.cs3",
-      "internalName": "TV2",
-      "status": "package_ok",
-      "bytes": 196689,
-      "sha256": "f4fce648233ba0ff9f7dc9a39c686e7b9c4606dfeeaf42ea38d03d801c13ce1d"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV8.cs3",
-      "internalName": "TV8",
-      "status": "package_ok",
-      "bytes": 193413,
-      "sha256": "a4d0e631621507fef140fb4efdbd02ee7c62a971fe25dcc8874b35306587cd80"
+      "bytes": 213273,
+      "sha256": "ed99f243196031e54e815782fb94e0296fc0a0cf2020257a910f5344a56d27e4"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Toruko.cs3",
       "internalName": "Toruko",
       "status": "package_ok",
-      "bytes": 199723,
-      "sha256": "93ea80623a2aebf3bf5b73464553d3110f118c4edc38faf3086b2a0f212aebcb"
+      "bytes": 213663,
+      "sha256": "ac97cd20bfce5b73f43f35644c9fae349e2a67fbce0b9b3226f749c3b5007e87"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TrDiziIzle.cs3",
       "internalName": "TrDiziIzle",
       "status": "package_ok",
-      "bytes": 201169,
-      "sha256": "ae4b0b8fdf00494c01b9087589223bc5f04efcf08c96d49ce2c0a339985167f9"
+      "bytes": 214905,
+      "sha256": "8f4864aada900c1fa6971ca35b948bba70bbfc5360baf7cee2eebd4d23689e01"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TRT1.cs3",
+      "internalName": "TRT1",
+      "status": "package_ok",
+      "bytes": 218314,
+      "sha256": "5578a61c9e81a1a9c4519f7b30f6dc9f569f791c0ac7f6046dc0acd8b00cf463"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Turkanimelist.cs3",
+      "internalName": "Turkanimelist",
+      "status": "package_ok",
+      "bytes": 213244,
+      "sha256": "49737cb8c4eb9ca02a145fe6eb5c65236e0757a917e5f8fd76b2ce4b989ac7f1"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkAnimeTV.cs3",
       "internalName": "TurkAnimeTV",
       "status": "package_ok",
-      "bytes": 203708,
-      "sha256": "fbe68e55d7e9efde5e856b600309b966fc7d9e3685a890d834bdca6f16cd09b2"
+      "bytes": 217504,
+      "sha256": "601659e3573e16b5317ed3a72d7c28a6d81cfccd52cb7d5b95ba1448b1c28ad2"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceCizgiFilmArsivi.cs3",
       "internalName": "TurkceCizgiFilmArsivi",
       "status": "package_ok",
-      "bytes": 205015,
-      "sha256": "e9c3452048560ea3658991fd6026b3a5ccc7402ec47f2c6efb40a2e09e352f23"
+      "bytes": 220014,
+      "sha256": "6f48f29410e8c3344acef5d380a837db7523f61385518a5ab034034f8f178b8e"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceDizi.cs3",
       "internalName": "TurkceDizi",
       "status": "package_ok",
-      "bytes": 211727,
-      "sha256": "063917e1003bc6bb2ee54e334fee2cac4e14dc0185a127c646150e70d3f21233"
+      "bytes": 226749,
+      "sha256": "d3f67508216a8adad5da65dfd769338b05d1104331cdcd3707b7a52e5bd92889"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceFilmIzleHD.cs3",
+      "internalName": "TurkceFilmIzleHD",
+      "status": "package_ok",
+      "bytes": 206137,
+      "sha256": "32330c001000720a5ca85a35ae5f5a429d27c47dab9d6b72ab8ba53639c868f4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV2.cs3",
+      "internalName": "TV2",
+      "status": "package_ok",
+      "bytes": 210256,
+      "sha256": "ece76c854abee0bc5d009536519aba598d5fe410419bec3da0248d44cffbb8bf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV8.cs3",
+      "internalName": "TV8",
+      "status": "package_ok",
+      "bytes": 206926,
+      "sha256": "25a684b261770ee41b1c35396fe7a4b1d2ddb9d2c359b12d264b9692764a3d8f"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TvDiziler.cs3",
       "internalName": "TvDiziler",
       "status": "package_ok",
-      "bytes": 200989,
-      "sha256": "89aa6c4a2a9562cb3f1fcdbede8ba2d12ad00ac5c2a9031c7212338f67d69ee0"
+      "bytes": 214740,
+      "sha256": "0530e8713f3ac9d1e1db1c095f0d9691aff4e388ee7d344964775051b899357e"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/UltraFilmizle.cs3",
       "internalName": "UltraFilmizle",
       "status": "package_ok",
-      "bytes": 200285,
-      "sha256": "5724e8dd9754d360f8eaf92543cbc029e6a21e51ab19312bf0d1df6f4e32ae5f"
+      "bytes": 214114,
+      "sha256": "e9909f2fe6e14b344098b8ca3001c2760aea1510bc2bb7d51d71a29713c236dc"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/VenusFilmizle.cs3",
       "internalName": "VenusFilmizle",
       "status": "package_ok",
-      "bytes": 201677,
-      "sha256": "7f35a80972713acbb86d48ad6026b3ad6aa9ee973387fdb2dc0b62f40ab3f162"
+      "bytes": 215401,
+      "sha256": "182f56db2c626a213900a4e424144a81bf3ba4b4e85b25350b53fc0e162c3139"
     },
     {
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebFilmizle.cs3",
-      "internalName": "WebFilmizle",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Vezifilmehd.cs3",
+      "internalName": "Vezifilmehd",
       "status": "package_ok",
-      "bytes": 199224,
-      "sha256": "9ed15db5dbf9b3115ef6c45384b955d2051b6f4a8a52d9961e4fdd5cfec551ca"
+      "bytes": 213683,
+      "sha256": "33c5bc69d861bb2215bfb85b5069ab07afdca357c375cf25058bfc9cba20936a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Veziseriale.cs3",
+      "internalName": "Veziseriale",
+      "status": "package_ok",
+      "bytes": 212283,
+      "sha256": "750ad9788a8ef7d72fb4870beebb1d7df4a846aad7c41e2d399d4fa1ef66c188"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Watchdocumentaries.cs3",
+      "internalName": "Watchdocumentaries",
+      "status": "package_ok",
+      "bytes": 206565,
+      "sha256": "8947f8f6d2ad00caba1de996277753a53b3f1fc83f8781f5ffe61537ab19e860"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebdramaTurkey2.cs3",
       "internalName": "WebdramaTurkey2",
       "status": "package_ok",
-      "bytes": 211566,
-      "sha256": "baf0e7951a0e344097d850bb070fdc5ad8fe05a3ca3ea48cda0484f1e3ed13ad"
+      "bytes": 229278,
+      "sha256": "8d039bffab51e929446ca61027261998c42e6be8755f9dc12ff7bb5f99d6fc18"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebFilmizle.cs3",
+      "internalName": "WebFilmizle",
+      "status": "package_ok",
+      "bytes": 213201,
+      "sha256": "84a126c28d78db9b372300d00504c2a7071120fc1853ef5343047969f34e6e12"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3",
       "internalName": "Weboo",
       "status": "package_ok",
-      "bytes": 205170,
-      "sha256": "23f14d410370fde2f9566eb8ee32a87f357b9600ef3ede7d65d4242287376eed"
+      "bytes": 219474,
+      "sha256": "83c45fb2e1231ae3c207328f17612725e6522fb8d7cbe982042e96659c37b40d"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebteIzle.cs3",
       "internalName": "WebteIzle",
       "status": "package_ok",
-      "bytes": 204084,
-      "sha256": "8b4872e7e33ceb7d6201f0dbb8bbb439332054738892c5301d296e7230b88524"
+      "bytes": 217931,
+      "sha256": "44dadf8e5c9dfdd1b51358b24e3b3a322eba4f45ff159b78515ae5e78260689a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WedoTv.cs3",
+      "internalName": "WedoTv",
+      "status": "package_ok",
+      "bytes": 210131,
+      "sha256": "61b0d0302f1ab3b11578debd780d93d8deaf5302e9ea777958ada92ce0113777"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Wiflix.cs3",
+      "internalName": "Wiflix",
+      "status": "package_ok",
+      "bytes": 207320,
+      "sha256": "f9ef0e2dc4fd541e9f0fb515d3f1a37e0888023328b7ac3f3308c03b55bf56b1"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Yabancidizi.cs3",
       "internalName": "Yabancidizi",
       "status": "package_ok",
-      "bytes": 216841,
-      "sha256": "9b4cf11ea5b9915ca29474f1450bb1c1bc4030db38a826b36769a191585a4246"
+      "bytes": 230821,
+      "sha256": "3f3c6a6658530b676c8f3e56c8313fc2ba009f994d61549bdbc5450f77af0394"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YeniKaynak.cs3",
       "internalName": "YeniKaynak",
       "status": "package_ok",
-      "bytes": 199041,
-      "sha256": "754ef40004ae87411093219901f237763083f688fba538837179d14d081e546e"
+      "bytes": 213015,
+      "sha256": "445e023eb637e4ecfc838ac9c7818fae39574d8b9af6697fee46e793e5caf275"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YerliDiziler.cs3",
       "internalName": "YerliDiziler",
       "status": "package_ok",
-      "bytes": 205836,
-      "sha256": "360af23f72622997bc8fda206a00d6afe4468bcb336f4552b64431b1af4331e3"
+      "bytes": 220155,
+      "sha256": "a937c168671894012bf9cb4af08e1b3191d03c71379cf87f1249945a374a66dd"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YesilCamTv.cs3",
       "internalName": "YesilCamTv",
       "status": "package_ok",
-      "bytes": 203099,
-      "sha256": "611e3a68ab249e0fb06e5a6f7cdffdfb7d4c56d51d7d5d6b8709d3c0af8d1f4b"
+      "bytes": 216982,
+      "sha256": "532ee90e820853a28b77dae67c83625a4d644a838d9be1324c4927343932afdc"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Youplex.cs3",
+      "internalName": "Youplex",
+      "status": "package_ok",
+      "bytes": 219620,
+      "sha256": "7982f0061e7b3280d26f0a234b2e8942cd0565dccb90e765da538aabb2ec1938"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",
       "internalName": "YouTubeDiziFilm",
       "status": "package_ok",
-      "bytes": 210850,
-      "sha256": "a1bce81a6141ea7aa0884d0a29782cbe017cc71794c8a87bdd65d87cac4b749e"
+      "bytes": 226038,
+      "sha256": "5ba47bf145846b28283c9f6bebc90ff9ef91e18716de2e5f8f28742a5dc78e3d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Zetflix.cs3",
+      "internalName": "Zetflix",
+      "status": "package_ok",
+      "bytes": 209319,
+      "sha256": "6439b8f5d94758d4d8c4a4e77fa12e73346fbd3d27fe4ae721cd291190a97918"
     },
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ZipFilmizle.cs3",
       "internalName": "ZipFilmizle",
       "status": "package_ok",
-      "bytes": 199860,
-      "sha256": "eb61b56aba3a2c2ea087b89087d7fd920eaaea99e8ac8f646a833b82ec60d736"
+      "bytes": 213818,
+      "sha256": "9ee4ecd549a050d1e24380cdd5f7a62c5232a97805f7af586478acde6c999ce2"
     },
     {
       "url": "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/builds/AnirexTo.cs3",
@@ -6801,991 +7334,1516 @@
       "sha256": "22832e91fddbe95986a26f067d944aa764c2c5bebd77e000d5809fd6d50e2d7f"
     },
     {
-      "url": "https://repo.bigbullapp.com/dl/ATV.cs3",
-      "internalName": "ATV",
-      "status": "package_ok",
-      "bytes": 200511,
-      "sha256": "884a2b87907c86ef95aeb38e0285db7f2fd93217c5b6111749e398a275e6a5d8"
-    },
-    {
       "url": "https://repo.bigbullapp.com/dl/AniArsiv.cs3",
       "internalName": "AniArsiv",
       "status": "package_ok",
-      "bytes": 197982,
-      "sha256": "1f56f4ef17ad7b10c54fbddbf91168c861a21f94b0678dfb3a5fca8f84c2a3d3"
+      "bytes": 211690,
+      "sha256": "9e590f51fdac9375ccd43a3f6c37f78a2b5dbb3eb712dbb50ef828c5e244d435"
     },
     {
-      "url": "https://repo.bigbullapp.com/dl/AnimeTR.cs3",
-      "internalName": "AnimeTR",
+      "url": "https://repo.bigbullapp.com/dl/Anichin.cs3",
+      "internalName": "Anichin",
       "status": "package_ok",
-      "bytes": 210512,
-      "sha256": "c31dc6f5855bd64db7f1e3185672ec06ea35f5d3d36b87e0b6799dc555270f20"
+      "bytes": 207171,
+      "sha256": "7dafef4978c4a75198e817d963f329abd922e37a93a12d83a3a4be5669e9b9f5"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/AniHQ.cs3",
+      "internalName": "AniHQ",
+      "status": "package_ok",
+      "bytes": 218658,
+      "sha256": "ca12d9788cb74b745d0b1ecc49b87319bd1a9f2e329d6b00bfece1a12b94776e"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Anikage.cs3",
+      "internalName": "Anikage",
+      "status": "package_ok",
+      "bytes": 212814,
+      "sha256": "a8be15d18fea25aeea95ae75ae81883558a78be33bfb63494ff7e971cc73cfe7"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/AniKare.cs3",
+      "internalName": "AniKare",
+      "status": "package_ok",
+      "bytes": 214629,
+      "sha256": "861da47a46919fbcb895f983f22356c0effaf3810d30996f769f0f14b86c864d"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Anime9.cs3",
+      "internalName": "Anime9",
+      "status": "package_ok",
+      "bytes": 205796,
+      "sha256": "b2c1790817ccf48354c3dc44ed74a3a589a037b540e0da6dba7351b688e95103"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/AnimeciX.cs3",
       "internalName": "AnimeciX",
       "status": "package_ok",
-      "bytes": 205019,
-      "sha256": "358f9c593f687eae81e898f883eafa8715171c913fba6c89d593c4610c0bf90a"
+      "bytes": 219333,
+      "sha256": "e613133cdfe6429f820a99de220e86da6ea00b61af14360499abd42079b0b945"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Animeflv.cs3",
+      "internalName": "Animeflv",
+      "status": "package_ok",
+      "bytes": 208296,
+      "sha256": "c4cf05ab1155e409be58e0fdcfdbc313bbbc09fcb5a631da7c7ed02d3509837b"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Animeler.cs3",
       "internalName": "Animeler",
       "status": "package_ok",
-      "bytes": 198511,
-      "sha256": "808d69a81d9920a335cd5eb5dc21f877bfcf9bbb85c8a333e06690f98f34ecce"
+      "bytes": 212235,
+      "sha256": "fa742dcb4a70bc37b523430e549fe8f5bffb54f3b7a4a752f342e8ff6122b82e"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/AnimeTR.cs3",
+      "internalName": "AnimeTR",
+      "status": "package_ok",
+      "bytes": 224751,
+      "sha256": "08474685a0786aa7ed163ba22c60cd71681e35749dfd129dd40ea05bbf0df55a"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Animexe.cs3",
       "internalName": "Animexe",
       "status": "package_ok",
-      "bytes": 206862,
-      "sha256": "1ad541332665a49219d917f2a7bc1ba2b660c30cc4f999863eae343989bb64e1"
+      "bytes": 221269,
+      "sha256": "22a6138bec1101fb9319d1a403f778f93bd572783e4274da78a0d0b583cb3518"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Animexin.cs3",
+      "internalName": "Animexin",
+      "status": "package_ok",
+      "bytes": 206051,
+      "sha256": "c820361af59f3db1563d2982e2c7fb9e09828cafdfd9f430a5ee973ceb4536b2"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Anizm.cs3",
       "internalName": "Anizm",
       "status": "package_ok",
-      "bytes": 209088,
-      "sha256": "2a98aae0ecf5a6c6c449e227fedc4c20a3de15dd0b07349d11e165b02573cf3e"
+      "bytes": 223497,
+      "sha256": "93d8e57d2c35656edf57424536114ae54e4a4c0231989365e2337f5c3f071e45"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Anizume.cs3",
+      "internalName": "Anizume",
+      "status": "package_ok",
+      "bytes": 214190,
+      "sha256": "5ec9316950d65607806ced987789734fad32c31d08f600c7632226663b7bd203"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Arc018.cs3",
+      "internalName": "Arc018",
+      "status": "package_ok",
+      "bytes": 208132,
+      "sha256": "ff99c2c53fdaa695da624acc977a60f391feb50370566b303ced9ec3472786f9"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/AsyaAnimeleri.cs3",
       "internalName": "AsyaAnimeleri",
       "status": "package_ok",
-      "bytes": 212390,
-      "sha256": "4d76299ce8f421260a1984ee44953ee316582134a18f01945dacc819cebc6dbd"
+      "bytes": 226744,
+      "sha256": "7c24100c0d298a4f35bbc4dc4e8f89fce01dc6dcad1232e744b0f24766e24e23"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/AsyaDizi.cs3",
       "internalName": "AsyaDizi",
       "status": "package_ok",
-      "bytes": 212350,
-      "sha256": "6bea8872311d754b8ceb67fb15ec8ce8c8ef420333db26ef54085344b84a2246"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/AsyaFilmIzle.cs3",
-      "internalName": "AsyaFilmIzle",
-      "status": "package_ok",
-      "bytes": 198761,
-      "sha256": "4d1884a4b15788eece5accff757f3d204e0cad20a2f9be4855dfd0d23543edda"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/AsyaMax.cs3",
-      "internalName": "AsyaMax",
-      "status": "package_ok",
-      "bytes": 204073,
-      "sha256": "24d3ddc354bc6c5316ddf31f69d1298f11ba7a9b519601effb231426168e8c7e"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/AsyaWatch.cs3",
-      "internalName": "AsyaWatch",
-      "status": "package_ok",
-      "bytes": 214520,
-      "sha256": "3beaa4c0fa292226fa3bc1cd53c5d87f6d244072033b93823ee83c85adb18c48"
+      "bytes": 226671,
+      "sha256": "3f57751883320a9ff6be00b57f349a1f1d7b5ce67505dc923c29a7011fe64ec6"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Asyadizileriizle.cs3",
       "internalName": "Asyadizileriizle",
       "status": "package_ok",
-      "bytes": 216215,
-      "sha256": "88807e5944941e3e4df65d96678edc53aeb0304e90a9d6b82236308a9a489aab"
+      "bytes": 230136,
+      "sha256": "bcb975377ba22482790f548b890bf861a2fd92001339835caa0aa1b914668b88"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/AsyaFilmIzle.cs3",
+      "internalName": "AsyaFilmIzle",
+      "status": "package_ok",
+      "bytes": 212697,
+      "sha256": "f87fe4448f219f07766f9af3773bcd1fbdde366f72d43fa90a9fb5f93617a14e"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/AsyaMax.cs3",
+      "internalName": "AsyaMax",
+      "status": "package_ok",
+      "bytes": 218382,
+      "sha256": "838e8c4c7ccc4d89a981d2d82ebe86e643637e9a56807f20fcdbce8d56ea79cf"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/AsyaWatch.cs3",
+      "internalName": "AsyaWatch",
+      "status": "package_ok",
+      "bytes": 228820,
+      "sha256": "23e3f80988931f80b4f274ad384073175515f495b73d4008b031e74421c2d596"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Atlantic.cs3",
+      "internalName": "Atlantic",
+      "status": "package_ok",
+      "bytes": 214279,
+      "sha256": "7f65887dc1e59c6b1615e3f5fc97c6a74a17c6a0fffe0f597fb0062c803cc684"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/ATV.cs3",
+      "internalName": "ATV",
+      "status": "package_ok",
+      "bytes": 214311,
+      "sha256": "98a56fde53fe45fdd5478e12c92c11197884e077e611116333c301fd7e11c7ca"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/B98tv.cs3",
+      "internalName": "B98tv",
+      "status": "package_ok",
+      "bytes": 212113,
+      "sha256": "bbe0e774cdbbc675d4387b7de24eef5ee0361d4e394f0d1d93b81387f4de3760"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/BelgeselIzlesene.cs3",
+      "internalName": "BelgeselIzlesene",
+      "status": "package_ok",
+      "bytes": 205181,
+      "sha256": "6dbfc23dd65e911a2fba0d8e59a0dab45463418a3dffaf3ac4b26cd8dda9c1fe"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/BelgeselX.cs3",
       "internalName": "BelgeselX",
       "status": "package_ok",
-      "bytes": 209216,
-      "sha256": "03579c161d51389201d99cd1dc17bf83a83bf17723ee6752e2fbfa5c2784dd9b"
+      "bytes": 223487,
+      "sha256": "d383efb5efdaeecab4661230501b333a02cc4622dc37c01f9119288400f6be3f"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/BiCaps.cs3",
       "internalName": "BiCaps",
       "status": "package_ok",
-      "bytes": 204370,
-      "sha256": "63a17008fe2bf0664b684dc8cc6ea3cddbe58262a35f87442efeadc6938a40e4"
+      "bytes": 218558,
+      "sha256": "90bdb496983552c826949369915788a4aae2fad048be67d850247c5f91a21d20"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/BigBullPremium.cs3",
       "internalName": "BigBullPremium",
       "status": "package_ok",
-      "bytes": 254696,
-      "sha256": "8e3530c2c63083d7a498840726c12b377dcb6179bd5bc7806a4546d69ea6b1bf"
+      "bytes": 284070,
+      "sha256": "6fba880d9faae3627daf6f2387a564f03209dddbfea2b0a2d9c7fcade510e4e6"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/BiluTV.cs3",
+      "internalName": "BiluTV",
+      "status": "package_ok",
+      "bytes": 208869,
+      "sha256": "d1bc63867eb0d54c9c00004245b4f06225161f928e22f10a30f10ac7feb6f789"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/BirAsyaDizi.cs3",
       "internalName": "BirAsyaDizi",
       "status": "package_ok",
-      "bytes": 216329,
-      "sha256": "03b212fcd73bda0eedff648d89cc64fb7746b309278b14efcf31fad678a81835"
+      "bytes": 230256,
+      "sha256": "3e4ce1cb19e2bd24c0e1bf080b678293502363d20c35df92cf1f4c0597a07c71"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/BuzFilmizle3.cs3",
       "internalName": "BuzFilmizle3",
       "status": "package_ok",
-      "bytes": 199911,
-      "sha256": "c06210969d4606d2f9f49802dcbd45e0cabaa1d43577e42a76d05ad05d57cb4b"
+      "bytes": 213981,
+      "sha256": "df119ebf07012426c04bba304fae56038ad3a8e001af7ca9f87b1f7af051a675"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/CanliDizi.cs3",
       "internalName": "CanliDizi",
       "status": "package_ok",
-      "bytes": 204688,
-      "sha256": "2ed2abe6aa9d83a35b5908770020df568e9b653db1a36c3da0df70597a7a6784"
+      "bytes": 218852,
+      "sha256": "36b84d317652d9a23aacf1195e2dd8b10e1f3bd66ac1367077982e8a3aa27925"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/CanliTV.cs3",
       "internalName": "CanliTV",
       "status": "package_ok",
-      "bytes": 325219,
-      "sha256": "5b53cc187287bb8c854049210d611a20cc515c7eb3acbf908ddb0bfe7d5c0849"
+      "bytes": 339756,
+      "sha256": "da4479722b402f706423b3b752f9dbf148865d7340225d716b18912352b53116"
     },
     {
-      "url": "https://repo.bigbullapp.com/dl/CizgiSite.cs3",
-      "internalName": "CizgiSite",
+      "url": "https://repo.bigbullapp.com/dl/Cimaclub.cs3",
+      "internalName": "Cimaclub",
       "status": "package_ok",
-      "bytes": 202139,
-      "sha256": "ab2529acb021719ae9dfc614a6ede3a1b92d088c1425553cea491344497d53d6"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/CizgiVeDizi.cs3",
-      "internalName": "CizgiVeDizi",
-      "status": "package_ok",
-      "bytes": 223059,
-      "sha256": "b06c63dbaa994ea3dfee1d2d55bcf4370139fdc41147b3e45863334c132b78dc"
+      "bytes": 207793,
+      "sha256": "aa5e6acea0b95ced03bff66054c7d44f467532e25dbb1eeb673f81f817a35f32"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Cizgimax.cs3",
       "internalName": "Cizgimax",
       "status": "package_ok",
-      "bytes": 222248,
-      "sha256": "e99a08b2531a1f5929a6d00316200797b960a4b63e52ba9e4744ec2817c8cf74"
+      "bytes": 235957,
+      "sha256": "5ceb5b5b50f59070b32a5b9b6f3dc4ff288ceb5a4bb29e3e9288c67f36fb5e05"
     },
     {
-      "url": "https://repo.bigbullapp.com/dl/DDiziBox.cs3",
-      "internalName": "DDiziBox",
+      "url": "https://repo.bigbullapp.com/dl/CizgiSite.cs3",
+      "internalName": "CizgiSite",
       "status": "package_ok",
-      "bytes": 198065,
-      "sha256": "4f5565c8bfd74fa73658f927a19d97c3cc2a4258594dc000bb73d2ce24618d33"
+      "bytes": 215573,
+      "sha256": "87dc3fe3accd2ea2bed9d457a441dca720ede49be99d819922453a019071da4c"
     },
     {
-      "url": "https://repo.bigbullapp.com/dl/DDizimag.cs3",
-      "internalName": "DDizimag",
+      "url": "https://repo.bigbullapp.com/dl/CizgiVeDizi.cs3",
+      "internalName": "CizgiVeDizi",
       "status": "package_ok",
-      "bytes": 197861,
-      "sha256": "b0be8e43dc3907547635f93b7052acbcccbcad3371bdd4ba7d575756444bccab"
+      "bytes": 236750,
+      "sha256": "286fbb85d20ebf80d23060c18ed23eb4b54a65bef52f41e2602957808717c4d8"
     },
     {
-      "url": "https://repo.bigbullapp.com/dl/DMAX.cs3",
-      "internalName": "DMAX",
+      "url": "https://repo.bigbullapp.com/dl/Daoban.cs3",
+      "internalName": "Daoban",
       "status": "package_ok",
-      "bytes": 199987,
-      "sha256": "3d9e4447853309bc5b2d2d7ac7a85149f2c1875ce73c462f7dcdd545741b5780"
+      "bytes": 212731,
+      "sha256": "764bfac28ee666d190feeb555712680b35518db09d822b50b5e312e32acfcca6"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Ddizi.cs3",
       "internalName": "Ddizi",
       "status": "package_ok",
-      "bytes": 210105,
-      "sha256": "1ca50b6bd41fdf64d0c3585a8eda34f4436ad1cd0aa9022dfb3d2b61a652e04c"
+      "bytes": 224392,
+      "sha256": "990189eb1345c88775cc753bd947f99337ba6601a2e91f1bdaa5154f2bb254d7"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DDiziBox.cs3",
+      "internalName": "DDiziBox",
+      "status": "package_ok",
+      "bytes": 211807,
+      "sha256": "0f8ab6fa6815fc8ddc0ef0a522d5822823e222da81d299bb51eec1f66d081306"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DDizimag.cs3",
+      "internalName": "DDizimag",
+      "status": "package_ok",
+      "bytes": 212355,
+      "sha256": "3a6cbc3d24421d31f134d122fcee41479b7fbbacc2e4d11a73f7453de5cc0145"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Desicinemas.cs3",
+      "internalName": "Desicinemas",
+      "status": "package_ok",
+      "bytes": 209924,
+      "sha256": "8e8fd61b37f39cc2d10610b2a727a30775879f952e0403a55639e89434599d98"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Divxfilmeonline.cs3",
+      "internalName": "Divxfilmeonline",
+      "status": "package_ok",
+      "bytes": 210764,
+      "sha256": "26d5660b969f56bd3369af5214a7134fa4bd6f2f4d83a5a36783559ed07e4fed"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/DiziAbi.cs3",
       "internalName": "DiziAbi",
       "status": "package_ok",
-      "bytes": 209805,
-      "sha256": "0613e18ca82866283b9b113d3570d26582a5a19d2f89711a5578d31ebb971387"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziBak.cs3",
-      "internalName": "DiziBak",
-      "status": "package_ok",
-      "bytes": 215095,
-      "sha256": "205462ee1a8782aa87b6bff088e07cb1bf9c998753bbbad1e30c550f43a1c737"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziBal.cs3",
-      "internalName": "DiziBal",
-      "status": "package_ok",
-      "bytes": 205023,
-      "sha256": "600e8528e1ae2b388149db5ef76807f0f8eca3ebc2728ca9528ad258bb93610a"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziBol.cs3",
-      "internalName": "DiziBol",
-      "status": "package_ok",
-      "bytes": 204900,
-      "sha256": "77a18e8f477662991526dfdc1f694e981ab1921458e0c67fce4286b9b805bf49"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziCaN.cs3",
-      "internalName": "DiziCaN",
-      "status": "package_ok",
-      "bytes": 224348,
-      "sha256": "7ce29c9cedaccc16e8d7e93f73cb52ac82747832a940e283791666c65bce39c5"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziCehennemi.cs3",
-      "internalName": "DiziCehennemi",
-      "status": "package_ok",
-      "bytes": 209024,
-      "sha256": "62970bd829c0577378fe3c2642480983d5e2db5f3e207ff2573cbf4343aeda71"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziDad.cs3",
-      "internalName": "DiziDad",
-      "status": "package_ok",
-      "bytes": 200656,
-      "sha256": "7754695736adb7fb5c24130d23ccd4bc5a22120e11def7fffc332d5d57333559"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziFilmIzle.cs3",
-      "internalName": "DiziFilmIzle",
-      "status": "package_ok",
-      "bytes": 210791,
-      "sha256": "25d67bd569d3ce58db6584e4544dda16fa02c857cf64adce73b4bfacbe38a579"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziFilmNow.cs3",
-      "internalName": "DiziFilmNow",
-      "status": "package_ok",
-      "bytes": 203319,
-      "sha256": "0a6ad025c37a314330cb5f080c82829812fa239ac3fce54d9797c6b9d000a3ba"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziLife.cs3",
-      "internalName": "DiziLife",
-      "status": "package_ok",
-      "bytes": 204813,
-      "sha256": "d7223a77ae2cb6ceb9632bd9c006f2f701e513d2dfeaeaf01629ac5a5f27ac5a"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziMom.cs3",
-      "internalName": "DiziMom",
-      "status": "package_ok",
-      "bytes": 202144,
-      "sha256": "1cd12406512fc1284cb3f94a596cb847bfc9cbdd5fa76b9733ad83ea0b198ddf"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziPal.cs3",
-      "internalName": "DiziPal",
-      "status": "package_ok",
-      "bytes": 226518,
-      "sha256": "56934b58cafeeb221de1ec5e1d0b015483bf09cde46ce6b903c2a93fb4797911"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziPod.cs3",
-      "internalName": "DiziPod",
-      "status": "package_ok",
-      "bytes": 216116,
-      "sha256": "f98ca6724b2abbfb8a8980ad8656ac7cc7df09249537707bb0d82a0b6cba904e"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziRoll.cs3",
-      "internalName": "DiziRoll",
-      "status": "package_ok",
-      "bytes": 207386,
-      "sha256": "d3b743f2a5d2bcaf216307ba47a94d48fa3ebc937623e5e8907e9b8c2e1ca807"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziSol.cs3",
-      "internalName": "DiziSol",
-      "status": "package_ok",
-      "bytes": 207369,
-      "sha256": "01073c7cb2e6f63ba7560b3f28690091f20d20a941648f6a897784e7e0ce3dc9"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziWatch.cs3",
-      "internalName": "DiziWatch",
-      "status": "package_ok",
-      "bytes": 203445,
-      "sha256": "d726cb77cbf1f987e888f4f5a3a3700848a197b959ebfaeff0bde726cb8ce8ca"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/DiziYou.cs3",
-      "internalName": "DiziYou",
-      "status": "package_ok",
-      "bytes": 198861,
-      "sha256": "15914f0fffa9bd00a4236927afe1b0173119fa49f28f754bbe4a1ec1da8a6d38"
+      "bytes": 224199,
+      "sha256": "52845bb2b241f15742cccc53b9a579ff2269be71d17d058a8429832ba0101544"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Diziasia.cs3",
       "internalName": "Diziasia",
       "status": "package_ok",
-      "bytes": 206394,
-      "sha256": "b459e9aa68937cd16fa4372ae39fe9297106627deaf7327f5b44db029f2013ae"
+      "bytes": 220863,
+      "sha256": "1121219cd37f50d5d0ad990060f1c576fd98546c37446c287a2727815dd21277"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Dizibaba.cs3",
       "internalName": "Dizibaba",
       "status": "package_ok",
-      "bytes": 194234,
-      "sha256": "018daf9fe6d0e986870e0c47a553e9d88a3a12fc847f5b4ffe88935f3ed1502d"
+      "bytes": 207889,
+      "sha256": "c31d9fd3d0b6a0102d704ff3426393a2f80256e5fbc9528cab270462d99b4c90"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziBak.cs3",
+      "internalName": "DiziBak",
+      "status": "package_ok",
+      "bytes": 229480,
+      "sha256": "5b6fb719b9ca060a17349b3d866b365e702ac6df897200b20d4b4e374b5c9eb7"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziBal.cs3",
+      "internalName": "DiziBal",
+      "status": "package_ok",
+      "bytes": 218929,
+      "sha256": "295efe098b3bb7132e8c69f2a614deacd9427fbe21f0486d194b05805f0a2d05"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziBol.cs3",
+      "internalName": "DiziBol",
+      "status": "package_ok",
+      "bytes": 218974,
+      "sha256": "e8bc12714ff7043cd95bdb3ff6a63a1bf7b8d78589a4063683d2a83ff5852927"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Dizibox.cs3",
       "internalName": "Dizibox",
       "status": "package_ok",
-      "bytes": 206260,
-      "sha256": "b957636d5958819541da4d597bc50391e10e1eb9cc8b1a92857dce41724a1de8"
+      "bytes": 220736,
+      "sha256": "19012a062da0cb02dac7874ec4a642a1f5ff5578c43eb552e110accf91575698"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/DiziboxIzle.cs3",
       "internalName": "DiziboxIzle",
       "status": "package_ok",
-      "bytes": 200892,
-      "sha256": "e2f1d810db56b01bc25601582b3567ff8ebd94aef166e38d377fe52a2d94f5c6"
+      "bytes": 214617,
+      "sha256": "c87b9c0abf6190a23e93bc6f919f2089bc9824ae63c75b826872b2cc7e416685"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziCaN.cs3",
+      "internalName": "DiziCaN",
+      "status": "package_ok",
+      "bytes": 237716,
+      "sha256": "c31972acddb2cb78cfce03b2ca21d7e8e48730d28318cff380b7ce4ccea1b1fa"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziCehennemi.cs3",
+      "internalName": "DiziCehennemi",
+      "status": "package_ok",
+      "bytes": 224235,
+      "sha256": "9fec65293adab1059975b29b5313766269d9d6ad764feea90901fa28168ab079"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziDad.cs3",
+      "internalName": "DiziDad",
+      "status": "package_ok",
+      "bytes": 214497,
+      "sha256": "f977f85c94585f338b36c5fe3655c68866239dde298fd150368c88735b510ec1"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziFilmIzle.cs3",
+      "internalName": "DiziFilmIzle",
+      "status": "package_ok",
+      "bytes": 225495,
+      "sha256": "1867bfb21142963ad1c16db3b29e1029dea26d4fa46a37990bd7fe110e9172a0"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziFilmNow.cs3",
+      "internalName": "DiziFilmNow",
+      "status": "package_ok",
+      "bytes": 217095,
+      "sha256": "8bc177a4f3aec2ce00470d057f158b514897dc984ebe37d1492fd44a85567d35"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Dizifon.cs3",
       "internalName": "Dizifon",
       "status": "package_ok",
-      "bytes": 219521,
-      "sha256": "70924fb4f2e3c686a504355bd7667611e5a50a86c46b2e5cbe5df39c4d484952"
+      "bytes": 232967,
+      "sha256": "21ba4a0b73748a6548a2fff00f81042e3e9a8c48ea48d9517f1271cb962e613b"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Dizigom.cs3",
       "internalName": "Dizigom",
       "status": "package_ok",
-      "bytes": 206114,
-      "sha256": "d1f858472a1a9f4cd20248dcf3798a842de08b1041ef292d063664228381126a"
+      "bytes": 220540,
+      "sha256": "78779c1a1348bbe71272c211d3566bc3b8ecadd8cf11b3289ac641066f648508"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Diziizle.cs3",
       "internalName": "Diziizle",
       "status": "package_ok",
-      "bytes": 198933,
-      "sha256": "22bb99b939d423f89104a3dc8a1d8b55b580a93a4d764a1b83add0c65ece55d2"
+      "bytes": 212705,
+      "sha256": "0b6bf1ccce5e3724baacb8c79f2ff4c57620fa28453b186af9d497b6515736a2"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Dizikorea3.cs3",
       "internalName": "Dizikorea3",
       "status": "package_ok",
-      "bytes": 207478,
-      "sha256": "1453e89bd137afcec78402c62e8b56b0cc330cf22facc4634776a372482dfb48"
+      "bytes": 221854,
+      "sha256": "46c9a8d5916d5f6c020c340eca4d7ffac16d7fb0bd72d4674e48e954bc688c20"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Dizilab.cs3",
       "internalName": "Dizilab",
       "status": "package_ok",
-      "bytes": 199929,
-      "sha256": "f9b9fb79393d4d1db51f8657314bbbfd1e1e20551df01bf7657e1746cb068ba0"
+      "bytes": 213897,
+      "sha256": "ffd87815aeb92bfd76644eef71aaaa3492b0ab46efaeb09d98e7671c47087ee6"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziLife.cs3",
+      "internalName": "DiziLife",
+      "status": "package_ok",
+      "bytes": 218886,
+      "sha256": "5db5b4ed279112a2675212e33a0720dcf41836feefa69e0abe03f070f95eb678"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Dizilla.cs3",
       "internalName": "Dizilla",
       "status": "package_ok",
-      "bytes": 213852,
-      "sha256": "95889db590f060a9bc5b76f53366f3b2d64389a762f005a240997b6db0578115"
+      "bytes": 228424,
+      "sha256": "e233d514a14bb1dc70aaed8e6e05db7d83cdeb0a0ff00a258e856c7f54f92906"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Dizimanya.cs3",
       "internalName": "Dizimanya",
       "status": "package_ok",
-      "bytes": 202400,
-      "sha256": "cec377d5360f55f31f501752384f81cc8dcbadee0ef97de5e8a9994b0afabffe"
+      "bytes": 216075,
+      "sha256": "c0338ed9b47b22a6979921bbd64c131ae33370be4eaffb30ca02fc376ea69177"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziMom.cs3",
+      "internalName": "DiziMom",
+      "status": "package_ok",
+      "bytes": 215942,
+      "sha256": "4d10378568b7388c98404a512def0667732f7adf2c6ca987edca05c87ca0f565"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziPal.cs3",
+      "internalName": "DiziPal",
+      "status": "package_ok",
+      "bytes": 240758,
+      "sha256": "6332c4cfb21988032ada28bc4f363c7ca0757b47295aae639efb33094e46d95b"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziPalOrijinal.cs3",
+      "internalName": "DiziPalOrijinal",
+      "status": "package_ok",
+      "bytes": 220008,
+      "sha256": "5c96ec45a2e55440eb8ebd357fc2bf7aa0a886ed738538f5ef0d13fad5ff725f"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziPod.cs3",
+      "internalName": "DiziPod",
+      "status": "package_ok",
+      "bytes": 230507,
+      "sha256": "8d36b78589e6ed2d7ab5c3b2a0e6e835594e1fd65541056fc21014c8abdc1dbb"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Dizirella.cs3",
       "internalName": "Dizirella",
       "status": "package_ok",
-      "bytes": 209201,
-      "sha256": "86777fe8419b638030d8c67fc376171601e89999156c6d3a244e47e2139c566e"
+      "bytes": 223555,
+      "sha256": "ca75ccceffc7f2f81e97561010651c5e8d0417a87a2b8b06e5350e22adf84925"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziRoll.cs3",
+      "internalName": "DiziRoll",
+      "status": "package_ok",
+      "bytes": 221958,
+      "sha256": "063c9a3d0de002e78f97f5f5c279fea8498ff9462c77a133ec6ea47f8746038f"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziSol.cs3",
+      "internalName": "DiziSol",
+      "status": "package_ok",
+      "bytes": 221824,
+      "sha256": "7a02288a2593c5923808caf1e9dc0d894a38ba480bb954a35fff5e875fe9b80a"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Dizist.cs3",
       "internalName": "Dizist",
       "status": "package_ok",
-      "bytes": 216498,
-      "sha256": "ba42d6032a737b28a23afb28b0d71252598c6fb343ad2db485013e0093419dea"
+      "bytes": 231400,
+      "sha256": "3f18f66fc108b3aefbda160676d89ff22175e39a3cb066ad6b166149a54e9971"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziWatch.cs3",
+      "internalName": "DiziWatch",
+      "status": "package_ok",
+      "bytes": 217260,
+      "sha256": "a482e09cf5e08ee7d0f1a74e7c9d5050661ea6a68b7d38ce0b63f5dd41b8f823"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DiziYou.cs3",
+      "internalName": "DiziYou",
+      "status": "package_ok",
+      "bytes": 212704,
+      "sha256": "4ae9ff38f5246b857269e02bbe71d58c9cf2f800aaa3e2aa3747e94d97b31295"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/DMAX.cs3",
+      "internalName": "DMAX",
+      "status": "package_ok",
+      "bytes": 213862,
+      "sha256": "baf201c79bdcf6ab5d23d5673a29cf0771c2a467fa733914cfd9c1e71f92c14c"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Donghive.cs3",
+      "internalName": "Donghive",
+      "status": "package_ok",
+      "bytes": 205779,
+      "sha256": "a2129b162983b7d979c57b91b445281507049aba86d99cf3dc6bd4b31f1434c6"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Dongphimhay.cs3",
+      "internalName": "Dongphimhay",
+      "status": "package_ok",
+      "bytes": 209383,
+      "sha256": "50140fdb4d79556a05e1cf3233a0ca3f229a232b18d811e4a7dff76880edac36"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/DramaDizilerim.cs3",
       "internalName": "DramaDizilerim",
       "status": "package_ok",
-      "bytes": 204730,
-      "sha256": "5bbe459756b1469774c499ef83574315508bf8cadc8158b7654c794899ef7e16"
+      "bytes": 219296,
+      "sha256": "2cbe59c077da5ac938d8ce4e8e8bbc8ac9bfdc76a59d453a99af667642bce165"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/DramaDunyam.cs3",
       "internalName": "DramaDunyam",
       "status": "package_ok",
-      "bytes": 194167,
-      "sha256": "05e8dfef7da590e4a78a7cb3ed77005bc1a5bc6a0e0d47e74be2434eff87e53c"
+      "bytes": 207794,
+      "sha256": "8c399c497ad52d0a9a31deb4005153e9830ec634e8f58ae988a46fd873d7e0ee"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Dramahq.cs3",
+      "internalName": "Dramahq",
+      "status": "package_ok",
+      "bytes": 210996,
+      "sha256": "f7128c99c4df223a0d71930d99baa432a425cf8ca3441f7921fcce4356d955d0"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Dramanice.cs3",
+      "internalName": "Dramanice",
+      "status": "package_ok",
+      "bytes": 207686,
+      "sha256": "6b20132bd32c2df763c539420e67bfc0889f894ca4c0d93712a94cb4cecd9856"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/DramaVakti.cs3",
       "internalName": "DramaVakti",
       "status": "package_ok",
-      "bytes": 195302,
-      "sha256": "4b1388530dd1c23c7269b02c4b47bc3cbfbae43efeb0b55c69aad6b4655dc509"
+      "bytes": 208901,
+      "sha256": "a747846e28e1d1ba95ea63975ebdcdb5d83705ad5208911be330c8f7fb91bec8"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Dubbindo.cs3",
+      "internalName": "Dubbindo",
+      "status": "package_ok",
+      "bytes": 203814,
+      "sha256": "f676b34553b96a841b56d1f0159412003e6c69d318780d732e0fe8c70654a2e9"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Easterneuropeanmovies.cs3",
+      "internalName": "Easterneuropeanmovies",
+      "status": "package_ok",
+      "bytes": 206461,
+      "sha256": "f6a9462e92dd150eab6f4deff5c13fb9e5d6f8aabaac168f302720592c45f55b"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmBurada.cs3",
       "internalName": "FilmBurada",
       "status": "package_ok",
-      "bytes": 203511,
-      "sha256": "a4a24fc04ca29ce67e83fc9c54140e7c65e9326caa76337e205f29824309b95f"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/FilmDozu.cs3",
-      "internalName": "FilmDozu",
-      "status": "package_ok",
-      "bytes": 193113,
-      "sha256": "270408fa02ed05efaffb987b98d09b062fc27ac8770104f882d7ed16eff2e04f"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/FilmEkseni.cs3",
-      "internalName": "FilmEkseni",
-      "status": "package_ok",
-      "bytes": 206129,
-      "sha256": "6fcf3d007c71a691c4d67b0c0018b80dc4e0f2f6c4a74e1cf9907b20284d86ea"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/FilmKovasi.cs3",
-      "internalName": "FilmKovasi",
-      "status": "package_ok",
-      "bytes": 201276,
-      "sha256": "5c04ce293cff8605dff41b329b4df1165c5e397ccb42502c6da064938d004eef"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/FilmMakinesi.cs3",
-      "internalName": "FilmMakinesi",
-      "status": "package_ok",
-      "bytes": 247584,
-      "sha256": "7ac4e31948add50ce4ba09fc4a7453ad0125602d93d3be0e480e5a896dca231a"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/FilmMakinesi2.cs3",
-      "internalName": "FilmMakinesi2",
-      "status": "package_ok",
-      "bytes": 200206,
-      "sha256": "545dab9311cc8536761a02d499f32c3b5bb64852cc9248bc732cc8b1450715de"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/FilmModu.cs3",
-      "internalName": "FilmModu",
-      "status": "package_ok",
-      "bytes": 194880,
-      "sha256": "84ad78c24bdae0853ea62c7135616f74815e1c1943dec7321f462818102cacbe"
+      "bytes": 217463,
+      "sha256": "4b07c79881c13a4be384661fa7980112a6fc1e4d3e1bf329b850008fe3252334"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmciBaba.cs3",
       "internalName": "FilmciBaba",
       "status": "package_ok",
-      "bytes": 200410,
-      "sha256": "a7fc8148e4057755e6d079a60005dc560e5c98f7ce7b447b1be74cf5f6dce178"
+      "bytes": 214347,
+      "sha256": "864e89f64e54f8cccefa825f9c27baa9673da76957cd51a430244b9000f0d9dc"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/FilmDozu.cs3",
+      "internalName": "FilmDozu",
+      "status": "package_ok",
+      "bytes": 206808,
+      "sha256": "ae7a3692f716236c41f9ccd1a5a2f4f17b4e7a21523b0ba1735d04f59a52f53d"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/FilmEkseni.cs3",
+      "internalName": "FilmEkseni",
+      "status": "package_ok",
+      "bytes": 223505,
+      "sha256": "ec66a3deeed29e4b556b2edd59c78846e371afa6999550aaeab3789a687d6615"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Filmeserialeonline.cs3",
+      "internalName": "Filmeserialeonline",
+      "status": "package_ok",
+      "bytes": 212039,
+      "sha256": "35d58c4c5eb29253ce69084a23429e486cc8e448cb12be57a72e56d6b4f5c723"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Filmgecesi.cs3",
       "internalName": "Filmgecesi",
       "status": "package_ok",
-      "bytes": 200609,
-      "sha256": "8ab77a3328d25f0fbcf7bf149981e8f97ac7e4f6d6b864bf32ad5ecfab127660"
+      "bytes": 214439,
+      "sha256": "2500fd5e73399410a1da50322c321e2931ef9a258a773172c1b76c14739ffdfb"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmiFullizle.cs3",
       "internalName": "FilmiFullizle",
       "status": "package_ok",
-      "bytes": 195329,
-      "sha256": "944f0e49e816385b861af63ed724a91a703b3fd62bbb8b761107627dda58cfaf"
+      "bytes": 208912,
+      "sha256": "0c244cf5734704f2abeb9d611b4f3e18cc2e0f83f50efb8ddfa687580f9f4136"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Filmizle.cs3",
       "internalName": "Filmizle",
       "status": "package_ok",
-      "bytes": 199078,
-      "sha256": "0af83be2dd30ed032cd48f68d32ae1dbbc4e48c8aa5749ffd58a703a32434ff0"
+      "bytes": 213117,
+      "sha256": "c8f62c9f53f22c6aea88f1619813486516cef19bd1e836505f01b7ceb6437c38"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmizleCH.cs3",
       "internalName": "FilmizleCH",
       "status": "package_ok",
-      "bytes": 230191,
-      "sha256": "a7f29e92f65d9ab0aec1c10d1c010622f2af23f1b65d75296b8a3ba1c13dbccb"
+      "bytes": 244216,
+      "sha256": "99ba5c1bf5278177463267ea898dc9678798954360a2ccbbb56ec3b4fc20a745"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FilmizleHell.cs3",
       "internalName": "FilmizleHell",
       "status": "package_ok",
-      "bytes": 193736,
-      "sha256": "b0747c3cb59291ab1e4d2d0d921d0cd4cee3c635b19a01e2df60a9763aa2f2fc"
+      "bytes": 207348,
+      "sha256": "cac6ecd09b7405b48ee82b652befd8d44c6826d448ec74d2e13a0317b7e0f77f"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Filmizles.cs3",
+      "internalName": "Filmizles",
+      "status": "package_ok",
+      "bytes": 208876,
+      "sha256": "af0b1165011ac2521d80091854d763757ddd60a5b6b53ad33b857ada0f2f7bcd"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Filmizleyim.cs3",
+      "internalName": "Filmizleyim",
+      "status": "package_ok",
+      "bytes": 221942,
+      "sha256": "87527b2504d9a057ab71f38814b66ce2beed16db95073a2fa5a07d28642c334c"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Filmizyon.cs3",
       "internalName": "Filmizyon",
       "status": "package_ok",
-      "bytes": 201311,
-      "sha256": "f4f3926ea47cb7cc5273a900823110ebc15a59c5deaa6dc77e68b3011baf5daa"
+      "bytes": 215154,
+      "sha256": "beea261b087f6575a82d0b3df0dbba7ea50ccf6fb7eed41125278596a8095eee"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/FilmKafasi.cs3",
+      "internalName": "FilmKafasi",
+      "status": "package_ok",
+      "bytes": 210407,
+      "sha256": "8fe113fa26d2bdca4d148239a219cd8b14335e46a27ec6c3ccc5fcede8ba663e"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/FilmKovasi.cs3",
+      "internalName": "FilmKovasi",
+      "status": "package_ok",
+      "bytes": 215107,
+      "sha256": "d7bb8bffecd78c5d312edf0449e9f94cfa7becb71ecfd04b88ce0526cc556bc1"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/FilmMakinesi.cs3",
+      "internalName": "FilmMakinesi",
+      "status": "package_ok",
+      "bytes": 261475,
+      "sha256": "820423845a49a228db0291d302f0d1c56d6a9a85eedd6be7612dd393163de293"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/FilmMakinesi2.cs3",
+      "internalName": "FilmMakinesi2",
+      "status": "package_ok",
+      "bytes": 214103,
+      "sha256": "a962b90aa4283e6e37201041ab92bf76bf36d131c05914226a33d80ffa4471e4"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Filmmirasim.cs3",
       "internalName": "Filmmirasim",
       "status": "package_ok",
-      "bytes": 191873,
-      "sha256": "c7b4f103c06329ce4f370f0b24d6ff2999f85b1657a921ae94a4d8dd8e624da5"
+      "bytes": 205873,
+      "sha256": "b6c5a020042442be350eceea792a826ee0db8ebcb4f239fe791b4c592f637236"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/FilmModu.cs3",
+      "internalName": "FilmModu",
+      "status": "package_ok",
+      "bytes": 208443,
+      "sha256": "63059a4c745e33e06e425a956faee161441b6389716a337d8a5e51bb08ee70dd"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Fsonlinehd.cs3",
+      "internalName": "Fsonlinehd",
+      "status": "package_ok",
+      "bytes": 210756,
+      "sha256": "c23e03ceedcd5a1c472647e693308e21902e82a4e04a2c6665bbfe0b5ff52c13"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/FullFilmizlede.cs3",
+      "internalName": "FullFilmizlede",
+      "status": "package_ok",
+      "bytes": 210856,
+      "sha256": "2543e7c8830f743588ad50afae5c846635a9a30aa0e0d74234de244b6cd30284"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FullHDFilm.cs3",
       "internalName": "FullHDFilm",
       "status": "package_ok",
-      "bytes": 207654,
-      "sha256": "a3995dc6724c07029c44b9a19a080cbe45921c15242644367168333e67ba1c9d"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/FullHDFilmOrg.cs3",
-      "internalName": "FullHDFilmOrg",
-      "status": "package_ok",
-      "bytes": 210532,
-      "sha256": "ad0a14b06cb93c14240c5779b89e1c7e67c8e3b360dd4c28f32067c275f9a44d"
+      "bytes": 223633,
+      "sha256": "a4bd9be1c7d9e18e7032f8b320d9334b742ea4855e33214c95ded6252d45d29b"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/FullHDFilmizlesene.cs3",
       "internalName": "FullHDFilmizlesene",
       "status": "package_ok",
-      "bytes": 199605,
-      "sha256": "b47bc78163f70fa0472c3f0cc9a04c1e7d73e37b0bee3a202c331a281af2ef54"
+      "bytes": 213555,
+      "sha256": "1fd6ba90d1ff2a9049dcfb1972e4d07f2f5d7617dcec1ffdbc82ac605aff8e97"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/FullHDFilmOrg.cs3",
+      "internalName": "FullHDFilmOrg",
+      "status": "package_ok",
+      "bytes": 224679,
+      "sha256": "e36ec7c4d51d91461e437ebd760b329745df2df2eaa4b0448659b92792e70811"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Fusionmovies.cs3",
+      "internalName": "Fusionmovies",
+      "status": "package_ok",
+      "bytes": 211901,
+      "sha256": "f2a30e00c8f08c222a8ea93f7a0b118069f332b180b6ba18156b5e4027a36059"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Gamatotv.cs3",
+      "internalName": "Gamatotv",
+      "status": "package_ok",
+      "bytes": 211360,
+      "sha256": "e2f5d1413297f6e5f2c56d333e24a48b07bf73557806f6e9922ccd9bd482f605"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/GoodMovie2.cs3",
+      "internalName": "GoodMovie2",
+      "status": "package_ok",
+      "bytes": 204915,
+      "sha256": "4003dfd7eeffaff68f358bdb0b3b724cacc13bf7ced706d9f44a3168725b2c83"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/HDCehennemi.cs3",
+      "internalName": "HDCehennemi",
+      "status": "package_ok",
+      "bytes": 211714,
+      "sha256": "79902f72a50036082f35f26cca8ad748e49cc69c7bf1a275f974d7f650142c89"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmCehennemi.cs3",
       "internalName": "HDFilmCehennemi",
       "status": "package_ok",
-      "bytes": 274519,
-      "sha256": "ac07cb4dba30868c2d514c06a1de9a89f6fc644643249a33d6ef5cfca5f1a8cf"
+      "bytes": 288598,
+      "sha256": "bac87f65606dc28594499f1cbc8bcfdf93c3013b4955d13cb90490d3c7d693d9"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmCehennemi2.cs3",
       "internalName": "HDFilmCehennemi2",
       "status": "package_ok",
-      "bytes": 219364,
-      "sha256": "6c2199ccdfa8e59f0556454148a7d4b8a5b8f88008f03439d937654f89bc4aef"
+      "bytes": 232822,
+      "sha256": "7a2511cbc25ba5ebe2054398e05ccc855c28912c8cfbca12fef7e9d27eed363e"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmDelisi.cs3",
       "internalName": "HDFilmDelisi",
       "status": "package_ok",
-      "bytes": 207268,
-      "sha256": "b32c46c691b7551c1653f5158b8f7374245268007a1388cf8fe2d1f9f40b3581"
+      "bytes": 221814,
+      "sha256": "3cae33cb12ed17ff433240f6a99047a24c90ec424e84dddbea14db6023a33fc7"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmDiziIzle.cs3",
       "internalName": "HDFilmDiziIzle",
       "status": "package_ok",
-      "bytes": 230891,
-      "sha256": "32bfbd258d2ae7f9f89295ad94609128757e75ea4d129de523a42b07af5518d5"
+      "bytes": 245015,
+      "sha256": "51144112371520dcc338c4c33b47dcaed7424568703fa872b46662aa7da77fc3"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/HDFilmizleBest.cs3",
       "internalName": "HDFilmizleBest",
       "status": "package_ok",
-      "bytes": 207537,
-      "sha256": "e196f10e84879900c7c9bb095ff7a76640c3d6dca6eb509318fda7ca591e422f"
+      "bytes": 222073,
+      "sha256": "054a3ef209fcc5dd9920b6f3c222f53d03d211c54461a1a8ccfdf8f24f02f99a"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/HDFilmIzleseneNet.cs3",
+      "internalName": "HDFilmIzleseneNet",
+      "status": "package_ok",
+      "bytes": 214129,
+      "sha256": "803f94277f7ac7238abb05bb7279c27e1e4a35bfc50bd7b5b325fed4996c76aa"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/HDFilmizlet.cs3",
+      "internalName": "HDFilmizlet",
+      "status": "package_ok",
+      "bytes": 216157,
+      "sha256": "793969367045cb85f106e64c926b721c5307b0dd6ef10042b3e0f625a45df230"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/HDrezka.cs3",
+      "internalName": "HDrezka",
+      "status": "package_ok",
+      "bytes": 207389,
+      "sha256": "2c93a922cb08227ec8e36f95dfb05a988fabc47685336a8ff8f7b5dde275e4b1"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/InatTV.cs3",
       "internalName": "InatTV",
       "status": "package_ok",
-      "bytes": 279620,
-      "sha256": "8f43a14b3acad54456587f86adfe703a4a3553e741f34215fad43d1bf0597fa2"
+      "bytes": 293835,
+      "sha256": "98938301884f2b3a227f824160cbd140ee973b742dd53ce56cfd05765dc9d5bb"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Itasha.cs3",
+      "internalName": "Itasha",
+      "status": "package_ok",
+      "bytes": 212373,
+      "sha256": "8e7980732877e957a316f34bae11bd735df79147eefda70ed42504d149396247"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Izle7.cs3",
       "internalName": "Izle7",
       "status": "package_ok",
-      "bytes": 195897,
-      "sha256": "5927b5a6c7a3f09bca23c90af76558ac080ecd8440c6653fee4d9f49188fff75"
+      "bytes": 209424,
+      "sha256": "b2e7cf570c5cb7b6d64e31e5c9b186cb8ce866a33ebb1482f86230d81a175801"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/IzleFilm.cs3",
       "internalName": "IzleFilm",
       "status": "package_ok",
-      "bytes": 192369,
-      "sha256": "f631179e7773bade5b8b06e1aec63701f602d0ae7e0805409f059286a3421a5e"
+      "bytes": 206258,
+      "sha256": "1d2838b1a95405ab84e00de5434f213ae65c16361575e5f919f7d725ea82ea75"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/JetFilmizle.cs3",
       "internalName": "JetFilmizle",
       "status": "package_ok",
-      "bytes": 215169,
-      "sha256": "95dba60f99794fde43e9c1d4a85efee15fdb3fb080624142fcdae530a5e28ac9"
+      "bytes": 229532,
+      "sha256": "9cb45150af523bcc54c3dae201f441a6a8e1f1596cf81389493d337d8c1b18d8"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Kaizoku.cs3",
+      "internalName": "Kaizoku",
+      "status": "package_ok",
+      "bytes": 221872,
+      "sha256": "0b730d5754812400720ec72d4924d38d80c39e178ff78ca9f1b7c1f37dee6fb3"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/KanalD.cs3",
       "internalName": "KanalD",
       "status": "package_ok",
-      "bytes": 198722,
-      "sha256": "86ba6f9b5350cc0aecc9607766e181ed0d334546ae76e6028fc904463f845c1b"
+      "bytes": 212617,
+      "sha256": "b6bdc9f43041503d0547242f4e4d7ce2719077da60072105f70659fd92b14669"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Kodasusaka.cs3",
+      "internalName": "Kodasusaka",
+      "status": "package_ok",
+      "bytes": 209284,
+      "sha256": "b101197517ed98d876683bc1a2443e995c5f612b35d3f31e4cf680863b9e70e2"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/KoreanTurk.cs3",
       "internalName": "KoreanTurk",
       "status": "package_ok",
-      "bytes": 202330,
-      "sha256": "1fc47308d16601cfdb2a93b59f5ed64d7ceefc7c76726b842f0f33db3bc8c01a"
+      "bytes": 216223,
+      "sha256": "1b5f18e5eab18d9b079b54076491746ee57f3db801f841757cc885ecedf03962"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Koredizi.cs3",
+      "internalName": "Koredizi",
+      "status": "package_ok",
+      "bytes": 209026,
+      "sha256": "ed6a0e4d6ffaeb25b93a708c117d62295b1530d169dd522e5367bdc308166f5f"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Kototv.cs3",
+      "internalName": "Kototv",
+      "status": "package_ok",
+      "bytes": 207426,
+      "sha256": "ee99256228de240794f0abb8116767018bc09d5b0e6a9b75dee7e19bdd49edc6"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/KralFilmizle.cs3",
       "internalName": "KralFilmizle",
       "status": "package_ok",
-      "bytes": 194364,
-      "sha256": "ec21795d9d0e0fd8b62b712c1971c02d1c60a832852a1e5cc3702f02538b83b9"
+      "bytes": 207964,
+      "sha256": "14bec0013d9ad737948f95265993cee5592fe85ebd6b394e79f9e2c6a53d9c31"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Kultfilmler.cs3",
       "internalName": "Kultfilmler",
       "status": "package_ok",
-      "bytes": 198597,
-      "sha256": "44ee9cc67822a2117ebb836097ecae9be95b7d7c17f0cd55a371a972806d5ecc"
+      "bytes": 213421,
+      "sha256": "ad70b34c950164e52efa2086faf058f248121e30da7cbb123dcf7f863c81bd7d"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/LiderFilm.cs3",
+      "internalName": "LiderFilm",
+      "status": "package_ok",
+      "bytes": 219631,
+      "sha256": "a5539e0e7a3ccb2c17e5a67ecd858b59a55566a44bbf7767e6d5161c4e269d36"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/LookMovie.cs3",
+      "internalName": "LookMovie",
+      "status": "package_ok",
+      "bytes": 216023,
+      "sha256": "7480aa31a44f585f73cb822e578220ee7cb01e5d39a3cbb3fd2ae920c32b3dca"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/LoveFilm.cs3",
       "internalName": "LoveFilm",
       "status": "package_ok",
-      "bytes": 206646,
-      "sha256": "db8c4c93f4b1d074808bb4af60e56b009deddc3a8128691787993b5513c881cb"
+      "bytes": 221077,
+      "sha256": "c52e856b924d9c49bb7301cb739d2e78fb969fe49212947abd2706e031a48195"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Meoo.cs3",
+      "internalName": "Meoo",
+      "status": "package_ok",
+      "bytes": 211966,
+      "sha256": "8f7aac21c33fbd32ca6f54fa044aca16ac8ec9fda0b95494550649a9c704da52"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/MiniDiziIzle.cs3",
       "internalName": "MiniDiziIzle",
       "status": "package_ok",
-      "bytes": 196773,
-      "sha256": "2bf6f65780963e949183837444b84ed37d493ce310d750a34bb8b63fad38e2cb"
+      "bytes": 210271,
+      "sha256": "05facfa1f1db57b5fc486bae4136359e47f5e34186279f45cd476d36d33c44d8"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/MinikaCocuk.cs3",
       "internalName": "MinikaCocuk",
       "status": "package_ok",
-      "bytes": 195901,
-      "sha256": "59c5869fc797239f932e611e80d2113aa72f2b4fb8f0eeda61a4e9f9b1f9d463"
+      "bytes": 209393,
+      "sha256": "16e22c382b875f45c7214ea0b58ae3026a10863f26d11459503822577607107f"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/MinikaGO.cs3",
       "internalName": "MinikaGO",
       "status": "package_ok",
-      "bytes": 191717,
-      "sha256": "2b73ff13be85a4b3dc98e0a9fecb655706af5cb746f707796306f0c8d0daf3ec"
+      "bytes": 205658,
+      "sha256": "52faae18c8c8ede87cc0209665a8bdf89653baf4f142ef0e4f2c5a7eeccce279"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/MonosChinos.cs3",
+      "internalName": "MonosChinos",
+      "status": "package_ok",
+      "bytes": 209462,
+      "sha256": "35889d0ac80a46cd56bece040e72ff45c3c894a731c9fb1eff7396d8fde324e8"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Motchillyy.cs3",
+      "internalName": "Motchillyy",
+      "status": "package_ok",
+      "bytes": 208669,
+      "sha256": "da22494ed517a0ad4ad3d94bf4f0c755c1ef82f9b0595365bdae6f292b6bd1a3"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/MotPhim.cs3",
+      "internalName": "MotPhim",
+      "status": "package_ok",
+      "bytes": 209103,
+      "sha256": "08d29ea7877ddd0a412761216949d5537ff23352ce29db1c40574c9dbe761800"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Movi47.cs3",
+      "internalName": "Movi47",
+      "status": "package_ok",
+      "bytes": 218962,
+      "sha256": "62e9c081f5d5697b8be36c72ce654cf3f153a1870a4e24cfe5aa83c1c6aef539"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Movie089.cs3",
+      "internalName": "Movie089",
+      "status": "package_ok",
+      "bytes": 208037,
+      "sha256": "c705fedf3e4a1b058ef29f016c19c40dc2f0f5df5de9f054e868481b2865bb33"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Movie4.cs3",
+      "internalName": "Movie4",
+      "status": "package_ok",
+      "bytes": 215476,
+      "sha256": "ea3637e4f41ea3c99352af71c209fb88d6c21103e4c2e2d9ba28844f03b03657"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Moviesjoy.cs3",
+      "internalName": "Moviesjoy",
+      "status": "package_ok",
+      "bytes": 215069,
+      "sha256": "67e694638ed39b96060935e1a090a60cd0517ad209a8edc42094854526760813"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/NetFilmizle.cs3",
       "internalName": "NetFilmizle",
       "status": "package_ok",
-      "bytes": 204016,
-      "sha256": "539e3aa520f532bdeeb0073305d94b443bc655e5928e30088ab1670f05083052"
+      "bytes": 218169,
+      "sha256": "769393d1735f3b2b937574b9e0be4a7f7b2ca1a91b8536a1021a0b0534f7d460"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/NowTV.cs3",
       "internalName": "NowTV",
       "status": "package_ok",
-      "bytes": 197244,
-      "sha256": "1c2ff2aae83e73ff3f363e9fb92a06eca6c329f592f19d03248cf50205726b2a"
+      "bytes": 210776,
+      "sha256": "855744fe05604de4889c67e7279d20ada137d126234f5b33a20c1e16c2142a02"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Onepacetr.cs3",
       "internalName": "Onepacetr",
       "status": "package_ok",
-      "bytes": 195320,
-      "sha256": "3ce1518a5657de14f8983308238cbbcaf08e7c81e06d8642daeb92efc2ab18ee"
+      "bytes": 208856,
+      "sha256": "9c8f0fe832ce5611284a56311beb1eb477e1137483d386e10cfe135695a47f9d"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/OnlineDizi.cs3",
       "internalName": "OnlineDizi",
       "status": "package_ok",
-      "bytes": 204039,
-      "sha256": "371ac225f2a43c18fcd59e3bd839de63de6364601e451da72f8b77af8708c9d1"
+      "bytes": 217874,
+      "sha256": "7def658ed8ab649912468f8a10bc0c44dada40c3d40a95fabbc06274879e84e7"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/OnlineFilmizle.cs3",
       "internalName": "OnlineFilmizle",
       "status": "package_ok",
-      "bytes": 190408,
-      "sha256": "9a8a50833af8bbfb9b5275638928a83ea79fee2aba7da34e4af446929a65db27"
+      "bytes": 204554,
+      "sha256": "47cb6915ba0f45a14a7e7dd942ecc2803ad8c65814d684970ef4e919784f17f1"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/OpenAnime.cs3",
       "internalName": "OpenAnime",
       "status": "package_ok",
-      "bytes": 207190,
-      "sha256": "4527bdd0a2565d9437365291e1c432c5404a21a0eef81af61b28d0c4d9e3682c"
+      "bytes": 221623,
+      "sha256": "f7a5a69bd0b1cde6b773c5c3e670fcb321c5d4521d98248a522f061e5bdfaeb3"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Pelisflix.cs3",
+      "internalName": "Pelisflix",
+      "status": "package_ok",
+      "bytes": 210808,
+      "sha256": "6c04cbe6e88d4caf77bc7259f6b96ac4c3d851ea861c7ee17f5407f8f60da87d"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Pinoymoviehubs.cs3",
+      "internalName": "Pinoymoviehubs",
+      "status": "package_ok",
+      "bytes": 209085,
+      "sha256": "1f1788b28b6bd83d0187279951d80591d112db09dd66cd43852d2d407ea724a4"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Pinoymoviepedia.cs3",
+      "internalName": "Pinoymoviepedia",
+      "status": "package_ok",
+      "bytes": 206307,
+      "sha256": "28a747f9015e4e862ce702e8e0fab3c040b8a5bbedc23f58f3675f9cfcb27323"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Pressplayz.cs3",
+      "internalName": "Pressplayz",
+      "status": "package_ok",
+      "bytes": 213214,
+      "sha256": "93b547e1f8e2919fc314b8498f1fa109a3e81b48e7bf19b9e8fa29f30162984a"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/PuhuTV.cs3",
       "internalName": "PuhuTV",
       "status": "package_ok",
-      "bytes": 199292,
-      "sha256": "5fc39eb552ba25974fb4539cfd314f88c4ff65b35cc104e18bd30ca685ebba91"
+      "bytes": 213190,
+      "sha256": "29d99ec8d8f1037a24249bf125e685542796cb5d24207266b206ecf33b359fac"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Rectv.cs3",
       "internalName": "Rectv",
       "status": "package_ok",
-      "bytes": 207422,
-      "sha256": "96fe04514d33483a86875161b2a5e57660768038f2d3f6407ad941a9d590dd77"
+      "bytes": 221893,
+      "sha256": "f6ca575938b37e6d4deace06f0a6375894b11ca26b74fdaf4558d25bca4336b8"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Retroflix.cs3",
+      "internalName": "Retroflix",
+      "status": "package_ok",
+      "bytes": 205537,
+      "sha256": "ea6b6e55082b31a625beec7735f54bc1f7bc9a5d3eef57d6275dada65ce6c503"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/RoketDizi.cs3",
       "internalName": "RoketDizi",
       "status": "package_ok",
-      "bytes": 210079,
-      "sha256": "49ad5da68cc1007652ebd82df67042460928c6c24524d7663f1d1dff1485374d"
+      "bytes": 224347,
+      "sha256": "8c7a6668530c9b6720f19b68ec91fd289937b8e3af2bded142d3da58fb3fc543"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/RoketFilm.cs3",
+      "internalName": "RoketFilm",
+      "status": "package_ok",
+      "bytes": 214305,
+      "sha256": "26a233ea83b6bbfd77668009e06fedc2534e983925195295c38aad6b55ce77a5"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Samehadaku.cs3",
+      "internalName": "Samehadaku",
+      "status": "package_ok",
+      "bytes": 209251,
+      "sha256": "40ab2a931dd95d595f90c2477831849864d6368c14e320cf286ed798d0ce826c"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SeiCode.cs3",
       "internalName": "SeiCode",
       "status": "package_ok",
-      "bytes": 196949,
-      "sha256": "47b662d10e2bfad195d7154456eddd5541a79a8b8d18e15f49b27bc15e923014"
+      "bytes": 210621,
+      "sha256": "b7834b39300325fd13f401e610d286cffe03e10138f18384e9eb71398ce89c40"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SelcukFlix.cs3",
       "internalName": "SelcukFlix",
       "status": "package_ok",
-      "bytes": 217999,
-      "sha256": "2f809807b326bfa4822dbac52f8fc53d7d4d7e9c96ca79e9bd9a5ae31b97d4fb"
+      "bytes": 231852,
+      "sha256": "94b293ab01d3706ee986ce54e5e820c59be023109e8933c08dc01d0618b7a920"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Seriesdays.cs3",
+      "internalName": "Seriesdays",
+      "status": "package_ok",
+      "bytes": 208392,
+      "sha256": "185eff63aaaf6d5433f77775502d99ff5166dc61b3b1843c29289669039d4b9d"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SetFilmIzle.cs3",
       "internalName": "SetFilmIzle",
       "status": "package_ok",
-      "bytes": 202974,
-      "sha256": "9a4484e31c9500b72e3789ab71603454ec3351e7a87eb4bd2de5694220f060e0"
+      "bytes": 216604,
+      "sha256": "9f0584f3f9fb248545ba2ec1cb15340a750c4bb55cc8b9c97d3d1e22d4473562"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Sezonlukdizi.cs3",
       "internalName": "Sezonlukdizi",
       "status": "package_ok",
-      "bytes": 215091,
-      "sha256": "e2c52763eac7a2ade0c9ef6a3cd2c0a6dfce578d5ffa4d63f61155c3e8c31948"
+      "bytes": 229860,
+      "sha256": "92c71e68e33a24e7683cc1d4b8f5d882ecba7c78588277713162df2ddc08f94b"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Shonen.cs3",
+      "internalName": "Shonen",
+      "status": "package_ok",
+      "bytes": 209181,
+      "sha256": "c3bd1d050345e271e08ce04110b22aa5200677539911c3e459d3d30874ad80d0"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Shortizle.cs3",
       "internalName": "Shortizle",
       "status": "package_ok",
-      "bytes": 196695,
-      "sha256": "bd960a7cae13fb5162e84e9c241ba9a4ae234df597055f845b64377bd75843c0"
+      "bytes": 210344,
+      "sha256": "c4be4c94dec384fbf3410cbde0bc282c9ded3deeb7a97aa5893dc665d96d3b44"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/ShowTV.cs3",
       "internalName": "ShowTV",
       "status": "package_ok",
-      "bytes": 191480,
-      "sha256": "5e006d90ae4845c69301fea9d557d50b48d247bf3460820812ed0fb9709a44d0"
+      "bytes": 205608,
+      "sha256": "6b4b660b40bab28bf1008e30a94a327513d1e7b5bafe07dcfed19ab58f322eca"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Silverscrin.cs3",
+      "internalName": "Silverscrin",
+      "status": "package_ok",
+      "bytes": 206309,
+      "sha256": "8bbdde61ac02e019b029f0185294e93eb1513b1fa584b4d4091b33cb013a3796"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Sinecini.cs3",
       "internalName": "Sinecini",
       "status": "package_ok",
-      "bytes": 210105,
-      "sha256": "88c8ee7a81b9d5f888ea72d65f96069fd7e2a79c820008175a739b9ac8e17d5d"
+      "bytes": 224475,
+      "sha256": "fa559d1a7d1d78be36272c084b3b206727fd3806f2dc6778f00d0ced9e7be0ef"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SinemaCX.cs3",
       "internalName": "SinemaCX",
       "status": "package_ok",
-      "bytes": 197710,
-      "sha256": "d35fc3c67b339215cb6ad4af79d92e86ae4169f701883484bdd6cb2578af179b"
+      "bytes": 211413,
+      "sha256": "f1a02c5cfd64c0bafa0621ab22c4a939057f6c3c152d0758ac9e25fc0c3f1582"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SinemaIzle.cs3",
       "internalName": "SinemaIzle",
       "status": "package_ok",
-      "bytes": 206165,
-      "sha256": "808a048a26a251f68f62d79a707826348916af4df7a0f26bef468ca74d882bc9"
+      "bytes": 220609,
+      "sha256": "e7d00b8be210252015c7a838d3ac333662a63e5fdfbaaa240c7aa6c31624083f"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Sinemakolik.cs3",
       "internalName": "Sinemakolik",
       "status": "package_ok",
-      "bytes": 196506,
-      "sha256": "dad60c634e54d0a13e72e70611949af1f547b3e9b9c985a8dbb10b5c873e1dd1"
+      "bytes": 210101,
+      "sha256": "b3fe51e42f0fadd974f9a4c3b4c010532f743e7fe2093592f6c3fbf841181f1d"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Sinemetrik.cs3",
       "internalName": "Sinemetrik",
       "status": "package_ok",
-      "bytes": 215732,
-      "sha256": "6fe4da7c38dcc11e584de4354a482030c1e63e79bdce726f0a5581e0b3ad4c46"
+      "bytes": 230116,
+      "sha256": "b7b1054c3ceb0bb79fae9deec304214514f420b67555977a30f69c922ea116b3"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Sinezy.cs3",
       "internalName": "Sinezy",
       "status": "package_ok",
-      "bytes": 199481,
-      "sha256": "341292c66c2629edbe34977b00c52938308f2d96d15c94169f4a63e5858e013f"
+      "bytes": 213617,
+      "sha256": "aa89ed9e2bd2da1ff0581503dbf4f66ae5d85905dea52a68c3154c37be3573d7"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/SonAnime.cs3",
       "internalName": "SonAnime",
       "status": "package_ok",
-      "bytes": 204865,
-      "sha256": "786f3c27fcad45d1e38f099e736fd378a8b88cfac7afe0902c2107cc17f267c2"
+      "bytes": 218975,
+      "sha256": "9fe513825e3d9efdbfa7640bb428f66b0c11e77fe784812b6f9abda0d6b626aa"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/StarTV.cs3",
       "internalName": "StarTV",
       "status": "package_ok",
-      "bytes": 194429,
-      "sha256": "f2b1fea80cea467efe7b8ccc0055431115085e829d3d16d9cf96d45b88225f10"
+      "bytes": 207938,
+      "sha256": "d468ea811ea0e1334ba8d98231b0d3083a7f8a0caf90fc8e7b02ac54bfeefb4a"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/StreamImdb.cs3",
       "internalName": "StreamImdb",
       "status": "package_ok",
-      "bytes": 224188,
-      "sha256": "43e70bd8f1bebc6dabeef5592230d80bae9400fab9ea0b18ac4c4f836c6a8730"
+      "bytes": 237764,
+      "sha256": "8c89f549db56df08a0f57d0ac6ed917fe6ac3ac264052760611c566a3c39018e"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Streamingunity.cs3",
+      "internalName": "Streamingunity",
+      "status": "package_ok",
+      "bytes": 215298,
+      "sha256": "89e4e8ccd176965958e81b5b4b31217494286642ada8c46ea4d561dd0579d307"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Supercartoons.cs3",
+      "internalName": "Supercartoons",
+      "status": "package_ok",
+      "bytes": 206824,
+      "sha256": "14c83464e61ebafca8f9b10ce844337b9de3080e3610524f4569e570aa950485"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Superfilmizle.cs3",
+      "internalName": "Superfilmizle",
+      "status": "package_ok",
+      "bytes": 211815,
+      "sha256": "c8997036a20e41d3cd5d8baabcd3c5bcb24ce621999856f0397cc5ed7e3cb11a"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Thugtv.cs3",
+      "internalName": "Thugtv",
+      "status": "package_ok",
+      "bytes": 214488,
+      "sha256": "a1bb67066c99783201500ad8fb05d10f09e10feda93fd2ee5b9819e274216865"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TLCtr.cs3",
       "internalName": "TLCtr",
       "status": "package_ok",
-      "bytes": 199480,
-      "sha256": "7f28f5c1b8afb2a77448e7a7c686b6f060ebb6bcb16b4dcec30c3d92260212fe"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/TRT1.cs3",
-      "internalName": "TRT1",
-      "status": "package_ok",
-      "bytes": 204424,
-      "sha256": "a50fda7d1e2c7de29f159c68041f885e15fbeb534867cc7bbab34a29f48e61be"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/TV2.cs3",
-      "internalName": "TV2",
-      "status": "package_ok",
-      "bytes": 196689,
-      "sha256": "f4fce648233ba0ff9f7dc9a39c686e7b9c4606dfeeaf42ea38d03d801c13ce1d"
-    },
-    {
-      "url": "https://repo.bigbullapp.com/dl/TV8.cs3",
-      "internalName": "TV8",
-      "status": "package_ok",
-      "bytes": 193413,
-      "sha256": "a4d0e631621507fef140fb4efdbd02ee7c62a971fe25dcc8874b35306587cd80"
+      "bytes": 213273,
+      "sha256": "ed99f243196031e54e815782fb94e0296fc0a0cf2020257a910f5344a56d27e4"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Toruko.cs3",
       "internalName": "Toruko",
       "status": "package_ok",
-      "bytes": 199723,
-      "sha256": "93ea80623a2aebf3bf5b73464553d3110f118c4edc38faf3086b2a0f212aebcb"
+      "bytes": 213663,
+      "sha256": "ac97cd20bfce5b73f43f35644c9fae349e2a67fbce0b9b3226f749c3b5007e87"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TrDiziIzle.cs3",
       "internalName": "TrDiziIzle",
       "status": "package_ok",
-      "bytes": 201169,
-      "sha256": "ae4b0b8fdf00494c01b9087589223bc5f04efcf08c96d49ce2c0a339985167f9"
+      "bytes": 214905,
+      "sha256": "8f4864aada900c1fa6971ca35b948bba70bbfc5360baf7cee2eebd4d23689e01"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/TRT1.cs3",
+      "internalName": "TRT1",
+      "status": "package_ok",
+      "bytes": 218314,
+      "sha256": "5578a61c9e81a1a9c4519f7b30f6dc9f569f791c0ac7f6046dc0acd8b00cf463"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Turkanimelist.cs3",
+      "internalName": "Turkanimelist",
+      "status": "package_ok",
+      "bytes": 213244,
+      "sha256": "49737cb8c4eb9ca02a145fe6eb5c65236e0757a917e5f8fd76b2ce4b989ac7f1"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TurkAnimeTV.cs3",
       "internalName": "TurkAnimeTV",
       "status": "package_ok",
-      "bytes": 203708,
-      "sha256": "fbe68e55d7e9efde5e856b600309b966fc7d9e3685a890d834bdca6f16cd09b2"
+      "bytes": 217504,
+      "sha256": "601659e3573e16b5317ed3a72d7c28a6d81cfccd52cb7d5b95ba1448b1c28ad2"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TurkceCizgiFilmArsivi.cs3",
       "internalName": "TurkceCizgiFilmArsivi",
       "status": "package_ok",
-      "bytes": 205015,
-      "sha256": "e9c3452048560ea3658991fd6026b3a5ccc7402ec47f2c6efb40a2e09e352f23"
+      "bytes": 220014,
+      "sha256": "6f48f29410e8c3344acef5d380a837db7523f61385518a5ab034034f8f178b8e"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TurkceDizi.cs3",
       "internalName": "TurkceDizi",
       "status": "package_ok",
-      "bytes": 211727,
-      "sha256": "063917e1003bc6bb2ee54e334fee2cac4e14dc0185a127c646150e70d3f21233"
+      "bytes": 226749,
+      "sha256": "d3f67508216a8adad5da65dfd769338b05d1104331cdcd3707b7a52e5bd92889"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/TurkceFilmIzleHD.cs3",
+      "internalName": "TurkceFilmIzleHD",
+      "status": "package_ok",
+      "bytes": 206137,
+      "sha256": "32330c001000720a5ca85a35ae5f5a429d27c47dab9d6b72ab8ba53639c868f4"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/TV2.cs3",
+      "internalName": "TV2",
+      "status": "package_ok",
+      "bytes": 210256,
+      "sha256": "ece76c854abee0bc5d009536519aba598d5fe410419bec3da0248d44cffbb8bf"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/TV8.cs3",
+      "internalName": "TV8",
+      "status": "package_ok",
+      "bytes": 206926,
+      "sha256": "25a684b261770ee41b1c35396fe7a4b1d2ddb9d2c359b12d264b9692764a3d8f"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/TvDiziler.cs3",
       "internalName": "TvDiziler",
       "status": "package_ok",
-      "bytes": 200989,
-      "sha256": "89aa6c4a2a9562cb3f1fcdbede8ba2d12ad00ac5c2a9031c7212338f67d69ee0"
+      "bytes": 214740,
+      "sha256": "0530e8713f3ac9d1e1db1c095f0d9691aff4e388ee7d344964775051b899357e"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/UltraFilmizle.cs3",
       "internalName": "UltraFilmizle",
       "status": "package_ok",
-      "bytes": 200285,
-      "sha256": "5724e8dd9754d360f8eaf92543cbc029e6a21e51ab19312bf0d1df6f4e32ae5f"
+      "bytes": 214114,
+      "sha256": "e9909f2fe6e14b344098b8ca3001c2760aea1510bc2bb7d51d71a29713c236dc"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/VenusFilmizle.cs3",
       "internalName": "VenusFilmizle",
       "status": "package_ok",
-      "bytes": 201677,
-      "sha256": "7f35a80972713acbb86d48ad6026b3ad6aa9ee973387fdb2dc0b62f40ab3f162"
+      "bytes": 215401,
+      "sha256": "182f56db2c626a213900a4e424144a81bf3ba4b4e85b25350b53fc0e162c3139"
     },
     {
-      "url": "https://repo.bigbullapp.com/dl/WebFilmizle.cs3",
-      "internalName": "WebFilmizle",
+      "url": "https://repo.bigbullapp.com/dl/Vezifilmehd.cs3",
+      "internalName": "Vezifilmehd",
       "status": "package_ok",
-      "bytes": 199224,
-      "sha256": "9ed15db5dbf9b3115ef6c45384b955d2051b6f4a8a52d9961e4fdd5cfec551ca"
+      "bytes": 213683,
+      "sha256": "33c5bc69d861bb2215bfb85b5069ab07afdca357c375cf25058bfc9cba20936a"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Veziseriale.cs3",
+      "internalName": "Veziseriale",
+      "status": "package_ok",
+      "bytes": 212283,
+      "sha256": "750ad9788a8ef7d72fb4870beebb1d7df4a846aad7c41e2d399d4fa1ef66c188"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Watchdocumentaries.cs3",
+      "internalName": "Watchdocumentaries",
+      "status": "package_ok",
+      "bytes": 206565,
+      "sha256": "8947f8f6d2ad00caba1de996277753a53b3f1fc83f8781f5ffe61537ab19e860"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/WebdramaTurkey2.cs3",
       "internalName": "WebdramaTurkey2",
       "status": "package_ok",
-      "bytes": 211566,
-      "sha256": "baf0e7951a0e344097d850bb070fdc5ad8fe05a3ca3ea48cda0484f1e3ed13ad"
+      "bytes": 229278,
+      "sha256": "8d039bffab51e929446ca61027261998c42e6be8755f9dc12ff7bb5f99d6fc18"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/WebFilmizle.cs3",
+      "internalName": "WebFilmizle",
+      "status": "package_ok",
+      "bytes": 213201,
+      "sha256": "84a126c28d78db9b372300d00504c2a7071120fc1853ef5343047969f34e6e12"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Weboo.cs3",
       "internalName": "Weboo",
       "status": "package_ok",
-      "bytes": 205170,
-      "sha256": "23f14d410370fde2f9566eb8ee32a87f357b9600ef3ede7d65d4242287376eed"
+      "bytes": 219474,
+      "sha256": "83c45fb2e1231ae3c207328f17612725e6522fb8d7cbe982042e96659c37b40d"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/WebteIzle.cs3",
       "internalName": "WebteIzle",
       "status": "package_ok",
-      "bytes": 204084,
-      "sha256": "8b4872e7e33ceb7d6201f0dbb8bbb439332054738892c5301d296e7230b88524"
+      "bytes": 217931,
+      "sha256": "44dadf8e5c9dfdd1b51358b24e3b3a322eba4f45ff159b78515ae5e78260689a"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/WedoTv.cs3",
+      "internalName": "WedoTv",
+      "status": "package_ok",
+      "bytes": 210131,
+      "sha256": "61b0d0302f1ab3b11578debd780d93d8deaf5302e9ea777958ada92ce0113777"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Wiflix.cs3",
+      "internalName": "Wiflix",
+      "status": "package_ok",
+      "bytes": 207320,
+      "sha256": "f9ef0e2dc4fd541e9f0fb515d3f1a37e0888023328b7ac3f3308c03b55bf56b1"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/Yabancidizi.cs3",
       "internalName": "Yabancidizi",
       "status": "package_ok",
-      "bytes": 216841,
-      "sha256": "9b4cf11ea5b9915ca29474f1450bb1c1bc4030db38a826b36769a191585a4246"
+      "bytes": 230821,
+      "sha256": "3f3c6a6658530b676c8f3e56c8313fc2ba009f994d61549bdbc5450f77af0394"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/YeniKaynak.cs3",
       "internalName": "YeniKaynak",
       "status": "package_ok",
-      "bytes": 199041,
-      "sha256": "754ef40004ae87411093219901f237763083f688fba538837179d14d081e546e"
+      "bytes": 213015,
+      "sha256": "445e023eb637e4ecfc838ac9c7818fae39574d8b9af6697fee46e793e5caf275"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/YerliDiziler.cs3",
       "internalName": "YerliDiziler",
       "status": "package_ok",
-      "bytes": 205836,
-      "sha256": "360af23f72622997bc8fda206a00d6afe4468bcb336f4552b64431b1af4331e3"
+      "bytes": 220155,
+      "sha256": "a937c168671894012bf9cb4af08e1b3191d03c71379cf87f1249945a374a66dd"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/YesilCamTv.cs3",
       "internalName": "YesilCamTv",
       "status": "package_ok",
-      "bytes": 203099,
-      "sha256": "611e3a68ab249e0fb06e5a6f7cdffdfb7d4c56d51d7d5d6b8709d3c0af8d1f4b"
+      "bytes": 216982,
+      "sha256": "532ee90e820853a28b77dae67c83625a4d644a838d9be1324c4927343932afdc"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Youplex.cs3",
+      "internalName": "Youplex",
+      "status": "package_ok",
+      "bytes": 219620,
+      "sha256": "7982f0061e7b3280d26f0a234b2e8942cd0565dccb90e765da538aabb2ec1938"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/YouTubeDiziFilm.cs3",
       "internalName": "YouTubeDiziFilm",
       "status": "package_ok",
-      "bytes": 210850,
-      "sha256": "a1bce81a6141ea7aa0884d0a29782cbe017cc71794c8a87bdd65d87cac4b749e"
+      "bytes": 226038,
+      "sha256": "5ba47bf145846b28283c9f6bebc90ff9ef91e18716de2e5f8f28742a5dc78e3d"
+    },
+    {
+      "url": "https://repo.bigbullapp.com/dl/Zetflix.cs3",
+      "internalName": "Zetflix",
+      "status": "package_ok",
+      "bytes": 209319,
+      "sha256": "6439b8f5d94758d4d8c4a4e77fa12e73346fbd3d27fe4ae721cd291190a97918"
     },
     {
       "url": "https://repo.bigbullapp.com/dl/ZipFilmizle.cs3",
       "internalName": "ZipFilmizle",
       "status": "package_ok",
-      "bytes": 199860,
-      "sha256": "eb61b56aba3a2c2ea087b89087d7fd920eaaea99e8ac8f646a833b82ec60d736"
+      "bytes": 213818,
+      "sha256": "9ee4ecd549a050d1e24380cdd5f7a62c5232a97805f7af586478acde6c999ce2"
     },
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/DramaDizilerim.cs3?v=768bc901ccf9",
@@ -9216,11 +10274,11 @@
       "sha256": "fc9af0367ee880cc60d73a297ac65fb049f61a04e4b8bb8c3baf4e721c577388"
     },
     {
-      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v117.cs3",
+      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v118.cs3",
       "internalName": "BOAT",
       "status": "package_ok",
       "bytes": 749664,
-      "sha256": "8344b168cae6499d661e19cf56862beb62944a74ec43cf779325fc84fc29f6df"
+      "sha256": "b9597e52b605463f07562b4c9228b0903378f4e516c908f59a1380cb46ae2360"
     },
     {
       "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineJoy_v11.cs3",
@@ -9230,11 +10288,11 @@
       "sha256": "0bfaa4ac1ed8422d4fa23a1459c897617f92bbd5160d359cb9862a16f0c497d7"
     },
     {
-      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v615.cs3",
+      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v616.cs3",
       "internalName": "CineStream",
       "status": "package_ok",
-      "bytes": 787763,
-      "sha256": "82ee5e9a86397661ed31d021ea26f4898fb3af5e1f102235af333b1f727f9d23"
+      "bytes": 787762,
+      "sha256": "5c14d7555eaa6b6be5ca889af5c4a698a3fb346fb850ca292128230518942123"
     },
     {
       "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CizgiMax_v20.cs3",
@@ -9500,7 +10558,7 @@
       "internalName": "rectv-bc",
       "status": "package_ok",
       "bytes": 61791,
-      "sha256": "014f657d829b75d58e1dcf24698431b7ce0d1ec3e4afa2ca0278afdaaa87921d"
+      "sha256": "087ad4c98fede0fe1783605e0dbb2c3837ec038e8c9d2b7002ee6910dc44402f"
     },
     {
       "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/SelcukFlix_v4.cs3",
@@ -11540,16 +12598,16 @@
   "repository": "BLaCKSNaKe-ops/blacksnake-cloudstream",
   "sourceCount": 67,
   "checkedSources": 63,
-  "healthySources": 59,
-  "turkishPlugins": 330,
-  "globalPlugins": 924,
-  "duplicatesRemoved": 732,
-  "turkishDuplicatesRemoved": 599,
+  "healthySources": 60,
+  "turkishPlugins": 389,
+  "globalPlugins": 991,
+  "duplicatesRemoved": 817,
+  "turkishDuplicatesRemoved": 660,
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
       "priority": 0,
-      "checkedAt": "2026-12-23T19:03:06.739936+00:00",
+      "checkedAt": "2026-12-24T01:16:16.564888+00:00",
       "name": "MRC - CloudStream Türkçe Eklenti Deposu",
       "status": "metadata_ok",
       "count": 70,
@@ -11560,7 +12618,7 @@
     {
       "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/main/repo.json",
       "priority": 1,
-      "checkedAt": "2026-12-23T19:03:06.740322+00:00",
+      "checkedAt": "2026-12-24T01:16:16.565152+00:00",
       "name": "Oygy8b5F Cloudstream Repo",
       "status": "metadata_ok",
       "count": 13,
@@ -11571,7 +12629,7 @@
     {
       "url": "https://raw.githubusercontent.com/maarrem/cs-Kekik/master/repo.json",
       "priority": 2,
-      "checkedAt": "2026-12-23T19:03:06.741144+00:00",
+      "checkedAt": "2026-12-24T01:16:16.565417+00:00",
       "name": "Turkish Providers Repository | @KekikAkademi",
       "status": "metadata_ok",
       "count": 42,
@@ -11582,7 +12640,7 @@
     {
       "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
       "priority": 3,
-      "checkedAt": "2026-12-23T19:03:06.742265+00:00",
+      "checkedAt": "2026-12-24T01:16:16.565788+00:00",
       "name": "Nikyokki",
       "status": "metadata_ok",
       "count": 50,
@@ -11593,7 +12651,7 @@
     {
       "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/master/repo.json",
       "priority": 4,
-      "checkedAt": "2026-12-23T19:03:06.742731+00:00",
+      "checkedAt": "2026-12-24T01:16:16.566074+00:00",
       "name": "Turkish Providers Repository | @feroxxcs",
       "listErrors": [
         {
@@ -11607,21 +12665,21 @@
     {
       "url": "https://raw.githubusercontent.com/sarapcanagii/Pitipitii/master/repo.json",
       "priority": 5,
-      "checkedAt": "2026-12-23T19:03:06.743302+00:00",
+      "checkedAt": "2026-12-24T01:16:16.566599+00:00",
       "status": "unavailable",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/master/repo.json",
       "priority": 6,
-      "checkedAt": "2026-12-23T19:03:06.744010+00:00",
+      "checkedAt": "2026-12-24T01:16:16.566875+00:00",
       "status": "unavailable",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json",
       "priority": 7,
-      "checkedAt": "2026-12-23T19:03:06.745051+00:00",
+      "checkedAt": "2026-12-24T01:16:16.567189+00:00",
       "name": "Cloudstream providers repository",
       "status": "metadata_ok",
       "count": 5,
@@ -11632,7 +12690,7 @@
     {
       "url": "https://raw.githubusercontent.com/Gian-Fr/ItalianProvider/builds/repo.json",
       "priority": 10,
-      "checkedAt": "2026-12-23T19:03:06.746258+00:00",
+      "checkedAt": "2026-12-24T01:16:16.567442+00:00",
       "name": "Italian providers repository",
       "status": "metadata_ok",
       "count": 2,
@@ -11643,7 +12701,7 @@
     {
       "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/master/repo.json",
       "priority": 11,
-      "checkedAt": "2026-12-23T19:03:06.747304+00:00",
+      "checkedAt": "2026-12-24T01:16:16.567729+00:00",
       "name": "CakesTwix Providers Repository Codeberg",
       "status": "metadata_ok",
       "count": 21,
@@ -11654,7 +12712,7 @@
     {
       "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CS.json",
       "priority": 13,
-      "checkedAt": "2026-12-23T19:03:06.822105+00:00",
+      "checkedAt": "2026-12-24T01:16:16.715062+00:00",
       "name": "Megix Repo(Hindi & English)",
       "status": "metadata_ok",
       "count": 5,
@@ -11665,17 +12723,18 @@
     {
       "url": "https://git.disroot.org/ayza/FStream/raw/branch/main/repo.json",
       "priority": 14,
-      "checkedAt": "2026-12-23T19:03:06.883778+00:00",
-      "status": "unavailable",
-      "error": "Expecting value: line 1 column 1 (char 0)",
-      "cached": true,
+      "checkedAt": "2026-12-24T01:16:16.724454+00:00",
+      "name": "FStream",
+      "status": "metadata_ok",
       "count": 1,
-      "lastSuccess": 1797945073.845829
+      "pluginLists": [
+        "https://git.disroot.org/ayza/FStream/raw/branch/main/plugins.json"
+      ]
     },
     {
       "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
       "priority": 15,
-      "checkedAt": "2026-12-23T19:03:06.898321+00:00",
+      "checkedAt": "2026-12-24T01:16:16.736667+00:00",
       "name": "Phisher Repo",
       "status": "metadata_ok",
       "count": 101,
@@ -11686,7 +12745,7 @@
     {
       "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
       "priority": 16,
-      "checkedAt": "2026-12-23T19:03:06.914093+00:00",
+      "checkedAt": "2026-12-24T01:16:16.742663+00:00",
       "name": "CNC Repo(All Language)",
       "status": "metadata_ok",
       "count": 49,
@@ -11697,7 +12756,7 @@
     {
       "url": "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/master/repo.json",
       "priority": 17,
-      "checkedAt": "2026-12-23T19:03:06.929546+00:00",
+      "checkedAt": "2026-12-24T01:16:16.796907+00:00",
       "name": "Luna712's CloudStream extension repository",
       "status": "metadata_ok",
       "count": 1,
@@ -11708,7 +12767,7 @@
     {
       "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
       "priority": 18,
-      "checkedAt": "2026-12-23T19:03:06.930927+00:00",
+      "checkedAt": "2026-12-24T01:16:16.807414+00:00",
       "name": "Redowan's BDIX repository",
       "status": "metadata_ok",
       "count": 11,
@@ -11719,7 +12778,7 @@
     {
       "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
       "priority": 19,
-      "checkedAt": "2026-12-23T19:03:06.940337+00:00",
+      "checkedAt": "2026-12-24T01:16:16.818985+00:00",
       "name": "3rabi عربي",
       "status": "metadata_ok",
       "count": 44,
@@ -11730,7 +12789,7 @@
     {
       "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/refs/heads/builds/repo.json",
       "priority": 20,
-      "checkedAt": "2026-12-23T19:03:06.964208+00:00",
+      "checkedAt": "2026-12-24T01:16:16.833042+00:00",
       "name": "doGior's Had Enough",
       "status": "metadata_ok",
       "count": 13,
@@ -11741,7 +12800,7 @@
     {
       "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json",
       "priority": 21,
-      "checkedAt": "2026-12-23T19:03:07.007331+00:00",
+      "checkedAt": "2026-12-24T01:16:16.877772+00:00",
       "name": "DieGon Repository",
       "status": "metadata_ok",
       "count": 22,
@@ -11752,7 +12811,7 @@
     {
       "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
       "priority": 22,
-      "checkedAt": "2026-12-23T19:03:07.010669+00:00",
+      "checkedAt": "2026-12-24T01:16:16.902071+00:00",
       "name": "Vietnamese Extension",
       "status": "metadata_ok",
       "count": 7,
@@ -11763,7 +12822,7 @@
     {
       "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json",
       "priority": 23,
-      "checkedAt": "2026-12-23T19:03:07.031594+00:00",
+      "checkedAt": "2026-12-24T01:16:16.943681+00:00",
       "name": "German providers repository",
       "status": "metadata_ok",
       "count": 25,
@@ -11774,7 +12833,7 @@
     {
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/repo.json",
       "priority": 24,
-      "checkedAt": "2026-12-23T19:03:07.045717+00:00",
+      "checkedAt": "2026-12-24T01:16:16.998951+00:00",
       "name": "Indostream Repo",
       "status": "metadata_ok",
       "count": 27,
@@ -11785,7 +12844,7 @@
     {
       "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json",
       "priority": 25,
-      "checkedAt": "2026-12-23T19:03:07.092328+00:00",
+      "checkedAt": "2026-12-24T01:16:17.003811+00:00",
       "name": "saimuel repo",
       "status": "metadata_ok",
       "count": 10,
@@ -11796,7 +12855,7 @@
     {
       "url": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
       "priority": 26,
-      "checkedAt": "2026-12-23T19:03:07.109972+00:00",
+      "checkedAt": "2026-12-24T01:16:17.022545+00:00",
       "name": "cs-karma",
       "status": "metadata_ok",
       "count": 34,
@@ -11807,7 +12866,7 @@
     {
       "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
       "priority": 27,
-      "checkedAt": "2026-12-23T19:03:07.133833+00:00",
+      "checkedAt": "2026-12-24T01:16:17.048123+00:00",
       "name": "Storm-ext Fork by redblacker8",
       "status": "metadata_ok",
       "count": 36,
@@ -11818,7 +12877,7 @@
     {
       "url": "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/builds/repo.json",
       "priority": 28,
-      "checkedAt": "2026-12-23T19:03:07.136398+00:00",
+      "checkedAt": "2026-12-24T01:16:17.100529+00:00",
       "name": "Cinephile",
       "status": "metadata_ok",
       "count": 5,
@@ -11829,7 +12888,7 @@
     {
       "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/repo.json",
       "priority": 29,
-      "checkedAt": "2026-12-23T19:03:07.150742+00:00",
+      "checkedAt": "2026-12-24T01:16:17.184512+00:00",
       "name": "Cartoony Repo",
       "status": "metadata_ok",
       "count": 12,
@@ -11840,7 +12899,7 @@
     {
       "url": "https://raw.githubusercontent.com/Reflex755/ReflexRepo/refs/heads/builds/repo.json",
       "priority": 30,
-      "checkedAt": "2026-12-23T19:03:07.201368+00:00",
+      "checkedAt": "2026-12-24T01:16:17.185239+00:00",
       "name": "Reflex Repo",
       "status": "metadata_ok",
       "count": 2,
@@ -11851,10 +12910,10 @@
     {
       "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
       "priority": 31,
-      "checkedAt": "2026-12-23T19:03:07.223508+00:00",
+      "checkedAt": "2026-12-24T01:16:17.186023+00:00",
       "name": "raghav repo",
       "status": "metadata_ok",
-      "count": 39,
+      "count": 40,
       "pluginLists": [
         "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/plugins.json"
       ]
@@ -11862,7 +12921,7 @@
     {
       "url": "https://raw.githubusercontent.com/mouradchaouche/cloudstream-frenchrepo/main/repo.json",
       "priority": 32,
-      "checkedAt": "2026-12-23T19:03:07.234232+00:00",
+      "checkedAt": "2026-12-24T01:16:17.240111+00:00",
       "name": "AMSC French",
       "status": "metadata_ok",
       "count": 7,
@@ -11873,7 +12932,7 @@
     {
       "url": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json",
       "priority": 33,
-      "checkedAt": "2026-12-23T19:03:07.235066+00:00",
+      "checkedAt": "2026-12-24T01:16:17.240985+00:00",
       "name": "French providers repository",
       "status": "metadata_ok",
       "count": 5,
@@ -11884,7 +12943,7 @@
     {
       "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json",
       "priority": 34,
-      "checkedAt": "2026-12-23T19:03:07.260522+00:00",
+      "checkedAt": "2026-12-24T01:16:17.245017+00:00",
       "name": "AllForU",
       "status": "metadata_ok",
       "count": 50,
@@ -11895,7 +12954,7 @@
     {
       "url": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/repo.json",
       "priority": 36,
-      "checkedAt": "2026-12-23T19:03:07.281307+00:00",
+      "checkedAt": "2026-12-24T01:16:17.326001+00:00",
       "name": "FLUMMOX Repo",
       "status": "metadata_ok",
       "count": 2,
@@ -11906,7 +12965,7 @@
     {
       "url": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
       "priority": 37,
-      "checkedAt": "2026-12-23T19:03:07.319163+00:00",
+      "checkedAt": "2026-12-24T01:16:17.331323+00:00",
       "name": "Desi Repo",
       "status": "metadata_ok",
       "count": 43,
@@ -11917,7 +12976,7 @@
     {
       "url": "https://cs.eclipsia.dpdns.org/repo.json",
       "priority": 38,
-      "checkedAt": "2026-12-23T19:03:07.338091+00:00",
+      "checkedAt": "2026-12-24T01:16:17.333127+00:00",
       "name": "Eclipsia",
       "status": "metadata_ok",
       "count": 5,
@@ -11928,7 +12987,7 @@
     {
       "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
       "priority": 39,
-      "checkedAt": "2026-12-23T19:03:07.344612+00:00",
+      "checkedAt": "2026-12-24T01:16:17.348111+00:00",
       "name": "aslafy-z CloudStream plugins - Stable",
       "status": "metadata_ok",
       "count": 8,
@@ -11939,7 +12998,7 @@
     {
       "url": "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/repo.json",
       "priority": 40,
-      "checkedAt": "2026-12-23T19:03:07.375023+00:00",
+      "checkedAt": "2026-12-24T01:16:17.402671+00:00",
       "name": "SM-ARB",
       "status": "metadata_ok",
       "count": 7,
@@ -11950,7 +13009,7 @@
     {
       "url": "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json",
       "priority": 41,
-      "checkedAt": "2026-12-23T19:03:07.377100+00:00",
+      "checkedAt": "2026-12-24T01:16:17.419482+00:00",
       "name": "Indflix",
       "status": "metadata_ok",
       "count": 2,
@@ -11961,10 +13020,10 @@
     {
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
       "priority": 42,
-      "checkedAt": "2026-12-23T19:03:07.429340+00:00",
+      "checkedAt": "2026-12-24T01:16:17.424139+00:00",
       "name": "BigBullApp",
       "status": "metadata_ok",
-      "count": 141,
+      "count": 216,
       "pluginLists": [
         "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/plugins.json"
       ]
@@ -11972,7 +13031,7 @@
     {
       "url": "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/master/repo.json",
       "priority": 43,
-      "checkedAt": "2026-12-23T19:03:07.463354+00:00",
+      "checkedAt": "2026-12-24T01:16:17.551286+00:00",
       "name": "🇧🇩 Mamun015 BDIX Repository",
       "status": "metadata_ok",
       "count": 6,
@@ -11983,7 +13042,7 @@
     {
       "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json",
       "priority": 44,
-      "checkedAt": "2026-12-23T19:03:07.487920+00:00",
+      "checkedAt": "2026-12-24T01:16:17.605844+00:00",
       "name": "PlavioHD",
       "status": "metadata_ok",
       "count": 46,
@@ -11994,7 +13053,7 @@
     {
       "url": "https://raw.githubusercontent.com/sealinwater/north/builds/repo.json",
       "priority": 45,
-      "checkedAt": "2026-12-23T19:03:07.496380+00:00",
+      "checkedAt": "2026-12-24T01:16:17.621536+00:00",
       "name": "North",
       "status": "metadata_ok",
       "count": 1,
@@ -12005,7 +13064,7 @@
     {
       "url": "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/repo.json",
       "priority": 46,
-      "checkedAt": "2026-12-23T19:03:07.516348+00:00",
+      "checkedAt": "2026-12-24T01:16:17.633476+00:00",
       "name": "AnimesFHD",
       "status": "metadata_ok",
       "count": 1,
@@ -12016,10 +13075,10 @@
     {
       "url": "https://repo.bigbullapp.com/repo.json",
       "priority": 47,
-      "checkedAt": "2026-12-23T19:03:07.568652+00:00",
+      "checkedAt": "2026-12-24T01:16:17.640273+00:00",
       "name": "BigBullApp",
       "status": "metadata_ok",
-      "count": 141,
+      "count": 216,
       "pluginLists": [
         "https://repo.bigbullapp.com/plugins.json"
       ]
@@ -12027,7 +13086,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json",
       "priority": 48,
-      "checkedAt": "2026-12-23T19:03:07.581977+00:00",
+      "checkedAt": "2026-12-24T01:16:17.694662+00:00",
       "name": "WioDrama",
       "status": "metadata_ok",
       "count": 20,
@@ -12038,7 +13097,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json",
       "priority": 49,
-      "checkedAt": "2026-12-23T19:03:07.597827+00:00",
+      "checkedAt": "2026-12-24T01:16:17.735916+00:00",
       "name": "WioKids",
       "status": "metadata_ok",
       "count": 11,
@@ -12049,7 +13108,7 @@
     {
       "url": "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json",
       "priority": 50,
-      "checkedAt": "2026-12-23T19:03:07.603925+00:00",
+      "checkedAt": "2026-12-24T01:16:17.770713+00:00",
       "name": "NeO | Türkçe Eklentiler",
       "status": "metadata_ok",
       "count": 37,
@@ -12060,7 +13119,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/builds/repo.json",
       "priority": 51,
-      "checkedAt": "2026-12-23T19:03:07.615093+00:00",
+      "checkedAt": "2026-12-24T01:16:17.808820+00:00",
       "name": "MegaWio",
       "status": "metadata_ok",
       "count": 1,
@@ -12071,7 +13130,7 @@
     {
       "url": "https://raw.githubusercontent.com/manitux-app/cs-plugins/refs/heads/main/repo.json",
       "priority": 52,
-      "checkedAt": "2026-12-23T19:03:07.670610+00:00",
+      "checkedAt": "2026-12-24T01:16:17.809503+00:00",
       "name": "Manitux Cloudstream Plugins",
       "status": "metadata_ok",
       "count": 9,
@@ -12082,7 +13141,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json",
       "priority": 53,
-      "checkedAt": "2026-12-23T19:03:07.750496+00:00",
+      "checkedAt": "2026-12-24T01:16:17.932918+00:00",
       "name": "TurkSinema",
       "status": "metadata_ok",
       "count": 118,
@@ -12093,7 +13152,7 @@
     {
       "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/master/repo.json",
       "priority": 54,
-      "checkedAt": "2026-12-23T19:03:07.754415+00:00",
+      "checkedAt": "2026-12-24T01:16:17.938754+00:00",
       "name": "cstest",
       "status": "metadata_ok",
       "count": 3,
@@ -12104,7 +13163,7 @@
     {
       "url": "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json",
       "priority": 55,
-      "checkedAt": "2026-12-23T19:03:07.786525+00:00",
+      "checkedAt": "2026-12-24T01:16:17.971740+00:00",
       "name": "BronzeCloud",
       "status": "metadata_ok",
       "count": 57,
@@ -12115,7 +13174,7 @@
     {
       "url": "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/refs/heads/master/repo.json",
       "priority": 56,
-      "checkedAt": "2026-12-23T19:03:07.840850+00:00",
+      "checkedAt": "2026-12-24T01:16:17.989829+00:00",
       "name": "Türk Mega Repo",
       "status": "metadata_ok",
       "count": 1,
@@ -12126,7 +13185,7 @@
     {
       "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
       "priority": 57,
-      "checkedAt": "2026-12-23T19:03:07.845934+00:00",
+      "checkedAt": "2026-12-24T01:16:18.001644+00:00",
       "name": "Latte - Sinetech.TR",
       "status": "metadata_ok",
       "count": 12,
@@ -12137,7 +13196,7 @@
     {
       "url": "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json",
       "priority": 58,
-      "checkedAt": "2026-12-23T19:03:07.890963+00:00",
+      "checkedAt": "2026-12-24T01:16:18.079452+00:00",
       "name": "Makoto'nun Cloudstream Reposu",
       "status": "metadata_ok",
       "count": 18,
@@ -12148,7 +13207,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/builds/repo.json",
       "priority": 59,
-      "checkedAt": "2026-12-23T19:03:07.921082+00:00",
+      "checkedAt": "2026-12-24T01:16:18.170701+00:00",
       "name": "WioSinema",
       "status": "metadata_ok",
       "count": 43,
@@ -12159,7 +13218,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json",
       "priority": 60,
-      "checkedAt": "2026-12-23T19:03:07.926310+00:00",
+      "checkedAt": "2026-12-24T01:16:18.195441+00:00",
       "name": "TurkSpor",
       "status": "metadata_ok",
       "count": 46,
@@ -12170,7 +13229,7 @@
     {
       "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/refs/heads/main/repo.json",
       "priority": 61,
-      "checkedAt": "2026-12-23T19:03:08.007580+00:00",
+      "checkedAt": "2026-12-24T01:16:18.228165+00:00",
       "name": "blackhope01",
       "status": "metadata_ok",
       "count": 11,
@@ -12181,7 +13240,7 @@
     {
       "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
       "priority": 62,
-      "checkedAt": "2026-12-23T19:03:08.008837+00:00",
+      "checkedAt": "2026-12-24T01:16:18.240673+00:00",
       "name": "BTVault",
       "status": "metadata_ok",
       "count": 31,
@@ -12192,7 +13251,7 @@
     {
       "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json",
       "priority": 63,
-      "checkedAt": "2026-12-23T19:03:08.076688+00:00",
+      "checkedAt": "2026-12-24T01:16:18.249420+00:00",
       "name": "WioSpor",
       "status": "metadata_ok",
       "count": 22,
@@ -12203,7 +13262,7 @@
     {
       "url": "https://raw.githubusercontent.com/GD2021/CDEScript/refs/heads/main/repo.json",
       "priority": 64,
-      "checkedAt": "2026-12-23T19:03:08.092452+00:00",
+      "checkedAt": "2026-12-24T01:16:18.318239+00:00",
       "name": "CDEScript",
       "status": "metadata_ok",
       "count": 22,
@@ -12214,7 +13273,7 @@
     {
       "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json",
       "priority": 65,
-      "checkedAt": "2026-12-23T19:03:08.119601+00:00",
+      "checkedAt": "2026-12-24T01:16:18.417770+00:00",
       "name": "Turkish Providers Repository | @Ramsan",
       "status": "metadata_ok",
       "count": 65,
@@ -12225,7 +13284,7 @@
     {
       "url": "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/repo.json",
       "priority": 66,
-      "checkedAt": "2026-12-23T19:03:08.166963+00:00",
+      "checkedAt": "2026-12-24T01:16:18.436547+00:00",
       "name": "gsrepo",
       "status": "metadata_ok",
       "count": 28,
