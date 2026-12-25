@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-24T18:59:22.732997+00:00",
+  "checkedAt": "2026-12-25T01:17:54.902637+00:00",
   "source": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u",
   "channels": 47,
   "mode": "live_manifests",
-  "accessibleManifests": 43,
+  "accessibleManifests": 46,
   "playbackTested": false,
   "note": "Separate live-TV playlist; not a conversion of movie/series plugins. HTTP/HLS checks do not prove playback; region restrictions may affect checks.",
   "checks": [
@@ -60,8 +60,8 @@
       "name": "ATV (1080p)",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
       "group": "Genel",
-      "manifestAccessible": false,
-      "error": "The read operation timed out"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "BeyazTV.tr@SD",
@@ -252,8 +252,8 @@
       "name": "TRT 2 (1440p) [Geo-blocked]",
       "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
       "group": "Kültür",
-      "manifestAccessible": false,
-      "error": "HTTP Error 403: Forbidden"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "DreamTurk.tr@SD",
@@ -372,8 +372,8 @@
       "name": "TRT Cocuk (1440p)",
       "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
       "group": "Çocuk",
-      "manifestAccessible": false,
-      "error": "HTTP Error 403: Forbidden"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "TRTDiyanetCocuk.tr@SD",
