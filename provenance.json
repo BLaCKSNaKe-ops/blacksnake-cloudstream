@@ -966,6 +966,13 @@
     "cached": false
   },
   {
+    "internalName": "AllMovieLandProvider",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
+    "version": 31,
+    "cached": false
+  },
+  {
     "internalName": "Anichi",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
@@ -1057,6 +1064,13 @@
     "cached": false
   },
   {
+    "internalName": "Animexin",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",
+    "version": 31,
+    "cached": false
+  },
+  {
     "internalName": "AniPm",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
@@ -1127,6 +1141,13 @@
     "cached": false
   },
   {
+    "internalName": "Cinefreak",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
+    "version": 45,
+    "cached": false
+  },
+  {
     "internalName": "Cinemacity",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
@@ -1145,6 +1166,13 @@
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
     "version": 21,
+    "cached": false
+  },
+  {
+    "internalName": "Donghuastream",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Donghuastream.cs3",
+    "version": 25,
     "cached": false
   },
   {
@@ -1197,6 +1225,13 @@
     "cached": false
   },
   {
+    "internalName": "Goojara",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Goojara.cs3",
+    "version": 9,
+    "cached": false
+  },
+  {
     "internalName": "Gotaku",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Gotaku.cs3",
@@ -1246,6 +1281,13 @@
     "cached": false
   },
   {
+    "internalName": "IStreamFlare",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
+    "version": 14,
+    "cached": false
+  },
+  {
     "internalName": "Jellyfin",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Jellyfin.cs3",
@@ -1271,6 +1313,13 @@
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3",
     "version": 6,
+    "cached": false
+  },
+  {
+    "internalName": "KisskhProvider",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
+    "version": 31,
     "cached": false
   },
   {
@@ -1326,7 +1375,7 @@
     "internalName": "MovieBoxProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
-    "version": 53,
+    "version": 54,
     "cached": false
   },
   {
@@ -1376,6 +1425,13 @@
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OnePace.cs3",
     "version": 26,
+    "cached": false
+  },
+  {
+    "internalName": "OneTouchTV",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3",
+    "version": 11,
     "cached": false
   },
   {
@@ -1466,7 +1522,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 776,
+    "version": 777,
     "cached": false
   },
   {
