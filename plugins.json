@@ -1739,7 +1739,7 @@
       "doGior"
     ],
     "description": "Anime from AnimeUnity",
-    "fileSize": 151029,
+    "fileSize": 151023,
     "repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
     "language": "it",
     "tvTypes": [
@@ -1749,7 +1749,7 @@
     ],
     "iconUrl": "https://animeunity.cx/icon/apple-touch-icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-285f4d34eb72f0d7ea3fd3702c0209540abffd6f99e0ca33db64ea32f55166ab"
+    "fileHash": "sha256-134a167055ebe2c51c1093900c1ded7e3e5eda6d15e579d4d4ec9caee639f638"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeVilla.cs3",
@@ -16705,14 +16705,14 @@
   {
     "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/StreamCenter.cs3",
     "status": 1,
-    "version": 15,
+    "version": 16,
     "name": "StreamCenter",
     "internalName": "StreamCenter",
     "authors": [
       "Italiani"
     ],
     "description": "Film, Serie TV, Anime e TV in un unico posto.",
-    "fileSize": 5954189,
+    "fileSize": 3605587,
     "repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
     "language": "it",
     "tvTypes": [
@@ -16722,11 +16722,12 @@
       "Anime",
       "Torrent",
       "Live",
-      "Others"
+      "Others",
+      "CustomMedia"
     ],
     "iconUrl": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/master/StreamCenter/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-de0a52aab63e43446b96dc3c364711c2253136def629988c689dc7409a93b0d8"
+    "fileHash": "sha256-e1a6cb4c84305d6bbe88f1ea32bcdb1bfb29292fe291fc87c69bee0494a378ae"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/StreamEast.cs3?v=1580e234f1ab",
