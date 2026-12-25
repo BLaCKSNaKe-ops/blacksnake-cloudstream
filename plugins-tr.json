@@ -2579,10 +2579,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-bd3751e1d308f53561eb875befeff8f7726e3c9125d9143842b358c508f7ce8c",
+    "fileHash": "sha256-8988d1ad3ec0bf6ca92056bedb707ac7e377d47fa1155e1a2f7d4f568cbcce5c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 222896,
+    "fileSize": 228993,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2592,7 +2592,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Dramahq",
     "description": "Asya dizileri, anime ve film arşivi; sayfa içi HLS akışları.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dramahq.cs3",
@@ -5545,10 +5545,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-a4aff795a382e9f445e45a453d40651aadbc33ac0377ef0afb3218c3543ece52",
+    "fileHash": "sha256-9673581537911e28884df3e110768a576b8fbddb264183f21d6c3abdee535d80",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 218910,
+    "fileSize": 219597,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5557,7 +5557,7 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "SeiCode",
     "description": "Türkçe altyazılı anime arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SeiCode.cs3",

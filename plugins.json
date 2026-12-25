@@ -4641,14 +4641,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Cno.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "Cno",
     "internalName": "Cno",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Cno - Movies and TV shows with stream and download support",
-    "fileSize": 77407,
+    "fileSize": 77414,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -4659,7 +4659,7 @@
     ],
     "iconUrl": "https://cno.to/icons/icon-512.png",
     "apiVersion": 1,
-    "fileHash": "sha256-de624bd98365000902ca6580c41b06c4ffb56e6743a1e919508f33bbf39f941d"
+    "fileHash": "sha256-746c8e7284d94d4f39b1ddaf500d3d0743ff9cb8bd16d88691e179908768b134"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=coani.net&sz=%size%",
@@ -6491,10 +6491,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-bd3751e1d308f53561eb875befeff8f7726e3c9125d9143842b358c508f7ce8c",
+    "fileHash": "sha256-8988d1ad3ec0bf6ca92056bedb707ac7e377d47fa1155e1a2f7d4f568cbcce5c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 222896,
+    "fileSize": 228993,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6504,7 +6504,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Dramahq",
     "description": "Asya dizileri, anime ve film arşivi; sayfa içi HLS akışları.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dramahq.cs3",
@@ -10056,14 +10056,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
     "status": 1,
-    "version": 64,
+    "version": 65,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 745828,
+    "fileSize": 745814,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -10072,7 +10072,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-32d43076f543788859aba65aaf659b8787f180a8fe910f340ad27e57654b7b2d"
+    "fileHash": "sha256-4ce4bc64e233b57c67d8cbd7a5e3d6f341b45dccc4953101e5f2af88daf276e9"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KacakSpor.cs3?v=7932cf040989",
@@ -15045,10 +15045,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-a4aff795a382e9f445e45a453d40651aadbc33ac0377ef0afb3218c3543ece52",
+    "fileHash": "sha256-9673581537911e28884df3e110768a576b8fbddb264183f21d6c3abdee535d80",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 218910,
+    "fileSize": 219597,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -15057,7 +15057,7 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "SeiCode",
     "description": "Türkçe altyazılı anime arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SeiCode.cs3",
@@ -17197,14 +17197,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Toonix.cs3",
     "status": 1,
-    "version": 11,
+    "version": 12,
     "name": "Toonix",
     "internalName": "Toonix",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "cartoons and anime in hindi, english and japanese sub",
-    "fileSize": 96799,
+    "fileSize": 96766,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "hi",
     "tvTypes": [
@@ -17215,7 +17215,7 @@
     ],
     "iconUrl": "https://toonix.bond/icon.png?df3a3feb46702fd9",
     "apiVersion": 1,
-    "fileHash": "sha256-75346288c4d9150add4c1dd439bf0c963dd3b58564433a47d6ed10e439faa8bf"
+    "fileHash": "sha256-b4daa0f21c3e5522b690fe7b1cf632bbbbb71ea8d1147c1cb0fa9b807880ae84"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ToonPlay.cs3",
