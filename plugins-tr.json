@@ -561,26 +561,6 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-7b14e1fd6f8ce618eaf83570c7df198cc1d5ee605bce1fb5e938d701aeb36c9c",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 247383,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "version": 24,
-    "internalName": "AsyaFanatikleri",
-    "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
-    "name": "AsyaFanatikleri"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "fileHash": "sha256-f171bcc7c05bcf3c2722ef23b18427f4c3afe96f4d639390795e77329d491b3d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",

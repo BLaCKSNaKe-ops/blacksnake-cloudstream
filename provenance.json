@@ -1704,7 +1704,7 @@
     "internalName": "CineVoodProvider",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CineVoodProvider.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
@@ -1837,14 +1837,14 @@
     "internalName": "MovieBoxProviderIN",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
-    "version": 59,
+    "version": 60,
     "cached": false
   },
   {
     "internalName": "MovieLinkBDProvider",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieLinkBDProvider.cs3",
-    "version": 29,
+    "version": 30,
     "cached": false
   },
   {
@@ -1970,7 +1970,7 @@
     "internalName": "VegaMoviesProvider",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/VegaMoviesProvider.cs3",
-    "version": 3,
+    "version": 4,
     "cached": false
   },
   {
@@ -3671,7 +3671,7 @@
     "internalName": "NetNaija",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
-    "version": 23,
+    "version": 24,
     "cached": false
   },
   {
@@ -3699,14 +3699,14 @@
     "internalName": "RaghavAnime",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
-    "version": 105,
+    "version": 106,
     "cached": false
   },
   {
     "internalName": "RaghavAnimeKitsu",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
-    "version": 56,
+    "version": 57,
     "cached": false
   },
   {
@@ -4350,14 +4350,21 @@
     "internalName": "EclipsiaAnime",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
-    "version": 15,
+    "version": 16,
+    "cached": false
+  },
+  {
+    "internalName": "EclipsiaArchive",
+    "source": "https://cs.eclipsia.dpdns.org/repo.json",
+    "url": "https://cs.eclipsia.dpdns.org/eclipsiaarchive.cs3",
+    "version": 11,
     "cached": false
   },
   {
     "internalName": "EclipsiaBDIX",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
-    "version": 13,
+    "version": 14,
     "cached": false
   },
   {
@@ -4371,7 +4378,7 @@
     "internalName": "NetMirror",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
-    "version": 11,
+    "version": 12,
     "cached": false
   },
   {
@@ -4547,13 +4554,6 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaDizi.cs3",
     "version": 20,
-    "cached": false
-  },
-  {
-    "internalName": "AsyaFanatikleri",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
-    "version": 24,
     "cached": false
   },
   {
