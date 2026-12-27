@@ -1494,9 +1494,9 @@
     "description": "AnimesDigital - FHD."
   },
   {
-    "iconUrl": "https://animesfhd.net/stremio/logo.png",
-    "fileHash": "sha256-22832e91fddbe95986a26f067d944aa764c2c5bebd77e000d5809fd6d50e2d7f",
-    "fileSize": 33687,
+    "iconUrl": "https://animesfhd.org/stremio/logo.png",
+    "fileHash": "sha256-e16bbde7886eb037c3c5fa479d0f025247d7e1be1c7e96c8e67babc1ce15571d",
+    "fileSize": 33686,
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/animesfhd/cloudstream-extensions",
     "status": 1,
@@ -1508,7 +1508,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "AnimesFHD",
     "url": "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/AnimesFHD.cs3",
     "name": "AnimesFHD",
@@ -6792,14 +6792,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
     "status": 1,
-    "version": 23,
+    "version": 24,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1151974,
+    "fileSize": 1157552,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6808,7 +6808,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-7f1700a8fe456660f681d8cf6ac325ac6de34db1511ba89eaaa4d40ad0e98a5f"
+    "fileHash": "sha256-433efed1e0584f3ea1a7fa733a979513f5a8f5381b88c00f535eb8869d71e8b6"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",

@@ -4343,7 +4343,7 @@
     "internalName": "Eclipsia",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
-    "version": 23,
+    "version": 24,
     "cached": false
   },
   {
@@ -5596,7 +5596,7 @@
     "internalName": "AnimesFHD",
     "source": "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/repo.json",
     "url": "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/AnimesFHD.cs3",
-    "version": 2,
+    "version": 3,
     "cached": false
   },
   {
