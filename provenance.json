@@ -1515,7 +1515,7 @@
     "internalName": "StreamBoost",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
@@ -1606,7 +1606,7 @@
     "internalName": "Ultima",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
-    "version": 79,
+    "version": 80,
     "cached": false
   },
   {
@@ -4343,14 +4343,14 @@
     "internalName": "Eclipsia",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
-    "version": 24,
+    "version": 25,
     "cached": false
   },
   {
     "internalName": "EclipsiaAnime",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
-    "version": 17,
+    "version": 18,
     "cached": false
   },
   {
