@@ -2,13 +2,13 @@
   {
     "name": "0 WioSinema",
     "internalName": "WioSinema",
-    "version": 104,
+    "version": 105,
     "description": "WioSinema - Türkçe film ve dizi sağlayıcıları tek katalogda. Seçili kaynaklar ve alternatif eşleşmeler taranır.",
     "authors": [
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/WioSinema.cs3?v=27ef4c08d95b",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/WioSinema.cs3?v=27e35a80c698",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png",
     "tvTypes": [
       "Movie",
@@ -17,10 +17,10 @@
     ],
     "language": "tr",
     "status": 3,
-    "fileSize": 2444919,
-    "fileHash": "sha256-27ef4c08d95b0e809c4ee51a69ec789153d457d0f4bdfa4b0f0f3de23af787c1",
+    "fileSize": 2446123,
+    "fileHash": "sha256-27e35a80c698593f648549d3262e53199c297eebad2655ada76dea822daf7408",
     "apiVersion": 1,
-    "hash": "27ef4c08d95b0e809c4ee51a69ec789153d457d0f4bdfa4b0f0f3de23af787c1"
+    "hash": "sha256-27e35a80c698593f648549d3262e53199c297eebad2655ada76dea822daf7408"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/TurkishCineStream.cs3?v=8490832e53db",
@@ -2975,22 +2975,23 @@
   {
     "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BdixBdipTV.cs3",
     "status": 1,
-    "version": 10,
+    "version": 14,
     "name": "BdixBdipTV",
     "internalName": "BdixBdipTV",
     "authors": [
       "Redowan"
     ],
     "description": "BDIX Live Tv in Bangladesh",
-    "fileSize": 16863,
+    "fileSize": 24001,
     "repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
     "language": "bn",
     "tvTypes": [
-      "Live"
+      "Live",
+      "TvSeries"
     ],
     "iconUrl": "http://tv.bdiptv.net/assets/images/Live1.jpeg",
     "apiVersion": 1,
-    "fileHash": "sha256-8f7264480478dd08fcd9ed584b2484c8588f7fdc0927abbd92d57fdfa9164d76"
+    "fileHash": "sha256-128a077be617d2946176d2e290b5f7efdbebf327ed5b2c30d6020a1a286b5130"
   },
   {
     "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BdixCircleftp.cs3",
@@ -4400,16 +4401,16 @@
     "hash": "c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiFilmIzleInfo.cs3?v=920e4ba209a7",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiFilmIzleInfo.cs3?v=6a99b92fa2e0",
     "status": 3,
-    "version": 3,
+    "version": 4,
     "name": "CizgiFilmIzleInfo",
     "internalName": "CizgiFilmIzleInfo",
     "authors": [
       "Wiojelt"
     ],
     "description": "WioKids · Cizgifilmizle.info çizgi film arşivi",
-    "fileSize": 108219,
+    "fileSize": 113474,
     "repositoryUrl": "https://github.com/Wiojelt/WioKids",
     "language": "tr",
     "tvTypes": [
@@ -4419,8 +4420,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=cizgifilmizle.info&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-920e4ba209a722233db05b6b4620deb779afda46964331cd61f987b36de3b11b",
-    "hash": "920e4ba209a722233db05b6b4620deb779afda46964331cd61f987b36de3b11b"
+    "fileHash": "sha256-6a99b92fa2e08f9ca51116dbe0a0491794a3c20d9faf4959028ceb795cff9e1d",
+    "hash": "sha256-6a99b92fa2e08f9ca51116dbe0a0491794a3c20d9faf4959028ceb795cff9e1d"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiFilmTv.cs3?v=f79fbf793139",
@@ -5871,16 +5872,16 @@
     "name": "DiziPalGuncel"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziPalHub.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DiziPalHub.cs3?v=fca3acf6b07b",
     "status": 3,
-    "version": 29,
+    "version": 30,
     "name": "DiziPalHub",
     "internalName": "DiziPalHub",
     "authors": [
       "Wiojelt"
     ],
     "description": "DiziPal Hub · Son Bölümler, 1592, 2225, DDiziPal ve Orjinal 15 kaynakları tek merkezde",
-    "fileSize": 242650,
+    "fileSize": 242684,
     "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
     "language": "tr",
     "tvTypes": [
@@ -5891,7 +5892,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/DiziPalHub.png",
     "apiVersion": 1,
-    "fileHash": "sha256-dbdc3c873c07758118ce656e50a23e43a0d2bad88b2caf66b39f6ed2cfefcb37"
+    "fileHash": "sha256-fca3acf6b07b9933aa3b0575a46c2dec8d805f29e6df35e5d69dda2a19144305"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziPalOriginal.cs3",
@@ -6560,10 +6561,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-7bd2680704e8769f2aadced410a3b33bdf5f09aff7d04870ba25786dd69f7c0d",
+    "fileHash": "sha256-92a67a56b8d00c714546d3c4021968fc47692299ef7e4bf34a901fdbcc1080cc",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 262048,
+    "fileSize": 262046,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6573,7 +6574,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "Dramahq",
     "description": "Asya dizileri, anime ve film arşivi; sayfa içi HLS akışları.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dramahq.cs3",
@@ -7135,6 +7136,27 @@
     "description": "Мета проекту «Енеїда» - популяризація української мови, демонстрація її різнобарвності та сучасності. Ми плануємо робити це через ретрансляцію якісного кіно, мультфільмів, телесеріалів та різноманітних телешоу в якісному українському перекладі. Тож, у добрий шлях дорогі конфіденти!.",
     "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/EneyidaProvider.cs3",
     "name": "EneyidaProvider"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/builds/EnglishW.cs3",
+    "status": 1,
+    "version": 24,
+    "name": "EnglishW",
+    "internalName": "EnglishW",
+    "authors": [
+      "ctnkyaumt"
+    ],
+    "description": "One search result (EnglishW); each English source checks its sub-sources and offers the best playable Auto stream. Auto-subtitles included.",
+    "fileSize": 251593,
+    "repositoryUrl": "https://github.com/ctnkyaumt/cstest",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=themoviedb.org",
+    "apiVersion": 1,
+    "fileHash": "sha256-effd543b24bb15e57f7d6270a4de44281533fe29894f779cf9c13d6c9f5d48a2"
   },
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/EntrepeliculasyseriesProvider.cs3",
@@ -7998,16 +8020,16 @@
     "fileHash": "sha256-2aa8fb854258405ea0ce6c6c56a563dec5c52efc547c8337bc09198ed1076deb"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FlixNetwork.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/FlixNetwork.cs3?v=5d783e230ec7",
     "status": 3,
-    "version": 7,
+    "version": 8,
     "name": "FlixNetwork",
     "internalName": "FlixNetwork",
     "authors": [
       "Wiojelt"
     ],
     "description": "Flix Network · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 117673,
+    "fileSize": 117700,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -8018,7 +8040,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=flixnetwork.is&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-fabfd970e732bb705d7c1317c464b009f7cad3079fab3f4c327964998bbc13d5"
+    "fileHash": "sha256-5d783e230ec769bb98114dbdb608dc3e2fcb34cc90a972fe1364f2e09473a600"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FloxAnimeIndia.cs3",
@@ -8149,13 +8171,13 @@
   {
     "name": "freeDRAMA",
     "internalName": "FreeDrama",
-    "version": 5,
+    "version": 6,
     "description": "freeDRAMA · 1080p Full HD dikey kısa diziler ve trend bölümler (FreeReels API).",
     "authors": [
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/freeDRAMA.cs3?v=5f3be1add82c",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/freeDRAMA.cs3?v=4964370397db",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/freeDRAMA.png",
     "tvTypes": [
       "AsianDrama",
@@ -8163,11 +8185,11 @@
     ],
     "language": "tr",
     "status": 3,
-    "fileSize": 112363,
-    "fileHash": "sha256-5f3be1add82c2cef629a32d448776b2ab930d3249d0ca16abd1eff42c61b59e2",
+    "fileSize": 116983,
+    "fileHash": "sha256-4964370397db14b23b1f77aeade2acf7451d71f1c52573bce5015fa18b267a59",
     "apiVersion": 1,
-    "filesize": 112363,
-    "hash": "5f3be1add82c2cef629a32d448776b2ab930d3249d0ca16abd1eff42c61b59e2"
+    "filesize": 116983,
+    "hash": "sha256-4964370397db14b23b1f77aeade2acf7451d71f1c52573bce5015fa18b267a59"
   },
   {
     "version": 12,
@@ -11700,23 +11722,23 @@
     "name": "MegaWio",
     "internalName": "MegaWio",
     "pluginClassName": "wioland.WioLandPlugin",
-    "version": 4,
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/MegaWio.cs3?v=a4030babdc5e",
+    "version": 5,
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/MegaWio.cs3?v=62044f861659",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/assets/logo-20261004.png?rev=2",
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioSinema, WioSpor, WioCinema, WioKids, WioAnime, WioAsya, ArcanaDrama, PltStream ve CloudStream Live Hub depolarını ekler.",
+    "description": "WioSinema, WioSpor, WioCinema, WioKids, WioAnime, WioAsya, WioDrama, ArcanaDrama ve CloudStream Live Hub depolarını ekler.",
     "status": 3,
     "language": "tr",
     "tvTypes": [
       "Others"
     ],
     "apiVersion": 1,
-    "fileSize": 15200,
-    "fileHash": "sha256-a4030babdc5ea66f681a0a8c8c33266a1900dc3d14b5bf39c08bfa9963d26e50",
+    "fileSize": 15158,
+    "fileHash": "sha256-62044f861659ce2099d4ab6e2be0e42a8236892319db9c991200238e2afb77be",
     "repositoryUrl": "https://github.com/Wiojelt/WioLand",
-    "hash": "a4030babdc5ea66f681a0a8c8c33266a1900dc3d14b5bf39c08bfa9963d26e50"
+    "hash": "62044f861659ce2099d4ab6e2be0e42a8236892319db9c991200238e2afb77be"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -16133,6 +16155,27 @@
     "name": "SoraStream"
   },
   {
+    "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/SouthFreak.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "SouthFreak",
+    "internalName": "SouthFreak",
+    "authors": [
+      "Redowan"
+    ],
+    "description": "SouthFreak movies and web series in Hindi, Bengali, Tamil, Telugu, Malayalam and Kannada",
+    "fileSize": 24072,
+    "repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://southfreak.app/wp-content/uploads/2018/11/7.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-2732e450d1b9d3a16e54d3fbf6b82e6415c458cf7ba01c0d3a6db36a795b52d1"
+  },
+  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://southpark.de&sz=%size%",
     "fileHash": "sha256-2662e9bac61e8549ba6190fafd002842f7c60ede9cfcbceaba64b00ce82e07be",
     "apiVersion": 1,
@@ -17231,14 +17274,14 @@
   {
     "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/TheMoviesFlix.cs3",
     "status": 1,
-    "version": 7,
+    "version": 8,
     "name": "TheMoviesFlix",
     "internalName": "TheMoviesFlix",
     "authors": [
       "salman731,Redowan"
     ],
     "description": "720p Movies, 1080p movies, Dual Audio Movies, Hindi Dubbed Series, Hollywood Movies",
-    "fileSize": 50087,
+    "fileSize": 50646,
     "repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
     "language": "hi",
     "tvTypes": [
@@ -17246,9 +17289,9 @@
       "TvSeries",
       "NSFW"
     ],
-    "iconUrl": "https://themoviesflix.talk/wp-content/uploads/2025/09/moviesflix-favicon.png",
+    "iconUrl": "https://themoviesflix.wine/wp-content/uploads/2025/09/moviesflix-favicon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-02cacf44349bcdbb2f5e068cff7bb6213e4a4325e239e7d9042277fd931f7810"
+    "fileHash": "sha256-37d6e5c22666bc5444197ac54ad3a9c88c73ddf3ac278482adca73d7a9614c6f"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/TimStreams.cs3?v=0512185930a0",
@@ -18075,6 +18118,33 @@
     "description": "Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceFilmIzleHD.cs3",
     "name": "TurkceFilmIzleHD"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/builds/TurkishW.cs3",
+    "status": 1,
+    "version": 103,
+    "name": "TurkishW",
+    "internalName": "TurkishW",
+    "authors": [
+      "kraptor",
+      "keyiflerolsun",
+      "byayzen",
+      "kerimmkirac",
+      "nikyokki"
+    ],
+    "description": "Tek arama sonucu (TurkishW); bir içeriğe girince tüm kaynaklardan linkleri toplar. Film, Dizi, Anime + Canlı TV.",
+    "fileSize": 543090,
+    "repositoryUrl": "https://github.com/ctnkyaumt/cstest",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Live"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=themoviedb.org",
+    "apiVersion": 1,
+    "fileHash": "sha256-475db0c9810a67b0e83ccafaed0373e9fc7b5e1b6be34b6f7a86f414523ac01b"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/builds/TurkMegaSaglayici.cs3",
