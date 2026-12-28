@@ -1725,14 +1725,14 @@
     "internalName": "CNC Verse",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse.cs3",
-    "version": 117,
+    "version": 118,
     "cached": false
   },
   {
     "internalName": "CNC Verse Mobile",
     "source": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse Mobile.cs3",
-    "version": 15,
+    "version": 16,
     "cached": false
   },
   {
@@ -4364,14 +4364,14 @@
     "internalName": "Eclipsia",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
-    "version": 26,
+    "version": 27,
     "cached": false
   },
   {
     "internalName": "EclipsiaAnime",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
-    "version": 20,
+    "version": 21,
     "cached": false
   },
   {
@@ -4393,13 +4393,6 @@
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/livesports.cs3",
     "version": 10,
-    "cached": false
-  },
-  {
-    "internalName": "NetMirror",
-    "source": "https://cs.eclipsia.dpdns.org/repo.json",
-    "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
-    "version": 12,
     "cached": false
   },
   {
@@ -5512,6 +5505,13 @@
     "internalName": "MoviesBazar",
     "source": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json",
     "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/MoviesBazar.cs3",
+    "version": 2,
+    "cached": false
+  },
+  {
+    "internalName": "NetMirror",
+    "source": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/NetMirror.cs3",
     "version": 2,
     "cached": false
   },
