@@ -1025,14 +1025,14 @@
     "internalName": "AnimeDekhoProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
-    "version": 79,
+    "version": 80,
     "cached": false
   },
   {
     "internalName": "Animedubhindi",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
-    "version": 14,
+    "version": 18,
     "cached": false
   },
   {
@@ -1067,7 +1067,7 @@
     "internalName": "AnimeSubs",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
-    "version": 4,
+    "version": 6,
     "cached": false
   },
   {
@@ -1172,7 +1172,7 @@
     "internalName": "Desicinemas",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
-    "version": 22,
+    "version": 23,
     "cached": false
   },
   {
@@ -1326,7 +1326,7 @@
     "internalName": "KisskhProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
-    "version": 31,
+    "version": 32,
     "cached": false
   },
   {
@@ -1547,6 +1547,13 @@
     "cached": false
   },
   {
+    "internalName": "SubMaster",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SubMaster.cs3",
+    "version": 17,
+    "cached": false
+  },
+  {
     "internalName": "SuperStream",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
@@ -1592,7 +1599,7 @@
     "internalName": "Topstreamfilm",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topstreamfilm.cs3",
-    "version": 10,
+    "version": 14,
     "cached": false
   },
   {
@@ -2198,6 +2205,13 @@
     "cached": false
   },
   {
+    "internalName": "dungua",
+    "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/dungua.cs3",
+    "version": 3,
+    "cached": false
+  },
+  {
     "internalName": "Egy",
     "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Egy.cs3",
@@ -2264,7 +2278,7 @@
     "internalName": "OscarTv",
     "source": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json",
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/OscarTv.cs3",
-    "version": 3,
+    "version": 4,
     "cached": false
   },
   {
@@ -4396,6 +4410,13 @@
     "cached": false
   },
   {
+    "internalName": "NetMirror",
+    "source": "https://cs.eclipsia.dpdns.org/repo.json",
+    "url": "https://cs.eclipsia.dpdns.org/netmirror.cs3",
+    "version": 14,
+    "cached": false
+  },
+  {
     "internalName": "FranceTV",
     "source": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json",
     "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/FranceTV-v2026.10.22.47/FranceTV.cs3",
@@ -4508,23 +4529,9 @@
     "cached": false
   },
   {
-    "internalName": "AniHQ",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniHQ.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
     "internalName": "AniKare",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniKare.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
-    "internalName": "Anime9",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anime9.cs3",
     "version": 5,
     "cached": false
   },
@@ -4557,13 +4564,6 @@
     "cached": false
   },
   {
-    "internalName": "Arc018",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Arc018.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
     "internalName": "AsyaDizi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaDizi.cs3",
@@ -4592,13 +4592,6 @@
     "cached": false
   },
   {
-    "internalName": "Atlantic",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Atlantic.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
     "internalName": "BelgeselIzlesene",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BelgeselIzlesene.cs3",
@@ -4616,7 +4609,7 @@
     "internalName": "BigBullPremium",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3",
-    "version": 11,
+    "version": 13,
     "cached": false
   },
   {
@@ -4652,6 +4645,13 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
     "version": 19,
+    "cached": false
+  },
+  {
+    "internalName": "Daoban",
+    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Daoban.cs3",
+    "version": 4,
     "cached": false
   },
   {
@@ -4812,21 +4812,14 @@
     "internalName": "Dramahq",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dramahq.cs3",
-    "version": 7,
-    "cached": false
-  },
-  {
-    "internalName": "Dramanice",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dramanice.cs3",
-    "version": 5,
+    "version": 9,
     "cached": false
   },
   {
     "internalName": "Easterneuropeanmovies",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Easterneuropeanmovies.cs3",
-    "version": 5,
+    "version": 7,
     "cached": false
   },
   {
@@ -4844,6 +4837,13 @@
     "cached": false
   },
   {
+    "internalName": "FilmIzlesene4K",
+    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmIzlesene4K.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
     "internalName": "FilmKafasi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmKafasi.cs3",
@@ -4858,17 +4858,17 @@
     "cached": false
   },
   {
+    "internalName": "Filmania",
+    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmania.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
     "internalName": "FilmciBaba",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
     "version": 16,
-    "cached": false
-  },
-  {
-    "internalName": "Filmeserialeonline",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmeserialeonline.cs3",
-    "version": 5,
     "cached": false
   },
   {
@@ -4935,31 +4935,17 @@
     "cached": false
   },
   {
+    "internalName": "FullHDDiziIzle",
+    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDDiziIzle.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
     "internalName": "FullHDFilmOrg",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilmOrg.cs3",
     "version": 6,
-    "cached": false
-  },
-  {
-    "internalName": "Fusionmovies",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Fusionmovies.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
-    "internalName": "Gamatotv",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Gamatotv.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
-    "internalName": "GoodMovie2",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/GoodMovie2.cs3",
-    "version": 5,
     "cached": false
   },
   {
@@ -4998,24 +4984,10 @@
     "cached": false
   },
   {
-    "internalName": "HDrezka",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDrezka.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
     "internalName": "InatTV",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3",
     "version": 30,
-    "cached": false
-  },
-  {
-    "internalName": "Itasha",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Itasha.cs3",
-    "version": 5,
     "cached": false
   },
   {
@@ -5033,30 +5005,9 @@
     "cached": false
   },
   {
-    "internalName": "Kaizoku",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kaizoku.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
-    "internalName": "Kodasusaka",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kodasusaka.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
     "internalName": "Koredizi",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Koredizi.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
-    "internalName": "Kototv",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Kototv.cs3",
     "version": 5,
     "cached": false
   },
@@ -5065,20 +5016,6 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KralFilmizle.cs3",
     "version": 14,
-    "cached": false
-  },
-  {
-    "internalName": "LookMovie",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LookMovie.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
-    "internalName": "Meoo",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Meoo.cs3",
-    "version": 5,
     "cached": false
   },
   {
@@ -5100,34 +5037,6 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MinikaGO.cs3",
     "version": 18,
-    "cached": false
-  },
-  {
-    "internalName": "Movi47",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movi47.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
-    "internalName": "Movie089",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie089.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
-    "internalName": "Movie4",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Movie4.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
-    "internalName": "Moviesjoy",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Moviesjoy.cs3",
-    "version": 5,
     "cached": false
   },
   {
@@ -5180,13 +5089,6 @@
     "cached": false
   },
   {
-    "internalName": "Retroflix",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Retroflix.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
     "internalName": "RoketFilm",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketFilm.cs3",
@@ -5198,13 +5100,6 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SeiCode.cs3",
     "version": 15,
-    "cached": false
-  },
-  {
-    "internalName": "Shonen",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Shonen.cs3",
-    "version": 5,
     "cached": false
   },
   {
@@ -5240,20 +5135,6 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SonAnime.cs3",
     "version": 16,
-    "cached": false
-  },
-  {
-    "internalName": "StreamImdb",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StreamImdb.cs3",
-    "version": 15,
-    "cached": false
-  },
-  {
-    "internalName": "Streamingunity",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Streamingunity.cs3",
-    "version": 5,
     "cached": false
   },
   {
@@ -5334,13 +5215,6 @@
     "cached": false
   },
   {
-    "internalName": "Watchdocumentaries",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Watchdocumentaries.cs3",
-    "version": 5,
-    "cached": false
-  },
-  {
     "internalName": "WebFilmizle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebFilmizle.cs3",
@@ -5373,13 +5247,6 @@
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",
     "version": 14,
-    "cached": false
-  },
-  {
-    "internalName": "Zetflix",
-    "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Zetflix.cs3",
-    "version": 5,
     "cached": false
   },
   {
@@ -5505,13 +5372,6 @@
     "internalName": "MoviesBazar",
     "source": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json",
     "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/MoviesBazar.cs3",
-    "version": 2,
-    "cached": false
-  },
-  {
-    "internalName": "NetMirror",
-    "source": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/NetMirror.cs3",
     "version": 2,
     "cached": false
   },
