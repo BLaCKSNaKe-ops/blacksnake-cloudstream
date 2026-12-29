@@ -536,14 +536,14 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AngulismoTvProvider.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "AngulismoTvProvider",
     "internalName": "AngulismoTvProvider",
     "authors": [
       "redblacker8"
     ],
     "description": "Agenda deportiva y canales en vivo desde AngulismoTV.",
-    "fileSize": 68186,
+    "fileSize": 68600,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -551,7 +551,7 @@
     ],
     "iconUrl": "https://angulismotv.pages.dev/assets/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-8055e1d1d9a22cfadee8d84d23af4e33f8357954082475b26275fa0c34928469"
+    "fileHash": "sha256-a892c32faa87e23e1a33136d2729b9022790d80008561b102c6cc78b825c3c30"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/aniarsiv.webp",
@@ -3358,9 +3358,9 @@
     "fileHash": "sha256-5e66ccb90aba1a9ecbd62557f4dce063a9536097f8c3993df47077c12159738e"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v122.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v123.cs3",
     "status": 1,
-    "version": 122,
+    "version": 123,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -3524,25 +3524,6 @@
     "description": "Vorträge von media.ccc.de",
     "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/builds/C3TV.cs3",
     "name": "C3TV"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CablevisionHdProvider.cs3",
-    "status": 1,
-    "version": 7,
-    "name": "CablevisionHdProvider",
-    "internalName": "CablevisionHdProvider",
-    "authors": [
-      "redblacker8"
-    ],
-    "fileSize": 16309,
-    "repositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "language": "mx",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://www.cablevisionhd.com/imge/cablevisionhd.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-ae542c02c9b45c1e057dac197deb1e774291d4288f2dd01bffb9a4960def05e3"
   },
   {
     "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/CalcioStreaming.cs3",
@@ -4920,10 +4901,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/daoban.webp",
-    "fileHash": "sha256-b4d36e5e28d90c9beaa1fbed6aacffccd9ab9e6d271b7377f815179ac6517dd9",
+    "fileHash": "sha256-087d1f96637861c5452930fd53f23ec7733fe4d10b49bc9bd72ff53a474bd5fd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 262313,
+    "fileSize": 262007,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4933,7 +4914,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "Daoban",
     "description": "Daoban — Türkçe yapım film ve diziler (Türkçe ses).",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Daoban.cs3",
@@ -6129,13 +6110,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DocumaniaTVProvider.cs3",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "DocumaniaTVProvider",
     "internalName": "DocumaniaTVProvider",
     "authors": [
       "redblacker8"
     ],
-    "fileSize": 19129,
+    "fileSize": 19325,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "es",
     "tvTypes": [
@@ -6144,7 +6125,7 @@
     ],
     "iconUrl": "https://www.documaniatv.com/hotlink-ok/favicon-96x96.png",
     "apiVersion": 1,
-    "fileHash": "sha256-07ce02d7ff6e334d3529cfb0296b352c084d19519d3ea41116a9fa227fbc9c38"
+    "fileHash": "sha256-1ff30595ee34024d0ec10494bf6a838d6f731f7edf61e996a40319ea1db0fdf1"
   },
   {
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://documentaryarea.com&size=128",
@@ -6333,25 +6314,6 @@
     "url": "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/main/builds/Doramas.cs3",
     "name": "Doramas",
     "description": "Doramas - FHD."
-  },
-  {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DoramasFlixProvider.cs3",
-    "status": 1,
-    "version": 8,
-    "name": "DoramasFlixProvider",
-    "internalName": "DoramasFlixProvider",
-    "authors": [
-      "Stormunblessed"
-    ],
-    "fileSize": 40433,
-    "repositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "language": "mx",
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=doramasflix.co&sz=%size%",
-    "apiVersion": 1,
-    "fileHash": "sha256-32fa90051611770ab71e9e84ae51fb99df2123cefcf0c791ac9505207a87a80b"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/DoramasLatinoX.cs3",
@@ -9560,14 +9522,14 @@
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
     "status": 1,
-    "version": 151,
+    "version": 152,
     "name": "IndStream",
     "internalName": "IndStream",
     "authors": [
       "Indflix"
     ],
     "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-    "fileSize": 557364,
+    "fileSize": 554255,
     "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
@@ -9577,7 +9539,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d5c0a65994ab8f49df4ac52904c4b19ccffe82657d218fb022cd8e15b65c239d"
+    "fileHash": "sha256-9b3fecc83c3ca3e410ac975ad64cf965015b68bc289a514d070effad09d5b265"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
@@ -10021,26 +9983,6 @@
     "description": "Jio TV+ premium live channels (Sun bouquet, sports & more)",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/JioTVPlusProvider.cs3",
     "name": "JioTVPlusProvider"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/JKAnimeProvider.cs3",
-    "status": 1,
-    "version": 9,
-    "name": "JKAnimeProvider",
-    "internalName": "JKAnimeProvider",
-    "authors": [
-      "Stormunblessed"
-    ],
-    "fileSize": 35872,
-    "repositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "language": "mx",
-    "tvTypes": [
-      "Anime",
-      "OVA"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=jkanime.net&sz=%size%",
-    "apiVersion": 1,
-    "fileHash": "sha256-d144cfec5c1b59ef006e25c08cad4df0d2226262ef2e675241406e2fe8e0f86c"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Joya9.cs3",
@@ -17455,10 +17397,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/trdiziizle.webp",
-    "fileHash": "sha256-d374ac13503e9bc9071eabbaf6a32412e91bc8ebd78dc9d4edc4fb542243e31f",
+    "fileHash": "sha256-72f790a1249c0538baec3364bdaf8cd61e97b5a7f1b8aad9f24badc350cc7ca5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 260582,
+    "fileSize": 260934,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -17467,7 +17409,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 18,
+    "version": 19,
     "internalName": "TrDiziIzle",
     "description": "Yerli dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TrDiziIzle.cs3",

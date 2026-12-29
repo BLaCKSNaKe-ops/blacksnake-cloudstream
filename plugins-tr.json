@@ -803,9 +803,9 @@
     "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v122.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v123.cs3",
     "status": 1,
-    "version": 122,
+    "version": 123,
     "name": "BOAT",
     "internalName": "BOAT",
     "authors": [
@@ -972,9 +972,9 @@
     "fileHash": "sha256-24ee8de629379b568e99e719114638a63086932bb2292ee2deab5a1b940a582c"
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v620.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v621.cs3",
     "status": 1,
-    "version": 620,
+    "version": 621,
     "name": "CineStream",
     "internalName": "CineStream",
     "authors": [
@@ -1311,10 +1311,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/daoban.webp",
-    "fileHash": "sha256-b4d36e5e28d90c9beaa1fbed6aacffccd9ab9e6d271b7377f815179ac6517dd9",
+    "fileHash": "sha256-087d1f96637861c5452930fd53f23ec7733fe4d10b49bc9bd72ff53a474bd5fd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 262313,
+    "fileSize": 262007,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1324,7 +1324,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "Daoban",
     "description": "Daoban — Türkçe yapım film ve diziler (Türkçe ses).",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Daoban.cs3",
@@ -6144,10 +6144,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/trdiziizle.webp",
-    "fileHash": "sha256-d374ac13503e9bc9071eabbaf6a32412e91bc8ebd78dc9d4edc4fb542243e31f",
+    "fileHash": "sha256-72f790a1249c0538baec3364bdaf8cd61e97b5a7f1b8aad9f24badc350cc7ca5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 260582,
+    "fileSize": 260934,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6156,7 +6156,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 18,
+    "version": 19,
     "internalName": "TrDiziIzle",
     "description": "Yerli dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TrDiziIzle.cs3",
