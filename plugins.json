@@ -6757,14 +6757,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
     "status": 1,
-    "version": 27,
+    "version": 28,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1163034,
+    "fileSize": 1170863,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6773,19 +6773,19 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-07d3df077bb0695d6cf925caf0fc70257ae659217980c09123a615490d0f5bc7"
+    "fileHash": "sha256-6620421944266720fc2606ab9f37d0a92b562975b04eaae2a45c3e5c9d60c05c"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
     "status": 1,
-    "version": 21,
+    "version": 22,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1127312,
+    "fileSize": 1127286,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6795,7 +6795,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d4c87c40d958bd4b1832695aca3fad8dbae22c0d7dc49c275733cc187de04715"
+    "fileHash": "sha256-5cd5602d838095388f027599d35507f122904db0818ec7983667c00f2c3d3661"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaarchive.cs3",
@@ -16245,7 +16245,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 779,
+    "version": 780,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -16253,7 +16253,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2592645,
+    "fileSize": 2596949,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -16266,7 +16266,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-661cfe6eae8fc2ccf552630ae3d5cf6eb4825161ff77f35bba5f6727f5d07c7b"
+    "fileHash": "sha256-80a747f8584cc6a75ffa2143d8b2b4169daca98907cfa1b1935665d3321ad81b"
   },
   {
     "version": 11,
@@ -17455,10 +17455,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/trdiziizle.webp",
-    "fileHash": "sha256-a755d6a080b2ee4a6d5eae281c080fde6a1eb26a87b1a44f3c6feef7ba80f19e",
+    "fileHash": "sha256-d374ac13503e9bc9071eabbaf6a32412e91bc8ebd78dc9d4edc4fb542243e31f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 257329,
+    "fileSize": 260582,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -17467,7 +17467,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 17,
+    "version": 18,
     "internalName": "TrDiziIzle",
     "description": "Yerli dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TrDiziIzle.cs3",

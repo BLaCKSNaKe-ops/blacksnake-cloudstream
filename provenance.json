@@ -1529,7 +1529,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 779,
+    "version": 780,
     "cached": false
   },
   {
@@ -4378,14 +4378,14 @@
     "internalName": "Eclipsia",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
-    "version": 27,
+    "version": 28,
     "cached": false
   },
   {
     "internalName": "EclipsiaAnime",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
-    "version": 21,
+    "version": 22,
     "cached": false
   },
   {
@@ -5169,7 +5169,7 @@
     "internalName": "TrDiziIzle",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TrDiziIzle.cs3",
-    "version": 17,
+    "version": 18,
     "cached": false
   },
   {

@@ -6144,10 +6144,10 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/trdiziizle.webp",
-    "fileHash": "sha256-a755d6a080b2ee4a6d5eae281c080fde6a1eb26a87b1a44f3c6feef7ba80f19e",
+    "fileHash": "sha256-d374ac13503e9bc9071eabbaf6a32412e91bc8ebd78dc9d4edc4fb542243e31f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 257329,
+    "fileSize": 260582,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -6156,7 +6156,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 17,
+    "version": 18,
     "internalName": "TrDiziIzle",
     "description": "Yerli dizi arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TrDiziIzle.cs3",
