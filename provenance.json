@@ -3055,7 +3055,7 @@
     "internalName": "Esheaq",
     "source": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Esheaq.cs3",
-    "version": 27,
+    "version": 28,
     "cached": false
   },
   {
@@ -3153,7 +3153,7 @@
     "internalName": "Sokuja",
     "source": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Sokuja.cs3",
-    "version": 3,
+    "version": 4,
     "cached": false
   },
   {
@@ -3188,7 +3188,7 @@
     "internalName": "AllCalidadProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AllCalidadProvider.cs3",
-    "version": 1,
+    "version": 4,
     "cached": false
   },
   {
@@ -3202,21 +3202,21 @@
     "internalName": "AnimeAV1Provider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AnimeAV1Provider.cs3",
-    "version": 1,
+    "version": 3,
     "cached": false
   },
   {
     "internalName": "AnimeJlProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AnimeJlProvider.cs3",
-    "version": 5,
+    "version": 7,
     "cached": false
   },
   {
     "internalName": "AreaDocumentalProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AreaDocumentalProvider.cs3",
-    "version": 1,
+    "version": 3,
     "cached": false
   },
   {
@@ -3258,14 +3258,14 @@
     "internalName": "CineHdPlusProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CineHdPlusProvider.cs3",
-    "version": 4,
+    "version": 6,
     "cached": false
   },
   {
     "internalName": "CuevanaProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CuevanaProvider.cs3",
-    "version": 15,
+    "version": 17,
     "cached": false
   },
   {
@@ -3279,28 +3279,42 @@
     "internalName": "DocumaniaTVProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DocumaniaTVProvider.cs3",
-    "version": 3,
+    "version": 5,
+    "cached": false
+  },
+  {
+    "internalName": "DoramasFlixProvider",
+    "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DoramasFlixProvider.cs3",
+    "version": 10,
     "cached": false
   },
   {
     "internalName": "DoramasYTProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DoramasYTProvider.cs3",
-    "version": 7,
+    "version": 9,
     "cached": false
   },
   {
     "internalName": "EntrepeliculasyseriesProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/EntrepeliculasyseriesProvider.cs3",
-    "version": 12,
+    "version": 14,
+    "cached": false
+  },
+  {
+    "internalName": "GnulaHDProvider",
+    "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/GnulaHDProvider.cs3",
+    "version": 1,
     "cached": false
   },
   {
     "internalName": "HDFullProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/HDFullProvider.cs3",
-    "version": 5,
+    "version": 7,
     "cached": false
   },
   {
@@ -3311,59 +3325,73 @@
     "cached": false
   },
   {
+    "internalName": "JKAnimeProvider",
+    "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/JKAnimeProvider.cs3",
+    "version": 12,
+    "cached": false
+  },
+  {
     "internalName": "LACartoonsProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/LACartoonsProvider.cs3",
-    "version": 6,
+    "version": 9,
     "cached": false
   },
   {
     "internalName": "LaMovieProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/LaMovieProvider.cs3",
-    "version": 2,
+    "version": 4,
     "cached": false
   },
   {
     "internalName": "LatAnimeProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/LatAnimeProvider.cs3",
-    "version": 5,
+    "version": 7,
     "cached": false
   },
   {
     "internalName": "MonoschinosProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/MonoschinosProvider.cs3",
-    "version": 9,
+    "version": 11,
     "cached": false
   },
   {
     "internalName": "MundoDonghuaProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/MundoDonghuaProvider.cs3",
-    "version": 4,
+    "version": 6,
     "cached": false
   },
   {
     "internalName": "PeliculasFlixProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/PeliculasFlixProvider.cs3",
-    "version": 3,
+    "version": 5,
     "cached": false
   },
   {
     "internalName": "PelispediaProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/PelispediaProvider.cs3",
-    "version": 7,
+    "version": 9,
     "cached": false
   },
   {
     "internalName": "PelisplusHDProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/PelisplusHDProvider.cs3",
-    "version": 14,
+    "version": 15,
+    "cached": false
+  },
+  {
+    "internalName": "PoseidonHD2Provider",
+    "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/PoseidonHD2Provider.cs3",
+    "version": 1,
     "cached": false
   },
   {
@@ -3374,38 +3402,59 @@
     "cached": false
   },
   {
+    "internalName": "RetroTVEProvider",
+    "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/RetroTVEProvider.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
+    "internalName": "RTVCPlayProvider",
+    "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/RTVCPlayProvider.cs3",
+    "version": 1,
+    "cached": false
+  },
+  {
     "internalName": "SeriesflixProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SeriesflixProvider.cs3",
-    "version": 4,
+    "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "SeriesKaoProvider",
+    "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SeriesKaoProvider.cs3",
+    "version": 1,
     "cached": false
   },
   {
     "internalName": "SeriesMetroProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SeriesMetroProvider.cs3",
-    "version": 4,
+    "version": 6,
     "cached": false
   },
   {
     "internalName": "SoloLatinoProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SoloLatinoProvider.cs3",
-    "version": 12,
+    "version": 15,
     "cached": false
   },
   {
     "internalName": "SportsBiteProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SportsBiteProvider.cs3",
-    "version": 1,
+    "version": 3,
     "cached": false
   },
   {
     "internalName": "TioAnimeProvider",
     "source": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/TioAnimeProvider.cs3",
-    "version": 4,
+    "version": 6,
     "cached": false
   },
   {
@@ -3629,7 +3678,7 @@
     "internalName": "JustPlay",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
-    "version": 67,
+    "version": 69,
     "cached": false
   },
   {
@@ -4357,7 +4406,7 @@
     "internalName": "Eclipsia",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
-    "version": 28,
+    "version": 29,
     "cached": false
   },
   {

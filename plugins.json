@@ -362,14 +362,14 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AllCalidadProvider.cs3",
     "status": 1,
-    "version": 1,
+    "version": 4,
     "name": "AllCalidadProvider",
     "internalName": "AllCalidadProvider",
     "authors": [
       "redblacker8"
     ],
     "description": "Películas, series y animes online en HD.",
-    "fileSize": 35828,
+    "fileSize": 38781,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -379,7 +379,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=allcalidad.re&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-028b67fbde0b861ca085ee4f8c46d1afac3488a415a1cfacac4e0f70f0c02196"
+    "fileHash": "sha256-772f822264bd5228f92f5bc2ee73871a854aaa221cd6255b21536da5ab5e6bdb"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
@@ -942,13 +942,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AnimeAV1Provider.cs3",
     "status": 1,
-    "version": 1,
+    "version": 3,
     "name": "AnimeAV1Provider",
     "internalName": "AnimeAV1Provider",
     "authors": [
       "PiterWeb"
     ],
-    "fileSize": 23304,
+    "fileSize": 29199,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -957,7 +957,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animeav1.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-4d79bd112e751539c1c403a4dca2948d64c9ea95c3227bd38efb1277b9adb9fa"
+    "fileHash": "sha256-117b1ef195dd1fe78c1d986c9aa73691ba9a9d751f80ed6e9d65be5ece5c5614"
   },
   {
     "iconUrl": "https://anm.cx/favicon.ico",
@@ -1134,13 +1134,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AnimeJlProvider.cs3",
     "status": 1,
-    "version": 5,
+    "version": 7,
     "name": "AnimeJlProvider",
     "internalName": "AnimeJlProvider",
     "authors": [
       "redblacker8"
     ],
-    "fileSize": 43053,
+    "fileSize": 47922,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -1148,7 +1148,7 @@
     ],
     "iconUrl": "https://www.anime-jl.net/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-592d84b2bdbdafba34fb857e03bfe0ade642a8737078c038a835d2ea2b35727e"
+    "fileHash": "sha256-547d544dc3c9e3e1c393e2942ba8127c05ab29c561247fe5af4175bec60fddbf"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
@@ -2382,13 +2382,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AreaDocumentalProvider.cs3",
     "status": 1,
-    "version": 1,
+    "version": 3,
     "name": "AreaDocumentalProvider",
     "internalName": "AreaDocumentalProvider",
     "authors": [
       "redblacker8"
     ],
-    "fileSize": 18228,
+    "fileSize": 23516,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "en",
     "tvTypes": [
@@ -2397,7 +2397,7 @@
     ],
     "iconUrl": "https://www.area-documental.com/Favicons/favicon-96x96.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0c31c535498641013a249c134238c98efe1d397ebfedc9806a65b2612c5e9bae"
+    "fileHash": "sha256-7f78d5da64eec98059b8c7fb2aa1a9ca42aa8514b18e43274b5c13c63d48ff0a"
   },
   {
     "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/Arte.cs3",
@@ -4088,13 +4088,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CineHdPlusProvider.cs3",
     "status": 1,
-    "version": 4,
+    "version": 6,
     "name": "CineHdPlusProvider",
     "internalName": "CineHdPlusProvider",
     "authors": [
       "redblacker8"
     ],
-    "fileSize": 20411,
+    "fileSize": 24145,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -4103,7 +4103,7 @@
     ],
     "iconUrl": "https://cinehdplus.org/wp-content/uploads/2021/11/favicon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-e7a231430b3ee1d5114da4452c7be9cb4b3608f3760501ce7d957f7229580c0a"
+    "fileHash": "sha256-9bf77a107e5a0cb0bf2809e1035a1fa55dcf42b223a13504fd42cc6adc827c8d"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Cinejoy.png",
@@ -4798,14 +4798,14 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CuevanaProvider.cs3",
     "status": 1,
-    "version": 15,
+    "version": 17,
     "name": "CuevanaProvider",
     "internalName": "CuevanaProvider",
     "authors": [
       "Stormunblessed"
     ],
     "description": "La clasica pagina de peliculas y series.",
-    "fileSize": 26773,
+    "fileSize": 30326,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -4814,7 +4814,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=cuevana3.me&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-816c2e996715d2cb0918938acfbf3bee7105458c9e9ffe4febd7e7cbdb6fc73a"
+    "fileHash": "sha256-e15d28cec4f6709f30983a28c01adb9f2412cc02df95e25a4adece6a868d4196"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/DaddyLive.cs3?v=dcdfb3739406",
@@ -6110,13 +6110,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DocumaniaTVProvider.cs3",
     "status": 1,
-    "version": 3,
+    "version": 5,
     "name": "DocumaniaTVProvider",
     "internalName": "DocumaniaTVProvider",
     "authors": [
       "redblacker8"
     ],
-    "fileSize": 19325,
+    "fileSize": 24390,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "es",
     "tvTypes": [
@@ -6125,7 +6125,7 @@
     ],
     "iconUrl": "https://www.documaniatv.com/hotlink-ok/favicon-96x96.png",
     "apiVersion": 1,
-    "fileHash": "sha256-1ff30595ee34024d0ec10494bf6a838d6f731f7edf61e996a40319ea1db0fdf1"
+    "fileHash": "sha256-038fdc96fbca0016aca1c5c7974a7ff055adff6d494726fe2b58e3179607158e"
   },
   {
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://documentaryarea.com&size=128",
@@ -6316,6 +6316,25 @@
     "description": "Doramas - FHD."
   },
   {
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DoramasFlixProvider.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "DoramasFlixProvider",
+    "internalName": "DoramasFlixProvider",
+    "authors": [
+      "Stormunblessed"
+    ],
+    "fileSize": 34496,
+    "repositoryUrl": "https://github.com/redblacker8/storm-ext",
+    "language": "mx",
+    "tvTypes": [
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=doramasflix.co&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-bf2a4b9d537aea66e3deb281078f58946b3289a7caab8a5eaab07e8442c3e40e"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/DoramasLatinoX.cs3",
     "status": 1,
     "version": 9,
@@ -6338,13 +6357,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DoramasYTProvider.cs3",
     "status": 1,
-    "version": 7,
+    "version": 9,
     "name": "DoramasYTProvider",
     "internalName": "DoramasYTProvider",
     "authors": [
       "Stormunblessed"
     ],
-    "fileSize": 19929,
+    "fileSize": 25280,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -6352,7 +6371,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=doramasyt.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-7b2d374c6459dae63025dca3b5b591b7289e0e7875fb293a735cb047abe382c0"
+    "fileHash": "sha256-8a37c175d58bf5ace828c311cdda717758b2b15b56e943c169b511add130157e"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=doramy.world&sz=%size%",
@@ -6719,14 +6738,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
     "status": 1,
-    "version": 28,
+    "version": 29,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1170863,
+    "fileSize": 1170891,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6735,7 +6754,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-6620421944266720fc2606ab9f37d0a92b562975b04eaae2a45c3e5c9d60c05c"
+    "fileHash": "sha256-5fb9c5e31cc2ea5eaefb8c71578632583fd3c9e09a36a0a17a238ea0bd3becca"
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiaanime.cs3",
@@ -7082,13 +7101,14 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/EntrepeliculasyseriesProvider.cs3",
     "status": 1,
-    "version": 12,
+    "version": 14,
     "name": "EntrepeliculasyseriesProvider",
     "internalName": "EntrepeliculasyseriesProvider",
     "authors": [
-      "Stormunblessed"
+      "Stormunblessed",
+      "T4sabio"
     ],
-    "fileSize": 47814,
+    "fileSize": 80386,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -7097,28 +7117,28 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=entrepeliculasyseries.nz&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-efb67f3386115729599e7f02eff22be6ffce35f7549bd063b7e1b3c464008b3a"
+    "fileHash": "sha256-3fbf514e799641295002e8b9ad8eedde7c93604dd3edf63ebb35a4b85245d336"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Esheaq.cs3",
     "status": 1,
-    "version": 27,
+    "version": 28,
     "name": "Esheaq",
     "internalName": "Esheaq",
     "authors": [
       "kraptor"
     ],
     "description": "قصة عشق الأصلي لأحدث المسلسلات التركية والدراما المترجمة علي قصه عشق ، يمكنك من خلال موقع قصة عشق مشاهدة كل جديد في عالم الدراما التركية",
-    "fileSize": 17200,
+    "fileSize": 17196,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "ar",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://esheeeq.my&size=128",
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://esheaq.my&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-0ddf05a22da91a821ca43d9723a2ef081237ec4f2aac274952d66ea69c5c9bed"
+    "fileHash": "sha256-387001daf7577d52a76ee648d70a6a4b6798cedd8f63bd5ddda3631c3dbc0890"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/eseek.cs3",
@@ -8420,6 +8440,28 @@
     "fileHash": "sha256-8515e008608eddc3351cf9eac2b3bbc0823ed8fcfded5f7148fa3d9edff182e7"
   },
   {
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/GnulaHDProvider.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "GnulaHDProvider",
+    "internalName": "GnulaHDProvider",
+    "authors": [
+      "Mioki",
+      "soyelmismo"
+    ],
+    "fileSize": 28876,
+    "repositoryUrl": "https://github.com/redblacker8/storm-ext",
+    "language": "es",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://ww3.gnulahd.nu/wp-content/uploads/2025/07/nuevlo-logo.jpg",
+    "apiVersion": 1,
+    "fileHash": "sha256-b1c739c4fa95fad1fabc915e489368641cebea08ce297d7e2003cc9c2d2c588a"
+  },
+  {
     "iconUrl": "https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/gofilm.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/GitLatte/Sinetech",
@@ -9009,13 +9051,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/HDFullProvider.cs3",
     "status": 1,
-    "version": 5,
+    "version": 7,
     "name": "HDFullProvider",
     "internalName": "HDFullProvider",
     "authors": [
       "redblacker8"
     ],
-    "fileSize": 32702,
+    "fileSize": 36434,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "es",
     "tvTypes": [
@@ -9024,7 +9066,7 @@
     ],
     "iconUrl": "https://hdfullcdn.cc/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-f104e67b3fbdbe65bb9751462ebdfd2e1ae9d27129d0df78143cedc037a32b3d"
+    "fileHash": "sha256-f94451ad4e5f4afd849e96ead9a3c9990ff61eeb5866f33dafc2e020c7c209e8"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
@@ -9985,6 +10027,26 @@
     "name": "JioTVPlusProvider"
   },
   {
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/JKAnimeProvider.cs3",
+    "status": 1,
+    "version": 12,
+    "name": "JKAnimeProvider",
+    "internalName": "JKAnimeProvider",
+    "authors": [
+      "Stormunblessed"
+    ],
+    "fileSize": 40812,
+    "repositoryUrl": "https://github.com/redblacker8/storm-ext",
+    "language": "mx",
+    "tvTypes": [
+      "Anime",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=jkanime.net&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-cd1ca6daf1169c4208d5c249ed06e665e18d8d8a4d4b20e920171d92f09d9078"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Joya9.cs3",
     "status": 1,
     "version": 3,
@@ -10051,14 +10113,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
     "status": 1,
-    "version": 67,
+    "version": 69,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 760235,
+    "fileSize": 770604,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -10067,7 +10129,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-cb8a4001b848e953f3a017147db51915d8bddf6b81f62c65a9439632feda6c73"
+    "fileHash": "sha256-8d07cf6322bddf25027c97876e36513aaec7d58127468e119363631d5e27da37"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KacakSpor.cs3?v=7932cf040989",
@@ -10757,13 +10819,14 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/LACartoonsProvider.cs3",
     "status": 1,
-    "version": 6,
+    "version": 9,
     "name": "LACartoonsProvider",
     "internalName": "LACartoonsProvider",
     "authors": [
-      "Stormunblessed"
+      "Stormunblessed",
+      "T4sabio"
     ],
-    "fileSize": 20647,
+    "fileSize": 26094,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "es",
     "tvTypes": [
@@ -10772,7 +10835,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=lacartoons.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-8ba9f23e1d2d34685fdc59e10dd318e8e5baf91d74b66a2311a4e0bec7fd3410"
+    "fileHash": "sha256-21e864833d5afad39a356f09474d9b53edaa8207805fb2d0dba5e6b197362daf"
   },
   {
     "version": 16,
@@ -10801,13 +10864,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/LaMovieProvider.cs3",
     "status": 1,
-    "version": 2,
+    "version": 4,
     "name": "LaMovieProvider",
     "internalName": "LaMovieProvider",
     "authors": [
       "redblacker8"
     ],
-    "fileSize": 26641,
+    "fileSize": 30273,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -10817,7 +10880,7 @@
     ],
     "iconUrl": "https://lamovie.org/wp-content/uploads/2025/05/cropped-La.movie_-32x32.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0e52d7aa601c44915e5d5e321bd858c5264e1c7a61a00271163dafd38afd31fd"
+    "fileHash": "sha256-71ad13affbeda134c82c13a0f394884b4a74f68e9a52a6a0d2d24b6ed621e87e"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/LarozaTv.cs3",
@@ -10865,14 +10928,14 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/LatAnimeProvider.cs3",
     "status": 1,
-    "version": 5,
+    "version": 7,
     "name": "LatAnimeProvider",
     "internalName": "LatAnimeProvider",
     "authors": [
       "redblacker8"
     ],
     "description": "Anime en latino y subtitulado.",
-    "fileSize": 14206,
+    "fileSize": 19755,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -10881,7 +10944,7 @@
     ],
     "iconUrl": "https://latanime.org/public/img/logito.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b200d1ac06a03c94f9420fc4d14917a60810543bb3774ae2acb4d12b4cd6e3f4"
+    "fileHash": "sha256-8b9e50945fe07c22159ef6f1fc087ba942d299087056305c8f8d3a7713489c0c"
   },
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Layaranime.cs3",
@@ -11734,13 +11797,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/MonoschinosProvider.cs3",
     "status": 1,
-    "version": 9,
+    "version": 11,
     "name": "MonoschinosProvider",
     "internalName": "MonoschinosProvider",
     "authors": [
       "Stormunblessed"
     ],
-    "fileSize": 15633,
+    "fileSize": 21174,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -11750,7 +11813,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=monoschinos.st&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-ea0037523c46a7f738e55495344eeaca1e4aa000b04b35f5409586e64f9085d3"
+    "fileHash": "sha256-08d7ab15f1a085ab83da22b73409aeaa33ab38de905c6b4cba36cf92fefed44e"
   },
   {
     "iconUrl": "https://monplayer.org/images/favicon.ico",
@@ -12368,13 +12431,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/MundoDonghuaProvider.cs3",
     "status": 1,
-    "version": 4,
+    "version": 6,
     "name": "MundoDonghuaProvider",
     "internalName": "MundoDonghuaProvider",
     "authors": [
       "Stormunblessed"
     ],
-    "fileSize": 20753,
+    "fileSize": 26834,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "es",
     "tvTypes": [
@@ -12384,7 +12447,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=mundodonghua.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-17dd920fbc049242df2e754f54e4026833d4308b9a5b65ef1ab803e78f6d1471"
+    "fileHash": "sha256-7a7cc522da1ff88fac3f0df318404540afab8c8d79fd5e4d5c3d88e8e1c6b1c5"
   },
   {
     "name": "MuseDrama",
@@ -13777,13 +13840,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/PeliculasFlixProvider.cs3",
     "status": 1,
-    "version": 3,
+    "version": 5,
     "name": "PeliculasFlixProvider",
     "internalName": "PeliculasFlixProvider",
     "authors": [
       "Stormunblessed"
     ],
-    "fileSize": 31798,
+    "fileSize": 36822,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "es",
     "tvTypes": [
@@ -13791,7 +13854,7 @@
     ],
     "iconUrl": "https://peliculasflix.co/img/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-725c49cf82dd80040b0d0781b69197ebd1ac26863a7eb6d8f0174e7da0fcad72"
+    "fileHash": "sha256-2bce2411d0d5f282bce682d4dfca14bdada573937e5ce2a07c11849c34094791"
   },
   {
     "version": 12,
@@ -13820,13 +13883,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/PelispediaProvider.cs3",
     "status": 1,
-    "version": 7,
+    "version": 9,
     "name": "PelispediaProvider",
     "internalName": "PelispediaProvider",
     "authors": [
       "Stormunblessed"
     ],
-    "fileSize": 16622,
+    "fileSize": 22207,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -13835,18 +13898,19 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=pelispedia.is&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-35e2f293ec7c6482fa0c9f8c1420ce38c1719f4f3b744884fb5bdd6ad83b4fd7"
+    "fileHash": "sha256-3e6d1348d79561761d2f1a5c0f481176250baf37be96cf2012965625e4d9c8a6"
   },
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/PelisplusHDProvider.cs3",
     "status": 1,
-    "version": 14,
+    "version": 15,
     "name": "PelisplusHDProvider",
     "internalName": "PelisplusHDProvider",
     "authors": [
-      "Stormunblessed"
+      "Stormunblessed",
+      "T4sabio"
     ],
-    "fileSize": 46271,
+    "fileSize": 78882,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -13855,7 +13919,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=pelisplushd.nu&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-18a05edae96a0c371168f6110c5886eed8a8e6a708fd2ee7193b393957a5f227"
+    "fileHash": "sha256-9ef9abf64833c1fc0922e7483359da29f6b93d9d3a965521051f4ae69c70c488"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pencurimovie.cs3",
@@ -14170,6 +14234,27 @@
     "description": "Porno Anne ile en kaliteli HD porno filmleri burada! Sex videoları ve sikiş sahneleri ile dolu anlara ücretsiz porno izle yazarak ulaş ve sikiş seyret.",
     "url": "https://raw.githubusercontent.com/maarrem/cs-Kekik/builds/PornoAnne.cs3",
     "name": "PornoAnne"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/PoseidonHD2Provider.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "PoseidonHD2Provider",
+    "internalName": "PoseidonHD2Provider",
+    "authors": [
+      "soyelmismo"
+    ],
+    "description": "Películas y series en español latino, castellano y subtitulado de PoseidonHD2",
+    "fileSize": 70035,
+    "repositoryUrl": "https://github.com/redblacker8/storm-ext",
+    "language": "es",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=poseidonhd2.co&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-473fdbc484bc693015170fbb7ef420424a8977fcc81e9fe5ddc31b2c25a55fe9"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/powerdizi.png",
@@ -14680,6 +14765,27 @@
     "fileHash": "sha256-f3ffdecca2ad625109996fe3ac4a145b32a91487ea2022d15568862b3330da5b"
   },
   {
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/RetroTVEProvider.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "RetroTVEProvider",
+    "internalName": "RetroTVEProvider",
+    "authors": [
+      "Stormunblessed",
+      "soyelmismo"
+    ],
+    "fileSize": 34652,
+    "repositoryUrl": "https://github.com/redblacker8/storm-ext",
+    "language": "es",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://retrotve.com/wp-content/uploads/2021/01/cropped-logo-retrotve-192x192.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-9b6fccf813df810c541053aa9c3f3003030e6331753d7f009c8b08a6ce82aec3"
+  },
+  {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RingZ.cs3",
     "status": 1,
     "version": 13,
@@ -14805,6 +14911,30 @@
     "description": "Movie and TV Series provider",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/Rtally.cs3",
     "name": "Rtally"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/RTVCPlayProvider.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "RTVCPlayProvider",
+    "internalName": "RTVCPlayProvider",
+    "authors": [
+      "redblacker8",
+      "soyelmismo"
+    ],
+    "description": "Series, películas, documentales y contenidos culturales de RTVCPlay Colombia.",
+    "fileSize": 31523,
+    "repositoryUrl": "https://github.com/redblacker8/storm-ext",
+    "language": "co",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Documentary",
+      "Live"
+    ],
+    "iconUrl": "https://rtvcplay-v2.s3-accelerate.amazonaws.com/s3fs-public/2021-06/rtvcplay.jpeg",
+    "apiVersion": 1,
+    "fileHash": "sha256-87657320591622e82ef8161b5743baef84110d7bb6cbf8799f7581ef084b6d71"
   },
   {
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Samehadaku.cs3",
@@ -14977,13 +15107,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SeriesflixProvider.cs3",
     "status": 1,
-    "version": 4,
+    "version": 7,
     "name": "SeriesflixProvider",
     "internalName": "SeriesflixProvider",
     "authors": [
       "Stormunblessed"
     ],
-    "fileSize": 22188,
+    "fileSize": 25157,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "es",
     "tvTypes": [
@@ -14992,18 +15122,40 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=seriesflix.video&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-428df2a66a46f8da8aed8446b294236ec037a896e4ab7800873c8466698692fd"
+    "fileHash": "sha256-f9d841f149db1450cc5f5909afbb1c134ea1a6894f751cab3a518b7d66ba4cdf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SeriesKaoProvider.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "SeriesKaoProvider",
+    "internalName": "SeriesKaoProvider",
+    "authors": [
+      "soyelmismo"
+    ],
+    "description": "Películas, series y animes en español latino y castellano de SeriesKao",
+    "fileSize": 78787,
+    "repositoryUrl": "https://github.com/redblacker8/storm-ext",
+    "language": "es",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://serieskao.top/themes/serieskao/alphabet-k.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-667cea9661f638be3c59e34957cdba7e405ad76393655328fbed8fe0a2f8bc93"
   },
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SeriesMetroProvider.cs3",
     "status": 1,
-    "version": 4,
+    "version": 6,
     "name": "SeriesMetroProvider",
     "internalName": "SeriesMetroProvider",
     "authors": [
       "Stormunblessed"
     ],
-    "fileSize": 17193,
+    "fileSize": 22659,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -15012,7 +15164,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=seriesmetro.net&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-ab0489586f5aa1d4d114ac26288705909965894bc90d765f1f09b16b8a21fdc7"
+    "fileHash": "sha256-1ec69301621456fcd785c31fceff206d5f790fa236c1bf49bddc7624fb7df364"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.setfilmizle.ltd&sz=%size%",
@@ -15656,35 +15808,36 @@
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Sokuja.cs3",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "name": "Sokuja",
     "internalName": "Sokuja",
     "authors": [
       "ByAyzen"
     ],
     "description": "SOKUJA menyediakan koleksi anime subtitle Indonesia terlengkap. Nonton streaming dan download anime sub Indo HD gratis, update episode baru setiap hari.",
-    "fileSize": 20313,
+    "fileSize": 20314,
     "repositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "language": "id",
     "tvTypes": [
       "Anime",
       "AnimeMovie"
     ],
-    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://x6.sokuja.uk&size=128",
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://x7.sokuja.uk&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-291a22db646e690d9e09ced51fb5061266156541f7466e1ba71b02d01cea934f"
+    "fileHash": "sha256-c29286a731be61d5eaedda0df6d5cba97a2087ca3ffa8f670aa278c89632c59b"
   },
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SoloLatinoProvider.cs3",
     "status": 1,
-    "version": 12,
+    "version": 15,
     "name": "SoloLatinoProvider",
     "internalName": "SoloLatinoProvider",
     "authors": [
-      "redblacker8"
+      "redblacker8",
+      "T4sabio"
     ],
     "description": "Peliculas, series, animes y cartoons en Español y Español Latio",
-    "fileSize": 58778,
+    "fileSize": 97127,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "mx",
     "tvTypes": [
@@ -15695,7 +15848,7 @@
     ],
     "iconUrl": "https://sololatino.net/wp-content/uploads/2020/10/cropped-logo-final-192x192.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5569ad9f5b81d6587cb0e4d00fe034a3ebf9e541d080b3efc2cba5166190082b"
+    "fileHash": "sha256-7f4bf8e43164cb19d5a2c64d1c4f28980d2d3a29ac9302d1cb7644680d13ce77"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/sonanime.webp",
@@ -15865,14 +16018,14 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SportsBiteProvider.cs3",
     "status": 1,
-    "version": 1,
+    "version": 3,
     "name": "SportsBiteProvider",
     "internalName": "SportsBiteProvider",
     "authors": [
       "redblacker8"
     ],
     "description": "Live sports from SportsBite",
-    "fileSize": 60111,
+    "fileSize": 62016,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "en",
     "tvTypes": [
@@ -15880,7 +16033,7 @@
     ],
     "iconUrl": "https://sportsbite.org/og-image.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ea36bb395ca4a9ca1dbe577cc00c1f178f5f6e31d642b39b883fc749c8bdfc56"
+    "fileHash": "sha256-c88e80c34a700d0adf7c5e0677c847e3b14ac561e7a96758f7c4c03222b688bf"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SportsReplay.cs3",
@@ -16907,13 +17060,13 @@
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/TioAnimeProvider.cs3",
     "status": 1,
-    "version": 4,
+    "version": 6,
     "name": "TioAnimeProvider",
     "internalName": "TioAnimeProvider",
     "authors": [
       "Stormunblessed"
     ],
-    "fileSize": 19203,
+    "fileSize": 24522,
     "repositoryUrl": "https://github.com/redblacker8/storm-ext",
     "language": "es",
     "tvTypes": [
@@ -16922,7 +17075,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=tioanime.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-db7a9111e1fcef5f8ec69d17e3ffee2f6df558edb7ad09bbc6842174dd12eca4"
+    "fileHash": "sha256-c4bc03c3e744e84bedb89222ae7f7ea3d2428de8fbd7fd5da714152bef50e8ce"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=%size%",
