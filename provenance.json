@@ -1162,6 +1162,13 @@
     "cached": false
   },
   {
+    "internalName": "Cinefreak",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
+    "version": 47,
+    "cached": false
+  },
+  {
     "internalName": "Cinemacity",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
@@ -4553,7 +4560,7 @@
     "internalName": "IndStream",
     "source": "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json",
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
-    "version": 152,
+    "version": 153,
     "cached": false
   },
   {
@@ -4595,7 +4602,7 @@
     "internalName": "Anizume",
     "source": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anizume.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
@@ -6625,7 +6632,7 @@
     "internalName": "IzleAI",
     "source": "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json",
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/IzleAI.cs3",
-    "version": 10,
+    "version": 11,
     "cached": false
   },
   {

@@ -336,20 +336,20 @@
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-f67370d76c56da93bbb82398df1347f2d1e26d6e2c7e3a7617e37189b5f9eee3",
+    "fileHash": "sha256-9022380c19bc3d32505076a501f0396ad29b1727af08ffbd8d1e0a2ec2f7a88e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 261633,
+    "fileSize": 263871,
     "status": 1,
     "language": "tr",
     "authors": [
       "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries"
+      "Anime",
+      "AnimeMovie"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "Anizume",
     "description": "Türkçe altyazılı anime ve anime filmleri arşivi.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Anizume.cs3",
@@ -3847,7 +3847,7 @@
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/IzleAI.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "IzleAI",
     "internalName": "IzleAI",
     "authors": [
@@ -3855,7 +3855,7 @@
       "keyiflerolsun"
     ],
     "description": "1080P yabancı film izle, Türkçe dublaj ve Türkçe altyazılı film seçenekleri ile Türkiye'nin en geniş film arşivi 720pizle Full hd film izle.",
-    "fileSize": 34296,
+    "fileSize": 38116,
     "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "language": "tr",
     "tvTypes": [
@@ -3864,7 +3864,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-a61b4e3878595d94eb1b2ad8560e03ac0a8f3f93f0ad4e79dbb9d693a4b69bea"
+    "fileHash": "sha256-cf3f094d8022fc03ba2279229c513152060984efdc2d29b46cb3c0fbc3dde1ea"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/izlefilm.webp",
