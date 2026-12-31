@@ -273,10 +273,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=anizium.co",
-    "fileHash": "sha256-520e3a53ec22734382660c5c9eb3361955014ff144b23f632e6b573c4b7c8135",
+    "fileHash": "sha256-05bbb748c2d94d6ea5e62b95990cb33988603af549a94e0a8bb8aa787277a3bd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 45943,
+    "fileSize": 46364,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -286,7 +286,7 @@
       "Anime",
       "Movie"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "Anizium",
     "description": "Anizium - Türkçe altyazılı ve dublajlı anime arşivi. Kendi anizium.co hesabınla giriş yapılır veya ayarlardan MRC sunucu modu kullanılabilir.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Anizium.cs3",
@@ -294,10 +294,10 @@
   },
   {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQLGJxL_3l-lZofrxkC-vpKFzHzyKW-Z0lYg&s",
-    "fileHash": "sha256-6a82647e6ca643c811c7ed61accd8e098fbcd171b59e268a8f3f21a8bcd6fb16",
+    "fileHash": "sha256-680f74ea748f3887724fee633e0b1e687372d2d1374c1f719dcd7aaf9d14778b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 70244,
+    "fileSize": 70335,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -306,7 +306,7 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "Anizm",
     "description": "Anizm - Türkçe altyazılı anime izleme platformu.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Anizm.cs3",
@@ -441,10 +441,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
-    "fileHash": "sha256-bec3f4f31ab9daf127edc70d06cec57bd89e804304bdcb48679ff43c6e1a4946",
+    "fileHash": "sha256-79d4454283a9fafb4e66464a75574e69183bbad30f3d5a2a801c32bddb35ebf3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 31969,
+    "fileSize": 31993,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -453,7 +453,7 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "AsyaAnimeleri",
     "description": "Asya Animeleri - Donghua ve Türkçe altyazılı anime izleme sitesi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AsyaAnimeleri.cs3",
@@ -580,10 +580,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyawatch.com&sz=%size%",
-    "fileHash": "sha256-c9559ff0dd76dad76acaf14353baaacbc8f3a196005fcf129c3beaae1bc21718",
+    "fileHash": "sha256-5f143a79ff0e2e11ac236a681f323fab9c7a9dd9da13f651217ca5513d5e3ea6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 52388,
+    "fileSize": 66949,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -593,7 +593,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 8,
+    "version": 9,
     "internalName": "AsyaWatch",
     "description": "AsyaWatch - Türkçe dublaj ve altyazılı film ve dizi izleme platformu.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AsyaWatch.cs3",
@@ -1019,10 +1019,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=%size%",
-    "fileHash": "sha256-5e3cc8d4d2b383dffc8574ac9dccfcb337a56f68580abb5ccc6844177f2b36d6",
+    "fileHash": "sha256-3e09932a3400457d3e9781b673bea1593f14878ab28b48b2bd776303f3bd8a30",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 75919,
+    "fileSize": 73113,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1033,7 +1033,7 @@
       "Anime",
       "TvSeries"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "CizgiDizi",
     "description": "ÇizgiDizi - Çizgi filmler, animeler ve diziler için reklamsız izleme platformu.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiDizi.cs3",
@@ -1109,10 +1109,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=%size%",
-    "fileHash": "sha256-a2e94d93612000caa0b0bff332bbe276abc27da6979b1fb36c037c99e509ff3f",
+    "fileHash": "sha256-c2fda141a9572abeeb4c2653f822e4548466b42c8f42b3928a375b431affd538",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 88373,
+    "fileSize": 89590,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1123,7 +1123,7 @@
       "Anime",
       "Movie"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "CizgiMax",
     "description": "ÇizgiMax - Full HD ve reklamsız çizgi film arşivi (media/byse + iframe kaynakları).",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiMax.cs3",
@@ -1646,10 +1646,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizibox.de&sz=%size%",
-    "fileHash": "sha256-1fa16b50d36f8c986c860d8be9ce2f782a421229a15bc9d5afbc8b0c1520fe15",
+    "fileHash": "sha256-718d95758a894d505f086edeac3c9045adaf6ec22d22ffb375b007fd154451de",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 45648,
+    "fileSize": 48281,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1658,7 +1658,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 21,
+    "version": 22,
     "internalName": "DiziBox",
     "description": "DiziBox - Yabancı dizilerin tüm sezonları için Full HD izleme platformu.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziBox.cs3",
@@ -1831,23 +1831,21 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom1.co&sz=%size%",
-    "fileHash": "sha256-fa6b3cab3c95ff75fcbc23309f51e9b78bd47b7f4d2749bbf86ea27e817125ee",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 46357,
+    "repositoryUrl": "https://github.com/nikyokki/nik-cloudstream",
+    "fileSize": 18639,
     "status": 1,
     "language": "tr",
     "authors": [
-      "MRC"
+      "nikyokki"
     ],
     "tvTypes": [
-      "TvSeries",
       "Movie"
     ],
-    "version": 19,
+    "version": 9,
     "internalName": "DiziGom",
-    "description": "DiziGom - Türkçe altyazılı yabancı, Kore ve popüler diziler.",
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziGom.cs3",
+    "description": "Türkçe altyazılı yabancı dizi izle, Tüm yabancı, kore, netflix dizilerin yeni ve eski sezonlarını orijinal dilinde dizigom1 alt yazılı film izleyebilir, sadece türkçe altyazılı en iyi yabancı diziler ve filmler hakkında yorum yapabilirsiniz.",
+    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/DiziGom.cs3",
     "name": "DiziGom"
   },
   {
@@ -1872,10 +1870,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizikorea.vip&sz=%size%",
-    "fileHash": "sha256-66667efd764b6857f0842d51a1e499108460718cd3e90c3c6d0a3fcd721029a6",
+    "fileHash": "sha256-6b30cf467fd1ad0a09ad81cf3b60ba3ae6ac4181b522b71409273b723ec886df",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 42027,
+    "fileSize": 60351,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1884,7 +1882,7 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "DiziKorea",
     "description": "DiziKorea - En güncel Kore dizileri ve Asya yapımları izleme sitesi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziKorea.cs3",
@@ -1953,10 +1951,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.club&sz=%size%",
-    "fileHash": "sha256-1abaca4ae989d918c3272037c532011a5db30e79e26c1a74242a827710990f42",
+    "fileHash": "sha256-df09b83c946e93b57050bdb97c0723435707879d93902350d08cc2be6acd8bf8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 48683,
+    "fileSize": 63508,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1965,7 +1963,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 12,
+    "version": 13,
     "internalName": "Dizilla",
     "description": "Dizilla - Türkçe dublaj ve altyazılı 1080p yabancı dizi izleme sitesi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Dizilla.cs3",
@@ -1973,22 +1971,21 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizimag.net&sz=%size%",
-    "fileHash": "sha256-b5ab494f34515ca182521d4b6215e542661734e2dfaa5e9df0bdff56f24b542c",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 31889,
+    "repositoryUrl": "https://github.com/nikyokki/nik-cloudstream",
+    "fileSize": 26515,
     "status": 1,
     "language": "tr",
     "authors": [
-      "MRC"
+      "nikyokki"
     ],
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 4,
+    "version": 17,
     "internalName": "DiziMag",
-    "description": "DiziMag - En yeni yabancı dizi ve filmleri 1080p Full HD izleyin.",
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMag.cs3",
+    "description": "En son çıkan yabancı dizi ve filmleri DiziMag farkıyla full hd 1080p kalitede izle. Dizimag Geniş ve güncel arşiviyle dizi ve filmlerin tadını çıkartın.",
+    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/DiziMag.cs3",
     "name": "DiziMag"
   },
   {
@@ -2012,32 +2009,32 @@
     "name": "Dizimanya"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.dizimom.wiki&sz=%size%",
-    "fileHash": "sha256-8cd0e8a4f0cb88e83c915909766d59a1f27ebecb4a757a2348d56942ae7e78f1",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 31712,
+    "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/builds/DiziMom.cs3",
     "status": 1,
-    "language": "tr",
+    "version": 29,
+    "name": "DiziMom",
+    "internalName": "DiziMom",
     "authors": [
-      "MRC"
+      "keyiflerolsun",
+      "nikyokki"
     ],
+    "description": "Binlerce yerli yabancı dizi arşivi, tüm sezonlar, kesintisiz bölümler. Sadece dizi izle, Dizimom heryerde seninle!",
+    "fileSize": 34338,
+    "repositoryUrl": "https://github.com/Ripplay/cloudstream-repo",
+    "language": "tr",
     "tvTypes": [
-      "Movie",
       "TvSeries"
     ],
-    "version": 14,
-    "internalName": "DiziMom",
-    "description": "DiziMom - Binlerce yerli ve yabancı dizi arşivi, tüm sezonlar kesintisiz.",
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMom.cs3",
-    "name": "DiziMom"
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizimom.work&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-491ac31e07373144f2ec42c7c3388da424a813db1f8d92f93abe99c2a16a6547"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal2142.com&sz=%size%",
-    "fileHash": "sha256-b03238d4d35f29cb1fa97bb624d60c526457405c3fdc24a6ecf72d841115fb31",
+    "fileHash": "sha256-3afefb7369983e5363f3f3dab421e6e883baea0b15be0d658d8672e0bd7e31d0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 39626,
+    "fileSize": 41799,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2047,7 +2044,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 15,
+    "version": 16,
     "internalName": "DiziPal",
     "description": "DiziPal - Güncel adres üzerinden yabancı dizi ve filmler.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPal.cs3",
@@ -2055,10 +2052,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal2142.com&sz=%size%",
-    "fileHash": "sha256-93c42668080b27a0c6b4d03d92022fd1a3aad0c2a1411b8c1ab4e7f6a7a6b19c",
+    "fileHash": "sha256-cf7f6d92fd5d2530eab4e3c54f04a70e07da0288ff00cd0dc3a6c2cf1ea6d94f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 40969,
+    "fileSize": 41762,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2068,7 +2065,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "DiziPal2",
     "description": "DiziPal2 - En yeni yabancı dizi ve filmler için hızlı erişim.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPal2.cs3",
@@ -2144,10 +2141,10 @@
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal1581.com&size=128",
-    "fileHash": "sha256-aca5e7619390e022eba61aab59de28fa848e3975814522c900c84ef94af28c8f",
+    "fileHash": "sha256-c49231483409673d51274b54331519a72217f3ce782f4cced5f89784b13197c0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 61600,
+    "fileSize": 67953,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2156,7 +2153,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 18,
+    "version": 19,
     "internalName": "DiziPalOrijinal",
     "description": "DiziPal Orijinal - Güncel dizi ve film arşivi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPalOrijinal.cs3",
@@ -2328,10 +2325,10 @@
   },
   {
     "iconUrl": "https://cdn.diziyou.one/wp-content/uploads/2020/04/diziyou-favicon.png",
-    "fileHash": "sha256-5a534dcbc68874666283093c0ccf028921eb5946edf55ddb6a64de5d60ac57a5",
+    "fileHash": "sha256-b025800a65aa4490e115282b01448ac741d3607b6f28134faef1e0ffd23c173f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 20415,
+    "fileSize": 20675,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2340,7 +2337,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "DiziYou",
     "description": "DiziYou - Kaliteli Türkçe dublaj ve altyazılı yabancı dizi izleme sitesi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziYou.cs3",
@@ -2478,10 +2475,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://dramadizilerim.com&sz=%size%",
-    "fileHash": "sha256-74e7bb2bee9264146229188bb5e8f89f68d32be9acd8e9fb0e51ab123a7b9bbd",
+    "fileHash": "sha256-5d0a73fb65c4ad698fc3b6369416460c476f51aac1b0274db46fa0d0e92ef24f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 45041,
+    "fileSize": 46082,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2490,7 +2487,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "DramaDizilerim",
     "description": "DramaDizilerim - Türkçe dublaj ve altyazılı popüler kısa diziler Full HD.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DramaDizilerim.cs3",
@@ -2705,10 +2702,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.filmekseni.vip&sz=%size%",
-    "fileHash": "sha256-7b77f7461a894e368fc95e04c3f9f9688678b11f447faaac96f77f0f84891fae",
+    "fileHash": "sha256-f50bb91ffe0ed0e12dde406e526b987c0c8f299a0464d2bc6321d44cb86c6b7f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 44073,
+    "fileSize": 45695,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2718,7 +2715,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "FilmEkseni",
     "description": "Film Ekseni - Türkçe dublaj ve altyazılı film/dizi arşivi (filmekseni.pro).",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmEkseni.cs3",
@@ -2931,10 +2928,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmizyon.com/&size=64",
-    "fileHash": "sha256-6b9ecd621c0891a0d8830ade3aa4d85dcbba83f137bfd3a7b4906373acd0c2ec",
+    "fileHash": "sha256-2d224a0dafd6a02606ad7b84450f9c2e1dab7e4cd7b8cf7ac3e2c0b441cf0ad5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 36022,
+    "fileSize": 36709,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -2943,7 +2940,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "FilmIzyon",
     "description": "Filmİzyon - Yerli ve yabancı ödüllü filmler Türkçe dublaj ve altyazılı.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmIzyon.cs3",
@@ -3114,10 +3111,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=filmmodu.one",
-    "fileHash": "sha256-5543ec9621a45c277463acfd0b808d7d9a2b686a5e50ff02e468982ec3851d7b",
+    "fileHash": "sha256-53c6b5524d6bfd6303aff586c7996d8d1a12b8f6c6efa0b517a011ab464b018e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 26928,
+    "fileSize": 27776,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3126,7 +3123,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 8,
+    "version": 9,
     "internalName": "FilmModu",
     "description": "FilmModu - 1080p Full HD film izleme keyfi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmModu.cs3",
@@ -3262,10 +3259,10 @@
   },
   {
     "iconUrl": "https://www.fullhdfilmizlesene.now/favicon.ico",
-    "fileHash": "sha256-12a0896baa2decb332a0e66f3b011005708fdc2606263a6aeedb4f0b929cd47c",
+    "fileHash": "sha256-d11bc226732ff3196984bb139adceafe27a9ebba08a1bf2affea944c703a84c1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 29293,
+    "fileSize": 29968,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3274,7 +3271,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "FullHDFilmizlesene",
     "description": "FullHDFilmizlesene - Türkçe dublaj ve altyazılı Full HD film arşivi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FullHDFilmizlesene.cs3",
@@ -3444,10 +3441,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmcehennemi2.biz&sz=%size%",
-    "fileHash": "sha256-7ff77750b27ea0706bd5ac3d8f193cb07ac3c0ee7736482b241ebc7eace77d51",
+    "fileHash": "sha256-996e4af5fd784bf13dfac3def7b203edddc78c84aa46973be53813f0d2ac03ce",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 32043,
+    "fileSize": 33185,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3456,7 +3453,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "HdFilmCehennemi2",
     "description": "HdFilmCehennemi2 - Alternatif yüksek kaliteli HD film izleme sitesi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/HdFilmCehennemi2.cs3",
@@ -3953,10 +3950,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=jetfilmizle.now",
-    "fileHash": "sha256-c2984def237aeb1c1243a3b0dc3427dbf21a46fec685f626917f2cd2b5830615",
+    "fileHash": "sha256-dd2645bc986a8d8b0ed4e150dd827e2681b14e4cd72c3e1888fde992374e8e7b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 18468,
+    "fileSize": 19751,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -3965,7 +3962,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "JetFilmizle",
     "description": "JetFilmizle - Hızlı ve yüksek kaliteli film izleme platformu.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/JetFilmizle.cs3",
@@ -4178,10 +4175,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=kultfilmler.net",
-    "fileHash": "sha256-a727fb98ec4c6d3ba90cac1ed94d1face5fc1a65c81dd4c12071ad4386fc96c4",
+    "fileHash": "sha256-74622a4ab9831e2fe17f0886ad25868b120e004a435da96ebeb3db35cca4cbdd",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 51765,
+    "fileSize": 51962,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4191,7 +4188,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "KultFilmler",
     "description": "KültFilmler - Seçkin kült film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/KultFilmler.cs3",
@@ -4286,10 +4283,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://lovefilmizle.net&sz=%size%",
-    "fileHash": "sha256-9b71369be8847f919efbd77b4d8cb6981a0d8db4c76be48655e06dea627c8a52",
+    "fileHash": "sha256-23af49137ca7a59bb4087bdaa3c6cf49f65945bb7278016d227c52affc30e88d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 52350,
+    "fileSize": 53818,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4299,7 +4296,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "LoveFilm",
     "description": "LoveFilm - Türkçe dublaj ve altyazılı Full HD yerli ve yabancı filmler.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/LoveFilm.cs3",
@@ -4560,10 +4557,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
-    "fileHash": "sha256-ecdbee2cbcc53519fb390e7b6120d43712accd0a8b0ea5388110ae2b0301a6af",
+    "fileHash": "sha256-130e62ab2fdb5cc7dc84522447fcfc575d7fdd279dc2500aa114ca9ae2be96b9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 217604,
+    "fileSize": 217675,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4573,7 +4570,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "MRC-Plus",
     "description": "MRC-Plus - Çok kaynaklı Türkçe film ve dizi kataloğu.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Plus.cs3",
@@ -4964,10 +4961,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=openani.me&sz=%size%",
-    "fileHash": "sha256-3e171b47b658691d87d4fb36f0f18ab4011f01124f6edb2aa323e5d505ef0bd0",
+    "fileHash": "sha256-fc93434ac5674735b505a47e7ce2a2911244ef1b677d719c3ac4469507105027",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 35174,
+    "fileSize": 35973,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -4976,7 +4973,7 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 15,
+    "version": 16,
     "internalName": "OpenAnime",
     "description": "OpenAnime - Açık kaynaklı yüksek kaliteli anime izleme platformu.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/OpenAnime.cs3",
@@ -5209,10 +5206,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rarefilmm.com",
-    "fileHash": "sha256-e0656a7481d9777158b155f4078e34e5c24766545e55ad790ebb33bbe833bba7",
+    "fileHash": "sha256-5c64a03fc4b4c827455539ed7d8faf863910f3208caa218392a3f7e2c923440d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 20230,
+    "fileSize": 20369,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5221,7 +5218,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "RareFilmm",
     "description": "RareFilmm - Unutulmaz nadir ve klasik filmler arşivi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RareFilmm.cs3",
@@ -5274,10 +5271,10 @@
   },
   {
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
-    "fileHash": "sha256-44a7bf5726e9b48768060319e43183fcc3fbd33670efb7d56e00a8e149755eff",
+    "fileHash": "sha256-b384b1eece2a6781e7a888904b4c5bb37b10033bda9c673ee6f6acc2bd66b331",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 45786,
+    "fileSize": 45906,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5288,7 +5285,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "RecTVBC",
     "description": "RecTV BC - Canlı kanallar, spor yayınları, film ve diziler (API tabanlı).",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RecTVBC.cs3",
@@ -5356,10 +5353,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.com&sz=%size%",
-    "fileHash": "sha256-8f4ad8a199dc7e7d09c2e1ad56a346f768723a619aad3f00b965006a59d533da",
+    "fileHash": "sha256-4280de68a0df49089b3ac073a4a627dc6596d1e807a0dae2cfbe14753592ea54",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 85721,
+    "fileSize": 88397,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5369,7 +5366,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "SelcukFlix",
     "description": "SelçukFlix - En yeni ve popüler yerli/yabancı dizi ve filmler.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SelcukFlix.cs3",
@@ -5419,10 +5416,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.setfilmizle.uk&sz=%size%",
-    "fileHash": "sha256-66f99a80e06463dd87f7575ea3e4338aca8540ebb45ab9f416756ff56c267e20",
+    "fileHash": "sha256-2f444be2d88ba5b0f1f0b52a1c44edd24df198972fd37616daa73f388c95e2b4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 41425,
+    "fileSize": 41513,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5432,7 +5429,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "SetFilmIzle",
     "description": "SetFilmİzle - Donmadan 1080p Full HD Türkçe dublaj ve altyazılı film ve diziler.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SetFilmIzle.cs3",
@@ -5590,10 +5587,10 @@
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sinefy3.com/&size=128",
-    "fileHash": "sha256-86b71e60d2e529167f05d891cf7131b3b900fa8437c43e829e07e62f22b049e1",
+    "fileHash": "sha256-cce96a7e94c7ffc07a9563c8152a6c2fb969c57445b95798c9ef0d48343c6232",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 62563,
+    "fileSize": 75831,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5603,7 +5600,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "Sinefy",
     "description": "Sinefy - Vizyondaki yabancı filmler ve diziler Türkçe dublaj ve altyazılı (selcukflix/dizilla platformu).",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Sinefy.cs3",
@@ -5611,10 +5608,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=sinemacc.com",
-    "fileHash": "sha256-87eef17ad1e68293cb8f837480d2c00bec314a2e1a16257458e7bf0a18e6b98b",
+    "fileHash": "sha256-372e3e28fd753e6f1b6635c09f2b3f73e81071add268fc1807905fcaa52a626c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 18566,
+    "fileSize": 19111,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -5623,7 +5620,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "SinemaCX",
     "description": "SinemaCX - Türkçe dublaj ve altyazılı HD yabancı filmler.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SinemaCX.cs3",
@@ -7098,10 +7095,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=yabancidizi.news&sz=%size%",
-    "fileHash": "sha256-68c8126424954f199fc6697d3af5fa66dde52dd26fedbe7e2120dbe3809dda43",
+    "fileHash": "sha256-d25bf5ac6ca3ff0b4fcb9dc14c7138cce372b6b70f652f17dc555956f332749a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 63799,
+    "fileSize": 85210,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -7110,7 +7107,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 18,
+    "version": 19,
     "internalName": "YabanciDizi",
     "description": "YabancıDizi - En yeni yabancı dizi ve filmler 1080p Türkçe altyazı ve dublaj.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/YabanciDizi.cs3",
@@ -7196,10 +7193,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yesilcamtv.com.tr",
-    "fileHash": "sha256-98b4b1d62c53e005a03b0834900262db0f2fb0c497d088305b185dd5cc69eeb9",
+    "fileHash": "sha256-6a56d058fac6737640af0f5a227cc0e6c908ba402f6e14de1af52ae02076299f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 19214,
+    "fileSize": 20185,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -7208,7 +7205,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "YesilCamTv",
     "description": "Yeşilçam TV - Unutulmaz Yeşilçam klasikleri arşivi.",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/YesilCamTv.cs3",

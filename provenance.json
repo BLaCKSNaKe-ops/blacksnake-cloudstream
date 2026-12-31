@@ -24,35 +24,35 @@
     "internalName": "AnimeYTX",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AnimeYTX.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
     "internalName": "Anizium",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Anizium.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
     "internalName": "Anizm",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Anizm.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
     "internalName": "AsyaAnimeleri",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AsyaAnimeleri.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
     "internalName": "AsyaWatch",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AsyaWatch.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
@@ -80,14 +80,14 @@
     "internalName": "CizgiDizi",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiDizi.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
     "internalName": "CizgiMax",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiMax.cs3",
-    "version": 11,
+    "version": 12,
     "cached": false
   },
   {
@@ -122,21 +122,14 @@
     "internalName": "DiziBox",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziBox.cs3",
-    "version": 21,
-    "cached": false
-  },
-  {
-    "internalName": "DiziGom",
-    "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziGom.cs3",
-    "version": 19,
+    "version": 22,
     "cached": false
   },
   {
     "internalName": "DiziKorea",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziKorea.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
@@ -150,42 +143,28 @@
     "internalName": "Dizilla",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Dizilla.cs3",
-    "version": 12,
-    "cached": false
-  },
-  {
-    "internalName": "DiziMag",
-    "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMag.cs3",
-    "version": 4,
-    "cached": false
-  },
-  {
-    "internalName": "DiziMom",
-    "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMom.cs3",
-    "version": 14,
+    "version": 13,
     "cached": false
   },
   {
     "internalName": "DiziPal",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPal.cs3",
-    "version": 15,
+    "version": 16,
     "cached": false
   },
   {
     "internalName": "DiziPal2",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPal2.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
     "internalName": "DiziPalOrijinal",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziPalOrijinal.cs3",
-    "version": 18,
+    "version": 19,
     "cached": false
   },
   {
@@ -199,7 +178,7 @@
     "internalName": "DiziYou",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziYou.cs3",
-    "version": 11,
+    "version": 12,
     "cached": false
   },
   {
@@ -213,28 +192,28 @@
     "internalName": "DocumentaryArea",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DocumentaryArea.cs3",
-    "version": 3,
+    "version": 4,
     "cached": false
   },
   {
     "internalName": "DramaDizilerim",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DramaDizilerim.cs3",
-    "version": 5,
+    "version": 6,
     "cached": false
   },
   {
     "internalName": "FilmEkseni",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmEkseni.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
     "internalName": "FilmIzyon",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmIzyon.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
@@ -248,14 +227,14 @@
     "internalName": "FilmModu",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmModu.cs3",
-    "version": 8,
+    "version": 9,
     "cached": false
   },
   {
     "internalName": "FullHDFilmizlesene",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FullHDFilmizlesene.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
@@ -269,7 +248,7 @@
     "internalName": "HdFilmCehennemi2",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/HdFilmCehennemi2.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
@@ -290,7 +269,7 @@
     "internalName": "JetFilmizle",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/JetFilmizle.cs3",
-    "version": 4,
+    "version": 5,
     "cached": false
   },
   {
@@ -304,14 +283,14 @@
     "internalName": "KultFilmler",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/KultFilmler.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
     "internalName": "LoveFilm",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/LoveFilm.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
@@ -332,42 +311,42 @@
     "internalName": "MRC-Plus",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/MRC-Plus.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
     "internalName": "OpenAnime",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/OpenAnime.cs3",
-    "version": 15,
+    "version": 16,
     "cached": false
   },
   {
     "internalName": "RareFilmm",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RareFilmm.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
     "internalName": "RecTVBC",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/RecTVBC.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
     "internalName": "SelcukFlix",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SelcukFlix.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
     "internalName": "SetFilmIzle",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SetFilmIzle.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
@@ -388,14 +367,14 @@
     "internalName": "Sinefy",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Sinefy.cs3",
-    "version": 6,
+    "version": 7,
     "cached": false
   },
   {
     "internalName": "SinemaCX",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SinemaCX.cs3",
-    "version": 9,
+    "version": 10,
     "cached": false
   },
   {
@@ -458,7 +437,7 @@
     "internalName": "Watch2Movies",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/Watch2Movies.cs3",
-    "version": 4,
+    "version": 5,
     "cached": false
   },
   {
@@ -472,14 +451,14 @@
     "internalName": "YabanciDizi",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/YabanciDizi.cs3",
-    "version": 18,
+    "version": 19,
     "cached": false
   },
   {
     "internalName": "YesilCamTv",
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/YesilCamTv.cs3",
-    "version": 4,
+    "version": 5,
     "cached": false
   },
   {
@@ -494,6 +473,13 @@
     "source": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json",
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/IMDbSu.cs3",
     "version": 3,
+    "cached": false
+  },
+  {
+    "internalName": "DiziMom",
+    "source": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/main/repo.json",
+    "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/builds/DiziMom.cs3",
+    "version": 29,
     "cached": false
   },
   {
@@ -662,6 +648,20 @@
     "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
     "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/4KFilmIzlesene.cs3",
     "version": 6,
+    "cached": false
+  },
+  {
+    "internalName": "DiziGom",
+    "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/DiziGom.cs3",
+    "version": 9,
+    "cached": false
+  },
+  {
+    "internalName": "DiziMag",
+    "source": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json",
+    "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/DiziMag.cs3",
+    "version": 17,
     "cached": false
   },
   {
@@ -991,6 +991,13 @@
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
     "version": 37,
+    "cached": false
+  },
+  {
+    "internalName": "AniDream",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniDream.cs3",
+    "version": 1,
     "cached": false
   },
   {
@@ -1389,7 +1396,7 @@
     "internalName": "MovieBoxProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
-    "version": 54,
+    "version": 55,
     "cached": false
   },
   {
@@ -1536,7 +1543,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 781,
+    "version": 783,
     "cached": false
   },
   {
@@ -1557,7 +1564,7 @@
     "internalName": "SubMaster",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SubMaster.cs3",
-    "version": 19,
+    "version": 21,
     "cached": false
   },
   {
@@ -3580,7 +3587,7 @@
     "internalName": "AniChan",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniChan.cs3",
-    "version": 21,
+    "version": 23,
     "cached": false
   },
   {
@@ -3720,7 +3727,7 @@
     "internalName": "Multimovies",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Multimovies.cs3",
-    "version": 18,
+    "version": 19,
     "cached": false
   },
   {
@@ -3762,14 +3769,14 @@
     "internalName": "RaghavAnime",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
-    "version": 110,
+    "version": 113,
     "cached": false
   },
   {
     "internalName": "RaghavAnimeKitsu",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
-    "version": 61,
+    "version": 64,
     "cached": false
   },
   {
@@ -3804,7 +3811,7 @@
     "internalName": "Xanime",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Xanime.cs3",
-    "version": 8,
+    "version": 10,
     "cached": false
   },
   {
