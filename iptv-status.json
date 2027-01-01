@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-31T18:57:47.758591+00:00",
+  "checkedAt": "2027-01-01T01:20:39.476587+00:00",
   "source": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u",
   "channels": 47,
   "mode": "live_manifests",
-  "accessibleManifests": 44,
+  "accessibleManifests": 45,
   "playbackTested": false,
   "note": "Separate live-TV playlist; not a conversion of movie/series plugins. HTTP/HLS checks do not prove playback; region restrictions may affect checks.",
   "checks": [
@@ -372,8 +372,8 @@
       "name": "TRT Cocuk (1440p)",
       "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
       "group": "Çocuk",
-      "manifestAccessible": false,
-      "error": "HTTP Error 403: Forbidden"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "TRTDiyanetCocuk.tr@SD",
