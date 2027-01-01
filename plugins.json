@@ -4107,6 +4107,28 @@
     "name": "CineDozeProvider"
   },
   {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
+    "status": 1,
+    "version": 48,
+    "name": "Cinefreak",
+    "internalName": "Cinefreak",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Bangla/Hindi Movies/Series",
+    "fileSize": 463201,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "bn",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/cinefreak.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d0c5e966918f8533906072efa9e4144aaad9c30cc57b34e874b06df105d835cf"
+  },
+  {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CineHdPlusProvider.cs3",
     "status": 1,
     "version": 6,
@@ -10155,14 +10177,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
     "status": 1,
-    "version": 72,
+    "version": 77,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 770976,
+    "fileSize": 810078,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -10171,7 +10193,7 @@
     ],
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
     "apiVersion": 1,
-    "fileHash": "sha256-8a3ed748e8a5ed94328a851cd1bbf75a4ac7ec8f7bcf2e499e22a348edad80e1"
+    "fileHash": "sha256-43f7badb4bc0451e26ecab3ac7e08203ad6459edb6c8d37bbac7656fa8b8e281"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/KacakSpor.cs3?v=7932cf040989",
@@ -13739,14 +13761,14 @@
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/OttSource.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "OttSource",
     "internalName": "OttSource",
     "authors": [
       "Faisal"
     ],
     "description": "OttSource Plugin Contains - Netflix Hindi, Amazon Prime Video, Disney+,  Jio Hotstar Contents in Multiple Languages",
-    "fileSize": 126316,
+    "fileSize": 131572,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -13755,7 +13777,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/2504929.png",
     "apiVersion": 1,
-    "fileHash": "sha256-4cd96c86817f69649365b4ecce3d9f7b656eb21dd1a528146c5518484955f0c4"
+    "fileHash": "sha256-81a19a409f7a4d0e7a2b2c2e1d2411c35009dbabd6c4163a87112492420db1f2"
   },
   {
     "fileHash": "sha256-c0648886d5569ca8cee828208f6234e90fac200549e88a0b31b771b2fc5f482e",
