@@ -1543,7 +1543,7 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 785,
+    "version": 786,
     "cached": false
   },
   {
@@ -2964,7 +2964,7 @@
     "internalName": "Otakudesu",
     "source": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/repo.json",
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Otakudesu.cs3",
-    "version": 22,
+    "version": 23,
     "cached": false
   },
   {
