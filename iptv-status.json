@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2027-01-01T18:58:48.201200+00:00",
+  "checkedAt": "2027-01-02T01:11:27.851305+00:00",
   "source": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u",
   "channels": 47,
   "mode": "live_manifests",
-  "accessibleManifests": 41,
+  "accessibleManifests": 45,
   "playbackTested": false,
   "note": "Separate live-TV playlist; not a conversion of movie/series plugins. HTTP/HLS checks do not prove playback; region restrictions may affect checks.",
   "checks": [
@@ -60,8 +60,8 @@
       "name": "ATV (1080p)",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
       "group": "Genel",
-      "manifestAccessible": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "BeyazTV.tr@SD",
@@ -356,24 +356,24 @@
       "name": "Minika Cocuk (720p)",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
       "group": "Çocuk",
-      "manifestAccessible": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "MinikaGo.tr@SD",
       "name": "Minika Go (720p)",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
       "group": "Çocuk",
-      "manifestAccessible": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "TRTCocuk.tr@SD",
       "name": "TRT Cocuk (1440p)",
       "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
       "group": "Çocuk",
-      "manifestAccessible": false,
-      "error": "HTTP Error 403: Forbidden"
+      "manifestAccessible": true,
+      "httpStatus": 200
     },
     {
       "id": "TRTDiyanetCocuk.tr@SD",
