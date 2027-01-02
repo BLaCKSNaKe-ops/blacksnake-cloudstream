@@ -980,17 +980,10 @@
     "cached": false
   },
   {
-    "internalName": "AllMovieLandProvider",
-    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
-    "version": 31,
-    "cached": false
-  },
-  {
     "internalName": "Anichi",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
-    "version": 37,
+    "version": 38,
     "cached": false
   },
   {
@@ -1039,21 +1032,21 @@
     "internalName": "AnimeDekhoProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
-    "version": 82,
+    "version": 83,
     "cached": false
   },
   {
     "internalName": "Animedubhindi",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
-    "version": 20,
+    "version": 21,
     "cached": false
   },
   {
     "internalName": "Animekhor",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
-    "version": 18,
+    "version": 20,
     "cached": false
   },
   {
@@ -1074,7 +1067,7 @@
     "internalName": "Animesalt",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animesalt.cs3",
-    "version": 19,
+    "version": 20,
     "cached": false
   },
   {
@@ -1082,13 +1075,6 @@
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
     "version": 7,
-    "cached": false
-  },
-  {
-    "internalName": "Animexin",
-    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",
-    "version": 31,
     "cached": false
   },
   {
@@ -1109,14 +1095,14 @@
     "internalName": "AniVortex",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniVortex.cs3",
-    "version": 23,
+    "version": 24,
     "cached": false
   },
   {
     "internalName": "Aniworld",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Aniworld.cs3",
-    "version": 31,
+    "version": 32,
     "cached": false
   },
   {
@@ -1137,14 +1123,14 @@
     "internalName": "BapPhim",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BapPhim.cs3",
-    "version": 4,
+    "version": 5,
     "cached": false
   },
   {
     "internalName": "BlogDePelis",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BlogDePelis.cs3",
-    "version": 1,
+    "version": 2,
     "cached": false
   },
   {
@@ -1158,14 +1144,7 @@
     "internalName": "Chikianimation",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Chikianimation.cs3",
-    "version": 7,
-    "cached": false
-  },
-  {
-    "internalName": "Cinefreak",
-    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
-    "version": 48,
+    "version": 8,
     "cached": false
   },
   {
@@ -1179,7 +1158,7 @@
     "internalName": "Coflix",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Coflix.cs3",
-    "version": 25,
+    "version": 26,
     "cached": false
   },
   {
@@ -1190,17 +1169,10 @@
     "cached": false
   },
   {
-    "internalName": "Donghuastream",
-    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Donghuastream.cs3",
-    "version": 25,
-    "cached": false
-  },
-  {
     "internalName": "DoraBash",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DoraBash.cs3",
-    "version": 25,
+    "version": 26,
     "cached": false
   },
   {
@@ -1228,14 +1200,14 @@
     "internalName": "Fivemovierulz",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fivemovierulz.cs3",
-    "version": 20,
+    "version": 22,
     "cached": false
   },
   {
     "internalName": "FourKHDHub",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
-    "version": 54,
+    "version": 55,
     "cached": false
   },
   {
@@ -1243,13 +1215,6 @@
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/GoldenAudiobooks.cs3",
     "version": 2,
-    "cached": false
-  },
-  {
-    "internalName": "Goojara",
-    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Goojara.cs3",
-    "version": 9,
     "cached": false
   },
   {
@@ -1263,14 +1228,14 @@
     "internalName": "HDhub4u",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
-    "version": 70,
+    "version": 72,
     "cached": false
   },
   {
     "internalName": "Hdmovie2",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hdmovie2.cs3",
-    "version": 13,
+    "version": 15,
     "cached": false
   },
   {
@@ -1284,14 +1249,14 @@
     "internalName": "Hindmoviez",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hindmoviez.cs3",
-    "version": 26,
+    "version": 28,
     "cached": false
   },
   {
     "internalName": "IdlixProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IdlixProvider.cs3",
-    "version": 31,
+    "version": 32,
     "cached": false
   },
   {
@@ -1299,13 +1264,6 @@
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IPTVPlayer.cs3",
     "version": 11,
-    "cached": false
-  },
-  {
-    "internalName": "IStreamFlare",
-    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
-    "version": 14,
     "cached": false
   },
   {
@@ -1333,14 +1291,7 @@
     "internalName": "Kimera",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3",
-    "version": 6,
-    "cached": false
-  },
-  {
-    "internalName": "KisskhProvider",
-    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
-    "version": 32,
+    "version": 7,
     "cached": false
   },
   {
@@ -1354,7 +1305,7 @@
     "internalName": "LayarKacaProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/LayarKacaProvider.cs3",
-    "version": 11,
+    "version": 12,
     "cached": false
   },
   {
@@ -1368,7 +1319,7 @@
     "internalName": "Megakino",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Megakino.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
@@ -1382,7 +1333,7 @@
     "internalName": "Motchill",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Motchill.cs3",
-    "version": 3,
+    "version": 4,
     "cached": false
   },
   {
@@ -1396,21 +1347,21 @@
     "internalName": "MovieBoxProvider",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
-    "version": 56,
+    "version": 58,
     "cached": false
   },
   {
     "internalName": "MovieNestBD",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieNestBD.cs3",
-    "version": 8,
+    "version": 10,
     "cached": false
   },
   {
     "internalName": "Movies4u",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Movies4u.cs3",
-    "version": 33,
+    "version": 35,
     "cached": false
   },
   {
@@ -1445,14 +1396,14 @@
     "internalName": "OnePace",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OnePace.cs3",
-    "version": 26,
+    "version": 27,
     "cached": false
   },
   {
-    "internalName": "OneTouchTV",
+    "internalName": "PelisForte",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3",
-    "version": 11,
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PelisForte.cs3",
+    "version": 1,
     "cached": false
   },
   {
@@ -1480,14 +1431,14 @@
     "internalName": "Piratexplay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Piratexplay.cs3",
-    "version": 7,
+    "version": 8,
     "cached": false
   },
   {
     "internalName": "Pmsm",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pmsm.cs3",
-    "version": 11,
+    "version": 12,
     "cached": false
   },
   {
@@ -1522,14 +1473,14 @@
     "internalName": "RoPhim",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RoPhim.cs3",
-    "version": 1,
+    "version": 2,
     "cached": false
   },
   {
     "internalName": "ShowBox",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
-    "version": 32,
+    "version": 33,
     "cached": false
   },
   {
@@ -1543,21 +1494,21 @@
     "internalName": "StreamPlay",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-    "version": 786,
+    "version": 789,
     "cached": false
   },
   {
     "internalName": "StremioAddon",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
-    "version": 24,
+    "version": 25,
     "cached": false
   },
   {
     "internalName": "StremioX",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioX.cs3",
-    "version": 33,
+    "version": 34,
     "cached": false
   },
   {
@@ -1571,28 +1522,28 @@
     "internalName": "SuperStream",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
-    "version": 62,
+    "version": 63,
     "cached": false
   },
   {
     "internalName": "TamilMV",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
-    "version": 9,
+    "version": 11,
     "cached": false
   },
   {
     "internalName": "ToonHub",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3",
-    "version": 15,
+    "version": 16,
     "cached": false
   },
   {
     "internalName": "Toonstream",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Toonstream.cs3",
-    "version": 16,
+    "version": 17,
     "cached": false
   },
   {
@@ -1600,6 +1551,13 @@
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
     "version": 7,
+    "cached": false
+  },
+  {
+    "internalName": "ToonWorldForAll",
+    "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonWorldForAll.cs3",
+    "version": 3,
     "cached": false
   },
   {
@@ -1620,7 +1578,7 @@
     "internalName": "TorraStream",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
-    "version": 107,
+    "version": 108,
     "cached": false
   },
   {
@@ -1655,7 +1613,7 @@
     "internalName": "XDMovies",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
-    "version": 45,
+    "version": 46,
     "cached": false
   },
   {
@@ -1683,7 +1641,7 @@
     "internalName": "Zinkmovies",
     "source": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Zinkmovies.cs3",
-    "version": 31,
+    "version": 33,
     "cached": false
   },
   {
@@ -3692,7 +3650,7 @@
     "internalName": "JustPlay",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
-    "version": 77,
+    "version": 79,
     "cached": false
   },
   {
@@ -3769,14 +3727,14 @@
     "internalName": "RaghavAnime",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
-    "version": 113,
+    "version": 115,
     "cached": false
   },
   {
     "internalName": "RaghavAnimeKitsu",
     "source": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json",
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
-    "version": 64,
+    "version": 66,
     "cached": false
   },
   {
@@ -4389,13 +4347,6 @@
     "cached": false
   },
   {
-    "internalName": "ToonWorldForAll",
-    "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ToonWorldForAll.cs3",
-    "version": 2,
-    "cached": false
-  },
-  {
     "internalName": "WatchDrama",
     "source": "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json",
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/WatchDrama.cs3",
@@ -4420,7 +4371,7 @@
     "internalName": "Eclipsia",
     "source": "https://cs.eclipsia.dpdns.org/repo.json",
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
-    "version": 30,
+    "version": 31,
     "cached": false
   },
   {
