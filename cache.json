@@ -1,6 +1,6 @@
 {
   "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=animeav1.com",
@@ -1473,7 +1473,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Ripplay/cloudstream-repo/builds/DDizi.cs3",
@@ -1758,7 +1758,7 @@
     ]
   },
   "https://raw.githubusercontent.com/maarrem/cs-Kekik/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://anm.cx/favicon.ico",
@@ -2589,7 +2589,7 @@
     ]
   },
   "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.4kfilmizlesene.org&sz=%size%",
@@ -3597,7 +3597,7 @@
     ]
   },
   "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.dailymotion.com&sz=%size%",
@@ -3717,7 +3717,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Gian-Fr/ItalianProvider/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=altadefinizione.vodka&sz=%size%",
@@ -3763,7 +3763,7 @@
     ]
   },
   "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://animeon.club/assets/images/short-logo.png",
@@ -4235,7 +4235,7 @@
     ]
   },
   "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CS.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/Bollyflix.cs3",
@@ -4358,7 +4358,7 @@
     ]
   },
   "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
@@ -6633,7 +6633,7 @@
     ]
   },
   "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/AK47SportsProvider/logo.png",
@@ -7659,7 +7659,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/builds/InternetArchiveProvider.cs3",
@@ -7686,7 +7686,7 @@
     ]
   },
   "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/9kMovies.cs3",
@@ -7971,7 +7971,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/3isk.cs3",
@@ -8836,14 +8836,14 @@
       {
         "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Vodu.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "Vodu",
         "internalName": "Vodu",
         "authors": [
           "Abodabodd"
         ],
         "description": "تاكد من انك تفتحه في العراق 🇮🇶 وعلى شبكة مدعومة",
-        "fileSize": 27324,
+        "fileSize": 28236,
         "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
         "language": "ar",
         "tvTypes": [
@@ -8852,7 +8852,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Vodu/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-fd2875dd35ab465d3c48e05b950d7b85a0051b869a67755242ac058634d12b3b"
+        "fileHash": "sha256-741fcc70beced2287fb2e82ec4e7f5a35817773367621e61a566760759f7184a"
       },
       {
         "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Wecima.cs3",
@@ -8878,14 +8878,14 @@
       {
         "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Witanime.cs3",
         "status": 1,
-        "version": 4,
+        "version": 5,
         "name": "Witanime",
         "internalName": "Witanime",
         "authors": [
           "Abodabodd"
         ],
         "description": "",
-        "fileSize": 96200,
+        "fileSize": 97991,
         "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
         "language": "ar",
         "tvTypes": [
@@ -8894,7 +8894,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7AH2oC7LwumXRpHM8_WLpIFvDIfmS67jkjlhsCKpPaZdqcneigzUQX4g&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-eff5c5c9b9fabbbd3935ef4238393ec4619ae1b21d206dd6350cb3faefe43be0"
+        "fileHash": "sha256-b227dc826054f0eeedfe375226eb2c90c899e7faefe46dd54040ffc3618159a4"
       },
       {
         "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Yacintv.cs3",
@@ -8949,7 +8949,7 @@
     ]
   },
   "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/refs/heads/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/AnimeUnity.cs3",
@@ -9242,7 +9242,7 @@
     ]
   },
   "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/AnimeUnion.cs3",
@@ -9708,7 +9708,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://ardmediathek.de&sz=%size%",
@@ -10238,7 +10238,7 @@
     ]
   },
   "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Anichin.cs3",
@@ -10831,7 +10831,7 @@
     ]
   },
   "https://raw.githubusercontent.com/saimuelbr/saimuelrepo/refs/heads/main/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://cdn.bcdn.zip/wp-content/uploads/2017/04/nc-header-responsive.png",
@@ -11055,7 +11055,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/AnimeAV.cs3",
@@ -11764,7 +11764,7 @@
     ]
   },
   "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AllCalidadProvider.cs3",
@@ -12602,7 +12602,7 @@
     ]
   },
   "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/rockhero1234/cinephile/refs/heads/master/BingedReview/icon.png",
@@ -12710,7 +12710,7 @@
     ]
   },
   "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://www.arabic-toons.com/images/logo.png",
@@ -12983,7 +12983,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Reflex755/ReflexRepo/refs/heads/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=divicast.study&sz=64",
@@ -13037,7 +13037,7 @@
     ]
   },
   "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniChan.cs3",
@@ -13049,7 +13049,7 @@
           "raghav"
         ],
         "description": "Watch Anime in HD with Sub, Dub and Hardsub",
-        "fileSize": 83995,
+        "fileSize": 83808,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13058,7 +13058,7 @@
         ],
         "iconUrl": "https://play-lh.googleusercontent.com/YxgDK6JP2h08FlpZs__vP2otL3HKp3IXfvb9jVUt0HgWy1V9xcWbIdkH8_o9Z6QQYnRVYPatjcPTcOIpeWtI",
         "apiVersion": 1,
-        "fileHash": "sha256-9b10be9bb549bb4376e8f2c072ae745125cbd528a7fd74de0d419672ce87090f"
+        "fileHash": "sha256-26203c5d57829c17f8610370659c2e81d10e8018d4e31fb1f0ce4bf1cc8e42ad"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Anidap.cs3",
@@ -13070,7 +13070,7 @@
           "raghav"
         ],
         "description": "Anime with Sub, Dub from Anidap",
-        "fileSize": 86134,
+        "fileSize": 85951,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13080,7 +13080,7 @@
         ],
         "iconUrl": "https://anidap.lol/logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-7940038919f6f835288644928bad8e2b4fb8e7b849ff524f84f3ddbdd093eec4"
+        "fileHash": "sha256-8ce607bfdb38fa2257c67e5fc1b2195f84085fd1be740d3eaf3df77c60cfefed"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniHosts.cs3",
@@ -13092,7 +13092,7 @@
           "KSHITIJ8473"
         ],
         "description": "Anime with multi audio (hindi,english,sub,kannada,telugu,tamil)",
-        "fileSize": 87645,
+        "fileSize": 87478,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13102,7 +13102,7 @@
         ],
         "iconUrl": "https://anihosts.xyz/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-cf7629e022aae7b7a19f8ae1ceae9b4139fff9963e56de865a6b341ce98d94ea"
+        "fileHash": "sha256-5791a711c0aad2827553340158dceef0823920d13d719004918000be0ba21f68"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniKotoAnime.cs3",
@@ -13114,7 +13114,7 @@
           "KSHITIJ8473"
         ],
         "description": "AniKoto Anime - Watch Anime Sub & Dub in HD",
-        "fileSize": 65642,
+        "fileSize": 65424,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13124,7 +13124,7 @@
         ],
         "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-5d94237c9b0a2f2e066b7689e42df2002ff06d50333cb68379de1e4ccd376ebc"
+        "fileHash": "sha256-945ea1b67def5397d34f5bc6d7d4b14d174e6e8c73ffd6eb89535b9b4129ffa7"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniLight.cs3",
@@ -13136,7 +13136,7 @@
           "KSHITIJ8473"
         ],
         "description": "Anime with Sub & Dub",
-        "fileSize": 81241,
+        "fileSize": 81048,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13146,7 +13146,7 @@
         ],
         "iconUrl": "https://anilight.live/web-app-manifest-192x192.png",
         "apiVersion": 1,
-        "fileHash": "sha256-3728671a5abb0ad9a3608fc28571af8ec5daa838b5b4e50606dccb1e5b2acf6a"
+        "fileHash": "sha256-bb3f191b478ee929e1d09917c9517175619fcad17bf27cfbd8643639998fb884"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeInWeb.cs3",
@@ -13158,7 +13158,7 @@
           "raghav"
         ],
         "description": "Anime sub indo from AnimeInWeb with multiple qualities",
-        "fileSize": 126408,
+        "fileSize": 126231,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "id",
         "tvTypes": [
@@ -13169,7 +13169,7 @@
         ],
         "iconUrl": "https://animeinweb.com/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-7f2539285b6bfb234fd139ad6d1b8186ed952487208fc28b3a5f57c81189ee13"
+        "fileHash": "sha256-3f912a23f50dd2268275f41ef0c770610175e04b3b38bbc081ded24828f98342"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeStream.cs3",
@@ -13181,7 +13181,7 @@
           "KSHITIJ8473"
         ],
         "description": "anime with sub and dub and also multi audio and Donghua",
-        "fileSize": 67882,
+        "fileSize": 67716,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13190,7 +13190,7 @@
         ],
         "iconUrl": "https://anime.uniquestream.net/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-575f84a44e3ddb88eb6987890b5bce4b8485807a86681ea523f6ac8d6b477710"
+        "fileHash": "sha256-67ac6924e595f65511a0e9803452e84577ed6fb9544f7a58d4fb85100be11bd2"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeTH.cs3",
@@ -13202,7 +13202,7 @@
           "raghav"
         ],
         "description": "anime with Thai dub and sub",
-        "fileSize": 62417,
+        "fileSize": 62215,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "th",
         "tvTypes": [
@@ -13211,7 +13211,7 @@
         ],
         "iconUrl": "https://anime-th.com/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-30cd899451a0bdac43e2a0f040afffbdf937a40dd7a26c9e18f17f829a34ca98"
+        "fileHash": "sha256-7dc4ba26a60fef19ead67123c9e4ed5f9f2be34d8647ce6d69b33778336d7f17"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AnimeWorldIndia.cs3",
@@ -13223,7 +13223,7 @@
           "raghav"
         ],
         "description": "Anime World India - Hindi, Tamil, Telugu Anime & Cartoons with multi-audio",
-        "fileSize": 70837,
+        "fileSize": 70624,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "hi",
         "tvTypes": [
@@ -13233,7 +13233,7 @@
         ],
         "iconUrl": "https://watchanimeworld.top/wp-content/uploads/AW_Smiley.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0bb3af848c47dc8e94c32428286d9a86ec94cb9e98e4dea5f37be44b9adbef4b"
+        "fileHash": "sha256-0026d5d454e43c9c5fa67896a6a0da0922747c3d0686a2d8a22a6b34503eff7c"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniPM.cs3",
@@ -13245,7 +13245,7 @@
           "raghav"
         ],
         "description": "Anime with Sub & Dub and multi audio",
-        "fileSize": 91864,
+        "fileSize": 91629,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13255,7 +13255,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=ani.pm&sz=64",
         "apiVersion": 1,
-        "fileHash": "sha256-9f7a1210b933e8f957c0dc4e4ca416505861a65b5483e3327d584fd567938216"
+        "fileHash": "sha256-ab5e99a69db856deb51e5e3c9e5c5f5be66a94b5d43f87113f6a1e75e821dc04"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniSuge.cs3",
@@ -13267,7 +13267,7 @@
           "raghav"
         ],
         "description": "Anime from AniSuge with Sub and Dub",
-        "fileSize": 79346,
+        "fileSize": 79119,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13277,7 +13277,7 @@
         ],
         "iconUrl": "https://animesuge.at/storage/media/2026/08/logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-1434a47a2fdd8c2e5e7ff67a3adcf215a7eae006a6ffa189d6ec0f72084bb388"
+        "fileHash": "sha256-a207d38effbb5e0e41f83152d59e7d91d1d654eeab852b2f55c69a26cffaa87d"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniWaves.cs3",
@@ -13289,7 +13289,7 @@
           "raghav"
         ],
         "description": "mostly 720p sub and dub anime",
-        "fileSize": 71213,
+        "fileSize": 71000,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13299,7 +13299,7 @@
         ],
         "iconUrl": "https://play-lh.googleusercontent.com/F3jWPSrcSNIACoBThPkbgzWu0ejHPmlCNUTNnfOkDfTTzW027WhzhfmWaT18bYwTT9vM-gGs7bRuU8z6rqqudA",
         "apiVersion": 1,
-        "fileHash": "sha256-f3a6bbcefa9ca593330624e267978080eb12138735b67b4c5bf3e1185ddcd18c"
+        "fileHash": "sha256-4d4d95093840ed06280ce89fd8fe01f6c98760de898d60252fc985867decc0d8"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Anv.cs3",
@@ -13311,7 +13311,7 @@
           "KSHITIJ8473"
         ],
         "description": "Anime sub and dub",
-        "fileSize": 69835,
+        "fileSize": 69665,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13321,7 +13321,7 @@
         ],
         "iconUrl": "https://anv.to/brand/icon-512.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0916fe07bac8fcd896be28f5250dc62e4356513c9ed4617b85f53d02570c8f1f"
+        "fileHash": "sha256-172bdbc9e54c6bd329af682774ebde6b6d721f9fd02708d79523becc9485caf6"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Cno.cs3",
@@ -13333,7 +13333,7 @@
           "KSHITIJ8473"
         ],
         "description": "Cno - Movies and TV shows with stream and download support",
-        "fileSize": 78049,
+        "fileSize": 77849,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13344,7 +13344,7 @@
         ],
         "iconUrl": "https://cno.to/icons/icon-512.png",
         "apiVersion": 1,
-        "fileHash": "sha256-04bfc2b027c0b5e35a509ca381c154314db9ae64ce6f1e32094050b9fee285c1"
+        "fileHash": "sha256-6fe0d8f52cf52a7f6ab61a5f53afb3a56664459d75400442c2c829705e75e9c7"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/DamiTVProvider.cs3",
@@ -13356,7 +13356,7 @@
           "KSHITIJ8473"
         ],
         "description": "Live sports in HD: football, NBA, NFL, UFC, cricket and  live sports channels",
-        "fileSize": 73689,
+        "fileSize": 73494,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13364,7 +13364,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAvvc01IqbjrBZ-AhXwvyrIblnaJBA04IUNKmJNRbqEh46fWVItaGuoRsj&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-6a957b713806f40e32dea9cbd28c2923c980f81f3eeb2d71d29f5963d22135fa"
+        "fileHash": "sha256-7d23579d5c0509e454d8009e9c68e35c556e3dcbc8eeca298a892b16c0862402"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/EliteStreams.cs3",
@@ -13376,7 +13376,7 @@
           "KSHITIJ8473"
         ],
         "description": "Live sports and TV channels from JioTV+, Jio Hotstar, Sony LIV and FanCode",
-        "fileSize": 63710,
+        "fileSize": 63549,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "hi",
         "tvTypes": [
@@ -13384,7 +13384,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvjVrQOYj-sTUXwbXmmIso7vR3mqtH_sxhXF69vtY5FXAK4M4iCaeLoatA&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-4a251f7816511095a749f56780a43644cde5740e37d36c451284faf78ed18e65"
+        "fileHash": "sha256-908058ceca9ddd05214603a8da337e11015435a60052daeafde4828f74052d22"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/GoTaku.cs3",
@@ -13396,7 +13396,7 @@
           "KSHITIJ8473"
         ],
         "description": "Hardsub and dub from Gotaku",
-        "fileSize": 78611,
+        "fileSize": 78414,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13406,7 +13406,7 @@
         ],
         "iconUrl": "https://gotaku.to/images/icons/logo-white.png?v21",
         "apiVersion": 1,
-        "fileHash": "sha256-d584516e130cc77bc1d765586d894d1d216df78e271bdb988b14c4c6ea324e34"
+        "fileHash": "sha256-4a25e59b9beb0d3ed384555cbfb44a40e4c4235667b961efe311b1f97c93dda6"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/HDHub4u.cs3",
@@ -13418,7 +13418,7 @@
           "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 94113,
+        "fileSize": 93955,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "hi",
         "tvTypes": [
@@ -13427,7 +13427,7 @@
         ],
         "iconUrl": "https://new19.hdhub4u.cl/wp-content/uploads/2021/05/cropped-cropped-1-1-1-2-1-192x192.png",
         "apiVersion": 1,
-        "fileHash": "sha256-cb8d37c3bc55671f98d330cd936cd10d4301c9c99133bbbbe8a53012a3e9f17f"
+        "fileHash": "sha256-306ecd24fff01f30220dbf72953e2eb6687a47659830bfebcc8c543657c14a23"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/HiCine.cs3",
@@ -13439,7 +13439,7 @@
           "KSHITIJ8473"
         ],
         "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
-        "fileSize": 63690,
+        "fileSize": 63509,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "hi",
         "tvTypes": [
@@ -13450,7 +13450,7 @@
         ],
         "iconUrl": "https://png.pngtree.com/element_our/png/20181227/movie-icon-which-is-designed-for-all-application-purpose-new-png_287896.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-5295ed9b53b117fceff6beba5da7f862d9c960c54c4c004d280285fd1e5cc3f6"
+        "fileHash": "sha256-67b42f3a3307eb874b0adeac48060b38a1062ff8f562213d6c342297cdbcaa58"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/JustPlay.cs3",
@@ -13462,7 +13462,7 @@
           "KSHITIJ8473"
         ],
         "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-        "fileSize": 810078,
+        "fileSize": 809778,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13471,7 +13471,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-43f7badb4bc0451e26ecab3ac7e08203ad6459edb6c8d37bbac7656fa8b8e281"
+        "fileHash": "sha256-50498ee779bb7d6aa85955a7ea9afd05f1b28a93d3a0b978202d18abd65ba512"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
@@ -13483,7 +13483,7 @@
           "KSHITIJ8473"
         ],
         "description": "KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc",
-        "fileSize": 92709,
+        "fileSize": 92586,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13493,7 +13493,7 @@
         ],
         "iconUrl": "https://kdesa.stream/android-chrome-192x192.png?v=6",
         "apiVersion": 1,
-        "fileHash": "sha256-ac9b88aed01f8a3c29c69cf0672f87626f6baf85bfb32054d511f952aadd493d"
+        "fileHash": "sha256-b7775a3c460c83b0464c6d7fd7ca516443040463564349c48439809fb3b77fcc"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LiveTGTV + M3U PLAYER.cs3",
@@ -13505,7 +13505,7 @@
           "KSHITIJ8473"
         ],
         "description": "Indian TV channels and custom m3u playlists player",
-        "fileSize": 64123,
+        "fileSize": 63941,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "hi",
         "tvTypes": [
@@ -13513,7 +13513,7 @@
         ],
         "iconUrl": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png",
         "apiVersion": 1,
-        "fileHash": "sha256-73694b35fb1edf72308f9a9ccee58e84fe1aea41f43df8b1b3db0a6ed7ec4bc9"
+        "fileHash": "sha256-93a4c7d8599e0562630742d603c17d8210419cf3d22934884588eb541a523fc5"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/LIVETVProvider.cs3",
@@ -13525,7 +13525,7 @@
           "raghav,cnc"
         ],
         "description": "Watch LIVE TV channels & sports via LIVE TV",
-        "fileSize": 107397,
+        "fileSize": 107176,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13533,7 +13533,7 @@
         ],
         "iconUrl": "https://png.pngtree.com/png-vector/20191026/ourmid/pngtree-live-icon-design-template-vector-isolated-illustration-png-image_1874482.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-af26a89df3b28c688bda9fa469b8c95ae5d0f430c8dea623b4cd46ebb15cffd9"
+        "fileHash": "sha256-159519be6efe787c342ad29b3fe0e6ddd830b78b44348bc50ec6a2d291803503"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Movy.cs3",
@@ -13545,7 +13545,7 @@
           "KSHITIJ8473"
         ],
         "description": "Movy - Movies and TV shows with multi-language audio (English, German, French, Hindi, Spanish, Tamil and more)",
-        "fileSize": 78460,
+        "fileSize": 78226,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13556,7 +13556,7 @@
         ],
         "iconUrl": "https://www.racz.to/apple-touch-icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-6b7ee9dfd44ba2c24c0428cae8b3d802416d9856d1ed73184e57734e16eba350"
+        "fileHash": "sha256-503a599461ca0e71010bef3936be287aa16bb02c153f9668faa752dc25917fc4"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Multimovies.cs3",
@@ -13568,7 +13568,7 @@
           "raghav,phisher,csksy"
         ],
         "description": "Multimovies - Movies, TV Shows & Anime",
-        "fileSize": 163618,
+        "fileSize": 163398,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13578,7 +13578,7 @@
         ],
         "iconUrl": "https://m1.multimovies.living/assets/img/brand/logo-20261218-043311-0e38c2.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-e8509af6655ed258e2bcaf1307a1bc4490231d67b6ada72e43428eb3d58230dc"
+        "fileHash": "sha256-187e5cdb894361a981973d2c9cc5c4f6154854a7c7842d2cdcdfce18d3aaa6c7"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Nepu.cs3",
@@ -13590,7 +13590,7 @@
           "KSHITIJ8473"
         ],
         "description": "Movies, shows, cartoons and anime in HD",
-        "fileSize": 88159,
+        "fileSize": 87964,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13602,7 +13602,7 @@
         ],
         "iconUrl": "https://play-lh.googleusercontent.com/RVADHx9LB0v5T0icvbhDrnVN32jrNMGG6MpDKWnHK6uPIQESx0yIIbQNQBCj_GcX42HqnQ6Bf1sfkTKDMSrnQQ=w240-h480-rw",
         "apiVersion": 1,
-        "fileHash": "sha256-4cddacd70d9d798e7c3199e101258be162f391981159a58b3ff55076841dc800"
+        "fileHash": "sha256-3ff4b7eccf3ef7dc8b27de8d1ef6cbd5e71f5a5267a612adfcc91118c6ed8e3b"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
@@ -13614,7 +13614,7 @@
           "raghav"
         ],
         "description": "NetNaija - Watch Movies, TV Series, Anime, bollywood, Korean & Hollywood. HD streaming with multi-language.",
-        "fileSize": 114204,
+        "fileSize": 114034,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13626,7 +13626,7 @@
         ],
         "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-9a71d4e7f2f4f83b1de43a1c21a4bba4f459259c3f7e9b8891fe2566abb20058"
+        "fileHash": "sha256-3789ff1bcfaf8646992f6819e33bd53e7dc19046576bec22b965f72ce1588506"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija-box.cs3",
@@ -13638,7 +13638,7 @@
           "raghav"
         ],
         "description": "NetNaija-box - Multi Language Movies, Series and Live Sports. HD streaming with multiple dubs and subtitles.",
-        "fileSize": 159734,
+        "fileSize": 159561,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13648,7 +13648,7 @@
         ],
         "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-702445d38e95922c41a7606abdd80d4809aa2ac9b79e851889fd2fbc58e511be"
+        "fileHash": "sha256-3aa36178e4ee8cd1fcbe78aaced46ad4a9927bc273ccdb001504976ed6c899bc"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NineAnime.cs3",
@@ -13660,7 +13660,7 @@
           "raghav"
         ],
         "description": "anime from 9anime clone with sub and dub",
-        "fileSize": 57034,
+        "fileSize": 56851,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13670,7 +13670,7 @@
         ],
         "iconUrl": "https://cachedimages.podchaser.com/256x256/aHR0cHM6Ly9pLmF1ZGlvbWFjay5jb20vOWFuaW1lcy8zODE4MDE3MGZmLndlYnA%2FbWluPXRydWUmaGVpZ2h0PTE0MDAmd2lkdGg9MTQwMA%3D%3D/aHR0cHM6Ly93d3cucG9kY2hhc2VyLmNvbS9pbWFnZXMvbWlzc2luZy1pbWFnZS5wbmc%3D",
         "apiVersion": 1,
-        "fileHash": "sha256-d96402a548217e22a05f8ee79da495dc1ef5bac062d49a58b3962e8e88167f04"
+        "fileHash": "sha256-940d7df50e89d304f58502ed20b8e8798f657dcb58efe7ad9a67f58b5750b5c8"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Play4u.cs3",
@@ -13682,7 +13682,7 @@
           "KSHITIJ8473"
         ],
         "description": "Play4u - Movies and series with multi-language audio and quality options",
-        "fileSize": 76417,
+        "fileSize": 76185,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13691,7 +13691,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=play4u.org&sz=64",
         "apiVersion": 1,
-        "fileHash": "sha256-c822694c88d5cc94b4fc28c49c65e431daa899f64ce35e662bada263fabd3447"
+        "fileHash": "sha256-78aae7640abc7d4eb83f55d8a31bc4d8c87fb9cf17f33745546b81f169b22c13"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
@@ -13703,7 +13703,7 @@
           "KSHITIJ8473"
         ],
         "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-        "fileSize": 563139,
+        "fileSize": 563039,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13713,7 +13713,7 @@
         ],
         "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
         "apiVersion": 1,
-        "fileHash": "sha256-9cbd2ed26931d0d7dbac69e1a5dfd8fda80ed827a2a466deea4abe7dd9610cae"
+        "fileHash": "sha256-994270b6af3c2c80331801cc5d433dd9a0bce56148a3b39d4b35248908ea894b"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
@@ -13725,7 +13725,7 @@
           "KSHITIJ8473"
         ],
         "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-        "fileSize": 542046,
+        "fileSize": 541904,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13735,7 +13735,7 @@
         ],
         "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b772c5518830d20e5991ac7f4f1b63ab5bb4f24a645806440bf1917b590528d5"
+        "fileHash": "sha256-3b9061003a572ed08bc22cb9b55da446b2d1f08457667f3b06f733567c814eac"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RareAnimesIndia.cs3",
@@ -13747,7 +13747,7 @@
           "raghav"
         ],
         "description": "hindi cartoon",
-        "fileSize": 174409,
+        "fileSize": 174170,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "hi",
         "tvTypes": [
@@ -13758,7 +13758,7 @@
         ],
         "iconUrl": "https://www.rareanimes.foo/wp-content/uploads/2023/11/cropped-Rare-Animes-India.png",
         "apiVersion": 1,
-        "fileHash": "sha256-5c3db0fb20f50655d76c5b18447145be43f356d1b647e65737069a0ae914127c"
+        "fileHash": "sha256-fbe0cb5103f9ea061020fe094dd5e66dea29ee0cd3d306f4108fffee532a5586"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/ReAnime.cs3",
@@ -13770,7 +13770,7 @@
           "KSHITIJ8473"
         ],
         "description": "Re:ANIME - Anime with Sub & Dub",
-        "fileSize": 80624,
+        "fileSize": 80401,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13780,7 +13780,7 @@
         ],
         "iconUrl": "https://reanime.wtf/logo-480.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-86d445efdc914f834bbe1ddff673e44ce8bbf1dde609c233341071406b32ccbc"
+        "fileHash": "sha256-fec37c5f91ea6bcd7716fc25f1af5ab99667218c9591581adc4034e7bcae37a8"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TheMoviesFlix.cs3",
@@ -13792,7 +13792,7 @@
           "raghav"
         ],
         "description": "stream movies & TV series HINDI,ENGLISH - TheMoviesFlix Provider",
-        "fileSize": 83835,
+        "fileSize": 83657,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13801,7 +13801,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj_C9WX4AwepepLyw_cF-EIJeRpqgI4wDiquYSoP9xDFFAKFtTVM-P_zo&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-2ae03640c84de9c20ce52a24685f4e1538072f1c76e963166e8df720b9d56d6c"
+        "fileHash": "sha256-38cfa25b35dbb39c2a71c76774d7719f4af1236b037271bc4ace0ad8db1594be"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Toonix.cs3",
@@ -13813,7 +13813,7 @@
           "KSHITIJ8473"
         ],
         "description": "cartoons and anime in hindi, english and japanese sub",
-        "fileSize": 97313,
+        "fileSize": 97123,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "hi",
         "tvTypes": [
@@ -13824,7 +13824,7 @@
         ],
         "iconUrl": "https://toonix.bond/icon.png?df3a3feb46702fd9",
         "apiVersion": 1,
-        "fileHash": "sha256-06c5aaa5312ff2b05d0cefbae31565bf175417c108287d72c398cb4a8054232e"
+        "fileHash": "sha256-ba228d4bcbcecd356008d916b4c98cb0c66c668fd9e4571f9d0cbbc01cd8f66c"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TorrentsV1.cs3",
@@ -13836,7 +13836,7 @@
           "raghav"
         ],
         "description": "Torrent support for Anime, Movies and TV via Torrentio, TorrentsDB, Animetosho and custom Stremio addons",
-        "fileSize": 123363,
+        "fileSize": 123199,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13849,7 +13849,7 @@
         ],
         "iconUrl": "https://png.pngtree.com/element_our/png/20181227/movie-icon-which-is-designed-for-all-application-purpose-new-png_287896.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-3f0340f6fd70539055309099fb7d8ee464f96b75dca6c66bf1696e3f6fdc83f8"
+        "fileHash": "sha256-6d63670151a5c33f3fe89216e39b03281b749942e872933ec23764c0fa825b9a"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/TwoDHive.cs3",
@@ -13861,7 +13861,7 @@
           "raghav"
         ],
         "description": "Anime and movies from 2Dhive with Sub and Dub support",
-        "fileSize": 61310,
+        "fileSize": 61143,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13871,7 +13871,7 @@
         ],
         "iconUrl": "https://wallpapers.com/images/hd/anime-symbols-full-metal-alchemist-homunculi-black-and-red-59twpz44gslsiv1o.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-9e7ec6139fefd9faf136b88867bd6392287d061f70b34278279c61dea9da0ea9"
+        "fileHash": "sha256-8ee7393fbbd97c942d6f90e5673e7db754c947e46bed0b32936bb4d109b5886b"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/VegaMovies.cs3",
@@ -13883,7 +13883,7 @@
           "KSHITIJ8473"
         ],
         "description": "Movies and series from Vegamovies and Rogmovies in one place",
-        "fileSize": 93652,
+        "fileSize": 93478,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13892,7 +13892,7 @@
         ],
         "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
         "apiVersion": 1,
-        "fileHash": "sha256-0e325094229f1dec2792d4bf5a2ccce76e5fac0841a2ce7c996156bf2c7723b1"
+        "fileHash": "sha256-72692690d81eaac20b56872d7524a44a3cf1ea939f05b8eaebffd9bbb96508b3"
       },
       {
         "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Xanime.cs3",
@@ -13904,7 +13904,7 @@
           "KSHITIJ8473"
         ],
         "description": "anime with sub and dub",
-        "fileSize": 58535,
+        "fileSize": 58373,
         "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
         "language": "en",
         "tvTypes": [
@@ -13914,7 +13914,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=xanime.me&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-0a463aedd9bdd1f40b17affa91b5610425cbf814c81f23d4a58258f10340cb09"
+        "fileHash": "sha256-3da0679239a8137a15431fb95dfebda2dab72062ac9fb58e99fda64fcfc1246e"
       }
     ],
     "pluginLists": [
@@ -13922,7 +13922,7 @@
     ]
   },
   "https://raw.githubusercontent.com/mouradchaouche/cloudstream-frenchrepo/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/mouradchaouche/cloudstream-frenchrepo/main/Build/img/wficon.png",
@@ -14068,7 +14068,7 @@
     ]
   },
   "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/yorik100/Cloudstream/refs/heads/main/icons/KeepLinkAfterDark.png",
@@ -14181,7 +14181,7 @@
     ]
   },
   "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "version": 16,
@@ -15302,7 +15302,7 @@
     ]
   },
   "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/main/BingeCloud/icon.png",
@@ -15351,7 +15351,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Faisal0786/Desi/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/4khdHub.cs3",
@@ -16076,14 +16076,14 @@
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
         "status": 1,
-        "version": 109,
+        "version": 110,
         "name": "StreamHubOne",
         "internalName": "StreamHubOne",
         "authors": [
           "Faisal"
         ],
         "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-        "fileSize": 1841437,
+        "fileSize": 2128052,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -16095,7 +16095,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-87e9e4ef6fa699cd911cf7ef422348862e63951db04a5d57b2dba902978bb5c4"
+        "fileHash": "sha256-70594261ccfd0496140c13478790c5b74e65feb5aa397877c9deb8f34f5a3c90"
       },
       {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SubDubAnime.cs3",
@@ -16322,7 +16322,7 @@
     ]
   },
   "https://raw.githubusercontent.com/sagemoon1996/cloudstream-repo/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "fileHash": "sha256-3c689f93a05d2a345c7a8a8fa745fe2d39f5a9733a84625f7a976aa934462474",
@@ -16472,7 +16472,7 @@
     ]
   },
   "https://raw.githubusercontent.com/dipender98/Indflix/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
@@ -16523,7 +16523,7 @@
     ]
   },
   "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://bigbullapp.github.io/assets/icons/atv.webp",
@@ -19865,7 +19865,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Mamun015/mamun015-cloudstream-bdix/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://anirex.to/images/fav.png",
@@ -20028,7 +20028,7 @@
     ]
   },
   "https://raw.githubusercontent.com/kotlinsyd/plaviohd/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/4KHDHub.png",
@@ -21002,7 +21002,7 @@
     ]
   },
   "https://raw.githubusercontent.com/sealinwater/north/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/sealinwater/north/builds/North.cs3?v=58",
@@ -21033,7 +21033,7 @@
     ]
   },
   "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://animesfhd.org/stremio/logo.png",
@@ -21062,7 +21062,7 @@
     ]
   },
   "https://git.disroot.org/ayza/FStream/raw/branch/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://git.disroot.org/ayza/FStream/raw/branch/main/fstream.png",
@@ -21090,7 +21090,7 @@
     ]
   },
   "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://clouding.vn/wp-content/uploads/2022/10/cropped-Cloud-Services-192x192.png",
@@ -21231,7 +21231,7 @@
     ]
   },
   "https://cs.eclipsia.dpdns.org/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
@@ -21365,7 +21365,7 @@
     ]
   },
   "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "apiVersion": 1,
@@ -21532,7 +21532,7 @@
     ]
   },
   "https://repo.bigbullapp.com/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://bigbullapp.github.io/assets/icons/atv.webp",
@@ -24874,7 +24874,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "name": "DramaDizilerim",
@@ -25342,7 +25342,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioKids/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/CizgiMax.cs3?v=6fd839ff30f7",
@@ -25603,7 +25603,7 @@
     ]
   },
   "https://raw.githubusercontent.com/neoser1984/neowatch/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=animecix.net&sz=%size%",
@@ -26372,7 +26372,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioLand/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "name": "MegaWio",
@@ -26402,7 +26402,7 @@
     ]
   },
   "https://raw.githubusercontent.com/manitux-app/cs-plugins/refs/heads/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.diziyou.one&sz=%size%",
@@ -26596,7 +26596,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AileTV.cs3",
@@ -29166,7 +29166,7 @@
     ]
   },
   "https://raw.githubusercontent.com/ctnkyaumt/cstest/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/ctnkyaumt/cstest/builds/EnglishW.cs3",
@@ -29242,7 +29242,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Dr-Octagon/cloudstream-turkish/refs/heads/builds/repo_stable.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/AlbaniaLive_v2.cs3",
@@ -30454,7 +30454,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/refs/heads/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/builds/TurkMegaSaglayici.cs3",
@@ -30476,7 +30476,7 @@
     ]
   },
   "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/aniworld.png",
@@ -30735,7 +30735,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png",
@@ -31086,7 +31086,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioSinema/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "name": "0 WioSinema",
@@ -32091,7 +32091,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/ArdaSpor.cs3?v=2944961cee66",
@@ -33065,7 +33065,7 @@
     ]
   },
   "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/refs/heads/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/builds/DiziBal.cs3",
@@ -33303,7 +33303,7 @@
     ]
   },
   "https://raw.githubusercontent.com/baristomruk-max/BTVault/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/AnimeciX.cs3",
@@ -33950,7 +33950,7 @@
     ]
   },
   "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "name": "0 WioSpor",
@@ -34421,7 +34421,7 @@
     ]
   },
   "https://raw.githubusercontent.com/GD2021/CDEScript/refs/heads/main/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
@@ -34910,7 +34910,7 @@
     ]
   },
   "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/master/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.4kfilmizlesene.org&sz=%size%",
@@ -36197,7 +36197,7 @@
     ]
   },
   "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/repo.json": {
-    "at": 1798829879.8613064,
+    "at": 1798852252.8032346,
     "plugins": [
       {
         "url": "https://raw.githubusercontent.com/csprofesor/gsrepo/builds/AnimeciX.cs3?v=63a0b89a612fb5820898dcf02e73d8b8d9b558f5f0d8ccd7ab15fce2217cd89f",
